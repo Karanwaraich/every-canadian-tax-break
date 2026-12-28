@@ -1,0 +1,120 @@
+{
+ "id": "nova-scotia-affordable-living-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt de la Nouvelle-Écosse pour la vie abordable",
+ "accroche": "Vous habitez en Nouvelle-Écosse.",
+ "provinceOuTerritoire": "Nouvelle-Écosse",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Ce versement trimestriel non imposable s’adresse aux résidents à revenu faible ou modeste, y compris ceux qui n’ont pas d’enfants.",
+ "pourQui": "Vous habitez en Nouvelle-Écosse. Il n’est pas nécessaire d’avoir un enfant. L’ARC tient compte du revenu de votre déclaration et de celle de votre époux ou conjoint de fait, s’il y a lieu.",
+ "valeur": "Dans cet exemple, les versements totalisent 255 $.",
+ "demarches": [
+  "Produisez votre déclaration chaque année, même si vous n’avez rien gagné. Votre conjoint doit aussi produire la sienne."
+ ],
+ "exemple": "Erin vit en Nouvelle-Écosse, sans conjoint ni enfant. L’ARC retient un revenu de 26 000 $ d’après sa déclaration de 2025. Erin est admissible de juillet 2026 à juin 2027 et reçoit 255 $ au total.",
+ "aSurveiller": "Un versement trimestriel représente seulement une partie du total annuel.",
+ "precautions": [
+  "Un versement trimestriel représente seulement une partie du total annuel."
+ ],
+ "piecesAConserver": [
+  "Votre avis de prestations, votre déclaration de revenus et les dates où vous avez résidé en Nouvelle-Écosse."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouvelle-ecosse.html",
+  "https://novascotia.ca/just/regulations/regs/incaffordable.htm",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nouvelle-ecosse/5003-pc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-affordable-living-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-affordable-living-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-affordable-living-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-affordable-living-tax-credit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "L’admissibilité dépend du revenu familial et de la situation de votre ménage en Nouvelle-Écosse.",
+ "modeDeDemande": "Produisez votre déclaration de revenus. L’ARC calcule le versement provincial à partir de celle-ci, sans demande distincte. Pour cette période de versement, elle utilise la déclaration de 2025.",
+ "baseDeCalcul": "Le montant de base est de 255 $ par année si le revenu que l’ARC retient d’après vos déclarations ne dépasse pas 30 000 $. Un enfant peut donner droit à un montant supplémentaire. L’ARC verse le crédit tous les trois mois.",
+ "dispositionApplicable": "Nova Scotia Affordable Living Tax Credit Regulations, art. 2–5 et 8",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 255,
+  "frequence": "annuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "De juillet 2026 à juin 2027, le crédit d’un adulte seul admissible sans enfant est de 255 $ si son revenu familial net rajusté est de 30 000 $ ou moins. L’ARC utilise la déclaration de 2025 et effectue les versements tous les trois mois.",
+  "periode": "Juillet 2026 à juin 2027",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouvelle-ecosse.html"
+ },
+ "exempleChiffre": {
+  "montant": 255,
+  "unite": "Versement de prestation",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "De juillet 2026 à juin 2027, le crédit d’un adulte seul admissible sans enfant est de 255 $ si son revenu familial net rajusté est de 30 000 $ ou moins. L’ARC utilise la déclaration de 2025 et effectue les versements tous les trois mois.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouvelle-ecosse.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouvelle-ecosse.html",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://novascotia.ca/just/regulations/regs/incaffordable.htm",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nouvelle-ecosse/5003-pc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  }
+ ]
+}

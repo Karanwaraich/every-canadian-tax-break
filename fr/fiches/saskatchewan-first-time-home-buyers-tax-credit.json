@@ -1,0 +1,107 @@
+{
+ "id": "saskatchewan-first-time-home-buyers-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit pour l’achat d’une première habitation en Saskatchewan",
+ "accroche": "Premier achat en Saskatchewan? Vérifiez les crédits de la province et du fédéral.",
+ "provinceOuTerritoire": "Saskatchewan",
+ "periode": "Année d’imposition 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Jusqu’à 1 575 $ d’impôt provincial en moins pour un achat en 2026.",
+ "pourQui": "Vous résidiez en Saskatchewan à la fin de l’année et y avez acheté une habitation. Vous ou votre conjoint avez fait inscrire votre droit de propriété au registre foncier et avez emménagé dans l’année suivant l’achat. En règle générale, vous ne devez pas avoir habité une propriété de l’un de vous plus tôt cette année-là ni dans les quatre années précédentes. Vérifiez l’exception pour les personnes handicapées si le déménagement visait à améliorer l’accessibilité.",
+ "valeur": "Jusqu’à 1 575 $ d’impôt provincial en moins pour un achat en 2026.",
+ "demarches": [
+  "Vérifiez la date de vente dans votre contrat. Utilisez la déclaration de cette année-là.",
+  "Cherchez le montant pour l’achat d’une première habitation dans la section Saskatchewan de votre logiciel. Convenez du partage des 15 000 $ avec les autres acheteurs.",
+  "Vérifiez aussi le montant fédéral à la ligne 31270."
+ ],
+ "exemple": "Sam gagne 70 000 $ en Saskatchewan. Sam et l’autre acheteur demandent chacun 7 500 $. S’ils ont assez d’impôt à payer, chaque personne économise 787,50 $, soit 1 575 $ à deux.",
+ "aSurveiller": "Vous ne pouvez pas demander ce crédit provincial si vous avez reçu un prêt du Graduate Retention Program First Home Plan.",
+ "precautions": [
+  "Vous ne pouvez pas demander ce crédit provincial si vous avez reçu un prêt du Graduate Retention Program First Home Plan."
+ ],
+ "piecesAConserver": [
+  "Le contrat d’achat, le titre de propriété, la date d’emménagement et la part de chaque acheteur."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/saskatchewan/5008-pc.html",
+  "https://publications.saskatchewan.ca/api/v1/products/583/formats/806/download#page=31",
+  "https://www.saskatchewan.ca/residents/taxes-and-investments/personal-income-tax/2026-personal-income-tax-structure",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31270-montant-achat-habitation.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/saskatchewan-first-time-home-buyers-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/saskatchewan-first-time-home-buyers-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/saskatchewan-first-time-home-buyers-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/saskatchewan-first-time-home-buyers-tax-credit.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "tax-year-2026",
+ "precisionSurLeMontant": "La Saskatchewan multiplie le montant de 15 000 $ par 10,5 %. Les acheteurs se partagent ce plafond. Le crédit de chaque personne se limite à son impôt provincial à payer.",
+ "admissibiliteDetaillee": "Vous résidiez en Saskatchewan à la fin de l’année et y avez acheté une habitation. Vous ou votre conjoint avez fait inscrire votre droit de propriété au registre foncier et avez emménagé dans l’année suivant l’achat. En règle générale, vous ne devez pas avoir habité une propriété de l’un de vous plus tôt cette année-là ni dans les quatre années précédentes. Vérifiez l’exception pour les personnes handicapées si le déménagement visait à améliorer l’accessibilité.",
+ "modeDeDemande": "Vérifiez le montant pour l’achat d’une première habitation sur le formulaire SK428 de l’année de l’achat. Pour 2025, il figure à la ligne 58357. Vérifiez aussi la ligne 31270 de la déclaration fédérale.",
+ "exceptionADistinguer": "Vous ne pouvez pas demander ce crédit provincial si vous avez reçu un prêt du Graduate Retention Program First Home Plan.",
+ "documentsAVerifier": "Le contrat d’achat, le titre de propriété, la date d’emménagement et la part de chaque acheteur.",
+ "baseDeCalcul": "La Saskatchewan multiplie le montant de 15 000 $ par 10,5 %. Les acheteurs se partagent ce plafond. Le crédit de chaque personne se limite à son impôt provincial à payer.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1575
+ },
+ "lignesDeDeclaration": [
+  "58357",
+  "31270"
+ ],
+ "dispositionApplicable": "The Income Tax Act, 2000 de la Saskatchewan, art. 19.2",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/saskatchewan/5008-pc.html",
+   "usage": [
+    "Règles du programme",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://publications.saskatchewan.ca/api/v1/products/583/formats/806/download#page=31",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.saskatchewan.ca/residents/taxes-and-investments/personal-income-tax/2026-personal-income-tax-structure",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31270-montant-achat-habitation.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "first-time-home-buyers-gst-hst-rebate",
+   "titre": "Remboursement de la TPS/TVH pour les acheteurs d’une première habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/first-time-home-buyers-gst-hst-rebate/"
+  }
+ ]
+}

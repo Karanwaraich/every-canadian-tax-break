@@ -1,0 +1,106 @@
+{
+ "id": "quebec-work-premium",
+ "langue": "fr-CA",
+ "titre": "Prime au travail",
+ "accroche": "Vous gagnez un revenu modeste en travaillant? La prime peut compléter vos gains.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "La prime, calculée selon le revenu, complète les gains de travail admissibles. Une prime au travail adaptée est offerte dans certaines situations liées à un handicap.",
+ "pourQui": "Vous vivez au Québec et vous ou votre conjoint avez un revenu d’emploi ou d’entreprise admissible. L’âge, les études à temps plein, les enfants et le revenu familial peuvent changer le résultat.",
+ "valeur": "En 2026, la prime générale maximale va d’environ 1 207 $ pour une personne seule sans enfant à 4 057 $ pour un couple avec enfants. La prime adaptée suit d’autres règles.",
+ "demarches": [
+  "Dans votre déclaration du Québec, entrez les revenus de travail et les renseignements sur votre famille.",
+  "Ouvrez la rubrique de la prime au travail. Inscrivez les versements anticipés déjà reçus."
+ ],
+ "exemple": "Éli vit seul au Québec, sans enfant. Son revenu familial de 2026 est de 12 808 $, entièrement gagné au travail. S’il remplit les autres conditions, sa prime générale est d’environ 1 207 $ avant les avances.",
+ "aSurveiller": "Choisissez la bonne situation familiale et incluez le revenu de votre partenaire lorsque les règles l’exigent.",
+ "precautions": [
+  "Choisissez la bonne situation familiale et incluez le revenu de votre partenaire lorsque les règles l’exigent."
+ ],
+ "piecesAConserver": [
+  "Vos documents d’emploi ou d’entreprise et tout avis de versements anticipés."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credits-dimpot-relatifs-a-la-prime-au-travail/demande-des-credits-dimpot/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-456/",
+  "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_116_5",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf#page=15"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-work-premium/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-work-premium/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-work-premium.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-work-premium.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "En 2026, le maximum de la prime au travail générale est de 1 207,33 $ pour une personne seule, de 1 882,45 $ pour un couple sans enfant, de 3 122,40 $ pour une famille monoparentale ou de 4 057 $ pour un couple avec enfants. Le montant versé dépend du revenu.",
+ "admissibiliteDetaillee": "Vous ou votre conjoint devez avoir un revenu admissible, par exemple un salaire ou un revenu d’entreprise exploitée activement, et satisfaire aux critères québécois de résidence, de statut et de situation familiale. Des restrictions supplémentaires visent les étudiants à temps plein.",
+ "modeDeDemande": "Remplissez l’annexe P et inscrivez le crédit à la ligne 456. Tenez compte des versements anticipés déjà reçus. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "La prime augmente avec le revenu de travail jusqu’à un maximum. Elle peut ensuite diminuer selon le revenu inscrit dans votre déclaration du Québec et celui de votre conjoint, s’il y a lieu. Des règles distinctes s’appliquent à la prime adaptée pour les personnes ayant des contraintes sévères à l’emploi.",
+ "lignesDeDeclaration": [
+  "456"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 1029.8.116.5",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credits-dimpot-relatifs-a-la-prime-au-travail/demande-des-credits-dimpot/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-456/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_116_5",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf#page=15",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-workers-benefit",
+   "titre": "Allocation canadienne pour les travailleurs (ACT)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-workers-benefit/"
+  },
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  }
+ ]
+}

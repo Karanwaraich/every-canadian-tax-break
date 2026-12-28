@@ -1,0 +1,106 @@
+{
+ "id": "cpp-or-qpp-contributions-on-self-employment-income",
+ "langue": "fr-CA",
+ "titre": "Cotisations au RPC ou au RRQ sur le revenu de travail autonome",
+ "accroche": "Vous avez cotisé au RPC ou au RRQ sur votre revenu de travail autonome.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Entreprise",
+ "typeDeMesure": "Déduction et crédit non remboursable",
+ "resume": "Un travailleur autonome peut généralement déduire la moitié de ses cotisations de base au RPC ou au RRQ et la totalité des cotisations bonifiées admissibles. L’autre moitié des cotisations de base peut donner droit à un crédit fédéral.",
+ "pourQui": "Vous avez cotisé au RPC ou au RRQ sur votre revenu de travail autonome.",
+ "valeur": "Une partie des cotisations peut réduire votre impôt fédéral de 14 ¢ par dollar. Une autre partie peut être déduite de votre revenu.",
+ "demarches": [
+  "Inscrivez vos feuillets de salaire et votre revenu d’entreprise après dépenses.",
+  "Vérifiez la répartition des cotisations entre le crédit et la déduction."
+ ],
+ "exemple": "Noah gagne 65 000 $ en Ontario comme salarié et travailleur autonome. Son logiciel attribue 500 $ de ses cotisations au RPC à un crédit fédéral. Il doit assez d’impôt pour l’utiliser. À 14 %, il économise 70 $.",
+ "aSurveiller": "Ne comptez qu’une seule fois chaque partie de vos cotisations au régime de pensions.",
+ "precautions": [
+  "Ne comptez qu’une seule fois chaque partie de vos cotisations au régime de pensions."
+ ],
+ "piecesAConserver": [
+  "La feuille de calcul des cotisations et les feuillets indiquant les retenues sur le salaire."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-22200-deduction-cotisations-rpc-rrq-revenu-travail-independant-autres-revenus.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-60.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/retenues-paie/t4127-formules-calcul-retenues-paie-annees-precedentes/t4127-jan-122e-edition-vigueur-1er-janvier-2026/t4127-jan-formules-calcul-informatise-retenues-paie.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31000-cotisations-rpc-rrq-revenu-travail-independant-autres-revenus.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.7.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/cpp-or-qpp-contributions-on-self-employment-income/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/cpp-or-qpp-contributions-on-self-employment-income/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/cpp-or-qpp-contributions-on-self-employment-income.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/cpp-or-qpp-contributions-on-self-employment-income.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deduction",
+  "non-refundable-credit"
+ ],
+ "topicId": "business",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "La mesure vise les particuliers dont le revenu de travail autonome ouvre droit à pension, y compris la part du bénéfice net d’une société de personnes attribuée à un associé. Les plafonds annuels et les revenus d’emploi peuvent changer les montants.",
+ "modeDeDemande": "Utilisez l’annexe 8 du RPC ou du RRQ, selon le cas. Utilisez le RC381 si vos cotisations et votre province de résidence en fin d’année exigent le calcul interprovincial. Inscrivez la déduction à la ligne 22200 et la base du crédit à la ligne 31000. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Seule la partie des cotisations qui donne droit au crédit fédéral de base est multipliée par 14 %. D’autres parties peuvent être déduites de votre revenu imposable.",
+ "lignesDeDeclaration": [
+  "22200",
+  "31000"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, al. 60(e)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-22200-deduction-cotisations-rpc-rrq-revenu-travail-independant-autres-revenus.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-60.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/retenues-paie/t4127-formules-calcul-retenues-paie-annees-precedentes/t4127-jan-122e-edition-vigueur-1er-janvier-2026/t4127-jan-formules-calcul-informatise-retenues-paie.html",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31000-cotisations-rpc-rrq-revenu-travail-independant-autres-revenus.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.7.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "quebec-parental-insurance-premiums-on-self-employment-income",
+   "titre": "Cotisations au RQAP sur le revenu de travail autonome",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-parental-insurance-premiums-on-self-employment-income/"
+  },
+  {
+   "id": "base-cpp-or-qpp-contributions-from-employment",
+   "titre": "Cotisations de base au RPC ou au RRQ sur le revenu d’emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/base-cpp-or-qpp-contributions-from-employment/"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "caregiver-amount-for-a-child-under-18",
+ "langue": "fr-CA",
+ "titre": "Montant canadien pour aidants naturels pour un enfant de moins de 18 ans",
+ "accroche": "En raison d’une déficience, votre enfant de moins de 18 ans a besoin de beaucoup plus d’aide qu’un enfant du même âge.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les parents peuvent demander au fédéral un montant de 2 740 $ par enfant admissible en 2026 (2 687 $ en 2025).",
+ "pourQui": "En raison d’une déficience, votre enfant de moins de 18 ans a besoin de beaucoup plus d’aide qu’un enfant du même âge.",
+ "valeur": "Jusqu’à environ 385 $ de moins en impôt fédéral par enfant admissible, avant l’abattement du Québec.",
+ "demarches": [
+  "Entrez les renseignements sur l’enfant dans la section des montants pour aidants naturels. Conservez l’attestation médicale que l’ARC pourrait demander."
+ ],
+ "exemple": "Mia gagne 55 000 $ en Ontario. Son fils a besoin de beaucoup plus d’aide au quotidien que les autres enfants de son âge et répond aux critères. Le montant admissible de 2 740 $ réduit l’impôt fédéral de Mia d’un maximum de 383,60 $.",
+ "aSurveiller": "L’enfant doit avoir besoin de plus de soins que les autres enfants de son âge.",
+ "precautions": [
+  "L’enfant doit avoir besoin de plus de soins que les autres enfants de son âge."
+ ],
+ "piecesAConserver": [
+  "Les renseignements sur l’enfant et, si l’ARC la demande, l’attestation médicale."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30499-30500-aidants-naturels-enfants-moins-18-ans-deficience.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-child-under-18/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-child-under-18/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-child-under-18.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-child-under-18.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Vérifiez l’âge de l’enfant à la fin de l’année et convenez avec l’autre parent de la personne qui demandera le montant. Une seule demande est permise par enfant. Vous pourriez avoir droit au plein montant dans l’année de sa naissance, de son décès ou de son adoption.",
+ "precisionSurLeMontant": "En 2026, le montant de base est de 2 740 $ par enfant admissible. L’économie réelle d’impôt fédéral dépend du calcul du crédit et de l’impôt à payer.",
+ "admissibiliteDetaillee": "La déficience de l’enfant doit entraîner une dépendance de longue durée et un besoin d’aide pour les soins personnels nettement supérieur à celui des enfants du même âge. L’enfant doit avoir moins de 18 ans à la fin de l’année. La garde et la pension alimentaire peuvent déterminer qui demande le montant.",
+ "modeDeDemande": "Utilisez la ligne 30500. Une seule demande est permise par enfant. Conservez les pièces médicales que l’ARC peut exiger.",
+ "baseDeCalcul": "Vous pouvez économiser jusqu’à environ 385 $ d’impôt fédéral par enfant admissible, avant l’abattement du Québec.",
+ "lignesDeDeclaration": [
+  "30500"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(1)(b.1)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30499-30500-aidants-naturels-enfants-moins-18-ans-deficience.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  },
+  {
+   "id": "child-disability-benefit",
+   "titre": "Prestation pour enfants handicapés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-disability-benefit/"
+  }
+ ]
+}

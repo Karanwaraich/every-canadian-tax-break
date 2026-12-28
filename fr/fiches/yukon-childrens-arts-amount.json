@@ -1,0 +1,102 @@
+{
+ "id": "yukon-childrens-arts-amount",
+ "langue": "fr-CA",
+ "titre": "Montant du Yukon pour les activités artistiques des enfants",
+ "accroche": "Vous habitiez au Yukon à la fin de l’année.",
+ "provinceOuTerritoire": "Yukon",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Les frais d’un programme artistique admissible peuvent réduire votre impôt du Yukon d’au plus 32 $ par enfant. Un supplément pour handicap peut augmenter ce montant.",
+ "pourQui": "Vous habitiez au Yukon à la fin de l’année. Au début de l’année, votre enfant avait moins de 16 ans, ou moins de 18 ans si l’ARC lui avait accordé le crédit d’impôt pour personnes handicapées. Le cours doit être admissible.",
+ "valeur": "Jusqu’à 32 $ de moins d’impôt du Yukon par enfant. Un supplément pour handicap peut ajouter 32 $.",
+ "demarches": [
+  "Gardez le reçu et demandez quelle partie des frais est admissible.",
+  "Dans votre logiciel d’impôt, inscrivez le montant dans la section du Yukon sur les activités artistiques des enfants."
+ ],
+ "exemple": "Ali gagne 50 000 $ au Yukon et paie 400 $ pour un programme de musique admissible pour son enfant de 10 ans. Au taux de 6,4 %, Ali économise 25,60 $ d’impôt du Yukon.",
+ "aSurveiller": "Soustrayez d’abord la partie des frais qui vous a été remboursée.",
+ "precautions": [
+  "Soustrayez d’abord la partie des frais qui vous a été remboursée."
+ ],
+ "piecesAConserver": [
+  "Le reçu d’inscription, l’âge de l’enfant et les renseignements sur le programme artistique."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/yukon/5011-pc.html",
+  "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0118/2002-0118.pdf#page=21",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+  "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/formspubs/prioryear/t1/2015/5000-g-2015/5000g-15e.pdf"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/yukon-childrens-arts-amount/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/yukon-childrens-arts-amount/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/yukon-childrens-arts-amount.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/yukon-childrens-arts-amount.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "Au Yukon, le taux de 6,4 % s’applique à un maximum de 500 $ de frais admissibles par enfant, pour une économie de base maximale de 32 $. Des frais admissibles d’au moins 100 $ peuvent donner 32 $ de plus pour un enfant admissible au crédit d’impôt pour personnes handicapées.",
+ "admissibiliteDetaillee": "Vous habitiez au Yukon à la fin de l’année. Au début de l’année, votre enfant avait moins de 16 ans ou, s’il était admissible au crédit d’impôt pour personnes handicapées, moins de 18 ans. Le programme doit respecter les critères applicables à l’activité.",
+ "modeDeDemande": "Dans votre logiciel d’impôt, inscrivez les frais admissibles dans la section du Yukon pour les activités artistiques des enfants. Gardez le reçu du programme. Sur papier, on utilisait la ligne 58326 du formulaire YT428. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "precisionLegislative": "La loi territoriale à jour en 2026 reprend les règles fédérales de 2015 pour les activités. Les montants présentés tiennent compte de la conversion prévue par la loi et du taux publié par l’ARC pour le Yukon en 2026. Les numéros de ligne peuvent changer.",
+ "exceptionADistinguer": "Le plafond de 500 $ s’applique aux dépenses. Vous devez avoir de l’impôt du Yukon à réduire. Les parents ne peuvent pas tous les deux demander les mêmes frais.",
+ "baseDeCalcul": "Le taux de 6,4 % s’applique aux premiers 500 $ de frais admissibles. Des frais admissibles d’au moins 100 $ peuvent donner droit au supplément pour personnes handicapées.",
+ "lignesDeDeclaration": [
+  "58326"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Yukon), par. 6(31), qui incorpore la version de 2015 de l’art. 118.031 de la loi fédérale.",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/yukon/5011-pc.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0118/2002-0118.pdf#page=21",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/formspubs/prioryear/t1/2015/5000-g-2015/5000g-15e.pdf",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "yukon-childrens-fitness-tax-credit",
+   "titre": "Crédit d’impôt du Yukon pour la condition physique des enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/yukon-childrens-fitness-tax-credit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

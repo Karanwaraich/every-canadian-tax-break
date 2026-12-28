@@ -1,0 +1,101 @@
+{
+ "id": "tfsa-exempt-contribution-for-a-surviving-spouse-or-partner",
+ "langue": "fr-CA",
+ "titre": "Cotisation exclue au CELI d’un époux ou conjoint de fait survivant",
+ "accroche": "Votre conjoint est décédé et vous avez reçu un paiement admissible provenant de son CELI.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Année d’imposition 2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Exonération d’impôt",
+ "resume": "Le conjoint survivant qui reçoit un paiement admissible d’un CELI peut désigner une cotisation à son propre CELI sans utiliser ses droits de cotisation ordinaires. Depuis le 1ᵉʳ janvier 2026, certains revenus gagnés après le décès peuvent aussi être inclus.",
+ "pourQui": "Votre conjoint est décédé et vous avez reçu un paiement admissible provenant de son CELI. D’autres règles s’appliquent si vous avez repris le compte comme titulaire remplaçant.",
+ "valeur": "Vous pouvez mettre le versement admissible à l’abri de l’impôt, même sans droits de cotisation disponibles au CELI. Le rendement futur peut demeurer non imposable.",
+ "demarches": [
+  "Versez le montant admissible dans votre CELI dans le délai prévu.",
+  "Envoyez à l’ARC le formulaire de cotisation exclue dans les 30 jours suivant le versement."
+ ],
+ "exemple": "Leah gagne 63 000 $ en Ontario. Après le décès de son conjoint, elle verse dans son CELI un paiement admissible de 12 000 $ dans le délai prévu et produit le formulaire. Elle n’utilise aucun de ses droits ordinaires de cotisation.",
+ "aSurveiller": "Les règles diffèrent si vous reprenez le compte comme titulaire remplaçant.",
+ "precautions": [
+  "Les règles diffèrent si vous reprenez le compte comme titulaire remplaçant."
+ ],
+ "piecesAConserver": [
+  "Le relevé de versement, la preuve de dépôt et la copie de la désignation."
+ ],
+ "sources": [
+  "https://www.canada.ca/content/canadasite/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/deces-titulaire/beneficiaire.html ; rewritten summary of https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/deces-titulaire/beneficiaire.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-207.01.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/rc240.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/definitions-celi.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "tax-free"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "tax-year-2026",
+ "quandAgir": "Le roulement peut normalement se faire entre la date du décès et le 31 décembre de l’année civile suivante. Les sommes doivent être reçues et versées dans cet intervalle. Le formulaire RC240 a son propre délai de 30 jours.",
+ "admissibiliteDetaillee": "Cette option vise le survivant qui reçoit un paiement en raison du décès du titulaire. Des règles différentes visent le titulaire remplaçant qui conserve le compte existant. Un excédent dans le CELI au décès ou des paiements à plusieurs survivants peuvent limiter le montant désigné.",
+ "modeDeDemande": "Versez le paiement admissible reçu comme survivant dans votre CELI durant la période de roulement. Transmettez le formulaire RC240 à l’ARC dans les 30 jours suivant la cotisation, sauf si elle autorise un délai supplémentaire.",
+ "baseDeCalcul": "La cotisation exclue préserve vos droits de cotisation ordinaires. L’économie vient de l’impôt évité sur les revenus futurs du placement. Des plafonds et des délais s’appliquent.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 207.01(1), définition de « cotisation exclue »",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/content/canadasite/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/deces-titulaire/beneficiaire.html ; rewritten summary of https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/deces-titulaire/beneficiaire.html",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-207.01.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/rc240.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/definitions-celi.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "tax-free-savings-account-tfsa",
+   "titre": "Compte d’épargne libre d’impôt (CELI)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/tax-free-savings-account-tfsa/"
+  },
+  {
+   "id": "spousal-rollover-of-capital-property-at-death",
+   "titre": "Transfert de biens en immobilisation à un conjoint au décès",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Calculer vos droits de cotisation au CELI",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/droits-celi/"
+  }
+ ]
+}

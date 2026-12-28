@@ -1,0 +1,117 @@
+{
+ "id": "alberta-political-contributions-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt de l’Alberta pour contributions politiques",
+ "accroche": "Vous avez remis une contribution à une personne ou une entité enregistrée selon les règles albertaines et avez reçu un reçu officiel.",
+ "provinceOuTerritoire": "Alberta",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Les contributions politiques provinciales admissibles peuvent réduire l’impôt de l’Alberta d’au plus 1 000 $.",
+ "pourQui": "Vous avez remis une contribution à une personne ou une entité enregistrée selon les règles albertaines et avez reçu un reçu officiel.",
+ "valeur": "Le crédit peut réduire l’impôt de l’Alberta d’un maximum de 1 000 $.",
+ "demarches": [
+  "Inscrivez le montant dans la partie albertaine de la déclaration. En cas de demande tardive, vérifiez le délai."
+ ],
+ "exemple": "Dara gagne 75 000 $ en Alberta. Elle verse 2 300 $ à un parti provincial enregistré et obtient un reçu. Comme elle doit assez d’impôt, son crédit réduit l’impôt de l’Alberta de 1 000 $.",
+ "aSurveiller": "Le reçu d’un parti fédéral ne donne pas droit au crédit provincial de l’Alberta.",
+ "precautions": [
+  "Le reçu d’un parti fédéral ne donne pas droit au crédit provincial de l’Alberta."
+ ],
+ "piecesAConserver": [
+  "Le reçu officiel de contribution politique provinciale et votre avis de cotisation."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/alberta/5009-pc.html",
+  "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_1/20230530_bill-054.pdf#page=5",
+  "https://www.elections.ab.ca/uploads/A-Guide-for-Contributors-to-Political-Participants-January-2026.pdf#page=2"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/alberta-political-contributions-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/alberta-political-contributions-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/alberta-political-contributions-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/alberta-political-contributions-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "En 2026, des contributions admissibles de 2 300 $ donnent droit au crédit maximal de 1 000 $.",
+ "admissibiliteDetaillee": "Le bénéficiaire de la contribution doit être enregistré et admissible selon la loi électorale albertaine. Les contributions à une association de candidat éventuel sont admissibles depuis le 4 juillet 2025.",
+ "modeDeDemande": "Inscrivez les contributions admissibles à la ligne 60030 du formulaire AB428 et utilisez la feuille de travail. Faites la demande dans la déclaration ou dans les 90 jours suivant la cotisation ou la nouvelle cotisation visée. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Appliquez les taux par tranche de l’Alberta aux contributions politiques provinciales admissibles. Le crédit est plafonné à 1 000 $. Les contributions politiques fédérales font l’objet d’un crédit distinct.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1000
+ },
+ "lignesDeDeclaration": [
+  "60030"
+ ],
+ "dispositionApplicable": "Alberta Personal Income Tax Act, art. 24 (modification de 2025 présentée à l’art. 2 du projet de loi 54).",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "L’administration responsable applique cette mesure. Son adoption législative n’a pas été vérifiée de manière indépendante.",
+ "statut": "Règles publiées par l’administration responsable",
+ "illustration": {
+  "montant": 1000,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Réduction d’impôt provincial non remboursable en 2026 pour un particulier qui a versé 2 300 $ à des participants politiques enregistrés admissibles de l’Alberta et qui a suffisamment d’impôt albertain à payer.",
+  "periode": "2026",
+  "source": "https://www.elections.ab.ca/uploads/A-Guide-for-Contributors-to-Political-Participants-January-2026.pdf#page=2"
+ },
+ "exempleChiffre": {
+  "montant": 1000,
+  "unite": "Réduction d’impôt",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Réduction d’impôt provincial non remboursable en 2026 pour un particulier qui a versé 2 300 $ à des participants politiques enregistrés admissibles de l’Alberta et qui a suffisamment d’impôt albertain à payer.",
+  "source": "https://www.elections.ab.ca/uploads/A-Guide-for-Contributors-to-Political-Participants-January-2026.pdf#page=2"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/alberta/5009-pc.html",
+   "usage": [
+    "Règles du programme",
+    "Statut législatif",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_1/20230530_bill-054.pdf#page=5",
+   "usage": [
+    "Texte législatif"
+   ]
+  },
+  {
+   "url": "https://www.elections.ab.ca/uploads/A-Guide-for-Contributors-to-Political-Participants-January-2026.pdf#page=2",
+   "usage": [
+    "Montants et paramètres",
+    "Illustration"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-political-contribution-credit",
+   "titre": "Crédit d’impôt fédéral pour contributions politiques",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-political-contribution-credit/"
+  },
+  {
+   "id": "charitable-donations-and-gifts",
+   "titre": "Crédit fédéral pour dons de bienfaisance",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/charitable-donations-and-gifts/"
+  }
+ ]
+}

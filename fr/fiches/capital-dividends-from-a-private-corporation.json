@@ -1,0 +1,94 @@
+{
+ "id": "capital-dividends-from-a-private-corporation",
+ "langue": "fr-CA",
+ "titre": "Dividendes en capital versés par une société privée",
+ "accroche": "Vous résidez au Canada et détenez des actions d’une société privée canadienne.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Règles en vigueur",
+ "theme": "Entreprise",
+ "typeDeMesure": "Exonération",
+ "resume": "Une société privée peut faire un choix fiscal pour verser aux actionnaires qui résident au Canada un dividende libre d’impôt à même son compte de dividendes en capital.",
+ "pourQui": "Vous résidez au Canada et détenez des actions d’une société privée canadienne. Son compte de dividendes en capital doit avoir un solde suffisant pour couvrir le versement.",
+ "valeur": "Si la société respecte les conditions, aucun impôt canadien n’est exigible sur le dividende en capital reçu.",
+ "demarches": [
+  "Demandez à la société de confirmer le solde du compte.",
+  "La société doit faire le choix par écrit auprès de l’ARC dans le délai prescrit."
+ ],
+ "exemple": "Éric gagne 68 000 $ au Manitoba. Le solde du compte de dividendes en capital de sa société privée permet un versement de 2 000 $. La société produit les documents à temps. Éric reçoit 2 000 $ et paie 0 $ d’impôt canadien sur ce dividende.",
+ "aSurveiller": "Un impôt peut être exigé de la société si le dividende dépasse le solde de son compte.",
+ "precautions": [
+  "Un impôt peut être exigé de la société si le dividende dépasse le solde de son compte."
+ ],
+ "piecesAConserver": [
+  "Le solde du compte de dividendes en capital de la société et le choix fiscal signé."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/renseignements-techniques/impot-revenu/folios-impot-revenu/serie-3-biens-placements-regimes-epargne/serie-3-biens-placements-regimes-epargne-folio-2-dividendes/folio-impot-revenu-s3-f2-c1-dividendes-capital.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-83.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2054.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax-audit-manual-domestic-compliance-programs-branch-dcpb-28.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/capital-dividends-from-a-private-corporation/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/capital-dividends-from-a-private-corporation/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/capital-dividends-from-a-private-corporation.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/capital-dividends-from-a-private-corporation.md"
+ },
+ "annees": [],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "tax-free"
+ ],
+ "topicId": "business",
+ "periodId": "guidance",
+ "quandAgir": "Produisez le formulaire T2054 au plus tard à la première des deux dates suivantes, soit la date où le dividende devient payable selon la résolution des administrateurs ou la date du premier versement réel. Vérifiez le solde du compte de dividendes en capital immédiatement avant que le dividende devienne payable. Un choix tardif est soumis à des conditions et à une pénalité.",
+ "admissibiliteDetaillee": "Le solde du compte de dividendes en capital doit couvrir le dividende immédiatement avant qu’il devienne payable. Un montant excédentaire peut entraîner un impôt spécial.",
+ "modeDeDemande": "Vérifiez le solde, faites autoriser le dividende et transmettez le formulaire T2054 avec les pièces justificatives. Faites-le au plus tard à la première des deux dates suivantes : le jour du paiement ou le jour où le dividende devient payable.",
+ "baseDeCalcul": "La société verse le dividende à même ses fonds. Cette règle permet à un actionnaire qui réside au Canada de recevoir le paiement sans payer d’impôt dessus.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 83(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/renseignements-techniques/impot-revenu/folios-impot-revenu/serie-3-biens-placements-regimes-epargne/serie-3-biens-placements-regimes-epargne-folio-2-dividendes/folio-impot-revenu-s3-f2-c1-dividendes-capital.html",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-83.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2054.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax-audit-manual-domestic-compliance-programs-branch-dcpb-28.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "lifetime-capital-gains-exemption-on-small-business-shares",
+   "titre": "Exonération cumulative des gains en capital sur les actions de petite entreprise",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/lifetime-capital-gains-exemption-on-small-business-shares/"
+  },
+  {
+   "id": "federal-dividend-tax-credit",
+   "titre": "Crédit d’impôt fédéral pour dividendes",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit/"
+  }
+ ]
+}

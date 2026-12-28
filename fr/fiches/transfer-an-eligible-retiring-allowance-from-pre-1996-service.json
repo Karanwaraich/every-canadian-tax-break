@@ -1,0 +1,89 @@
+{
+ "id": "transfer-an-eligible-retiring-allowance-from-pre-1996-service",
+ "langue": "fr-CA",
+ "titre": "Transfert d’une allocation de retraite admissible pour des années de service avant 1996",
+ "accroche": "Vous avez reçu une allocation de retraite pour un emploi dont une partie des années de service précède 1996.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Certaines allocations de retraite liées à des années de service avant 1996 peuvent être transférées dans votre régime enregistré sans utiliser vos droits de déduction REER ordinaires. Les retraits futurs sont généralement imposables.",
+ "pourQui": "Vous avez reçu une allocation de retraite pour un emploi dont une partie des années de service précède 1996. Une partie de l’allocation peut être admissible à un transfert dans votre propre régime.",
+ "valeur": "Le transfert admissible permet de reporter l’impôt sans utiliser vos droits ordinaires de cotisation au REER.",
+ "demarches": [
+  "Demandez à votre employeur quelle somme peut être transférée dans votre régime de retraite.",
+  "Faites organiser le transfert par votre fournisseur. Inscrivez le paiement initial et le montant transféré dans votre logiciel d’impôt."
+ ],
+ "exemple": "Cal gagne 65 000 $ en Saskatchewan. Son employeur confirme qu’il peut transférer 4 000 $ de son indemnité de départ à son REER. Cal fait le transfert et déduit les 4 000 $. Il ne paie aucun impôt sur cette somme pour le moment.",
+ "aSurveiller": "Ce transfert spécial doit être fait dans votre propre régime admissible.",
+ "precautions": [
+  "Ce transfert spécial doit être fait dans votre propre régime admissible."
+ ],
+ "piecesAConserver": [
+  "Le feuillet lié à votre indemnité de départ, les dates de service et le reçu de transfert."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/faire-transfert/transfert-partie-admissible-allocation-retraite.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-60.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/calculer-retenues/determiner-traitement-fiscal/transfert-allocation-retraite.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/transfer-an-eligible-retiring-allowance-from-pre-1996-service/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/transfer-an-eligible-retiring-allowance-from-pre-1996-service/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/transfer-an-eligible-retiring-allowance-from-pre-1996-service.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/transfer-an-eligible-retiring-allowance-from-pre-1996-service.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "retirement",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Transférez la partie admissible dans l’année où vous la recevez ou dans les 60 jours qui suivent la fin de cette année. Le transfert d’une partie non admissible exige généralement des droits de déduction ordinaires.",
+ "admissibiliteDetaillee": "Le plafond fédéral commence à 2 000 $ par année ou fraction d’année de service admissible avant 1996. Certaines années avant 1989 où vous n’aviez pas acquis de droits aux cotisations patronales à un régime de pension ou de participation différée aux bénéfices ajoutent 1 500 $ chacune. Les transferts admissibles antérieurs peuvent réduire le montant.",
+ "modeDeDemande": "Demandez à l’employeur la portion admissible et à l’administrateur du régime la marche à suivre. Utilisez votre propre REER admissible ou un autre régime permis. Faites concorder le feuillet et la déduction dans la déclaration de l’année où vous recevez l’allocation.",
+ "baseDeCalcul": "Le plafond de base est de 2 000 $ par année ou fraction d’année de service admissible avant 1996. Certaines années de service avant 1989 donnent droit à un montant supplémentaire. Les transferts antérieurs peuvent réduire le montant encore transférable.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, al. 60(j.1)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/faire-transfert/transfert-partie-admissible-allocation-retraite.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-60.html",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/calculer-retenues/determiner-traitement-fiscal/transfert-allocation-retraite.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "rrsp-contribution-deduction",
+   "titre": "Déduction pour régime enregistré d’épargne-retraite (REER)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/rrsp-contribution-deduction/"
+  },
+  {
+   "id": "employee-contributions-to-a-registered-pension-plan",
+   "titre": "Cotisations salariales à un régime de pension agréé",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/employee-contributions-to-a-registered-pension-plan/"
+  }
+ ]
+}

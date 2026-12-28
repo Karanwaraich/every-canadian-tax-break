@@ -1,0 +1,130 @@
+{
+  "edition": "2026-12-12",
+  "portee": "Exemples de propositions et de changements adoptés. Les propositions ne font pas partie des mesures déjà applicables.",
+  "mesures": [
+    {
+      "id": "filing-date",
+      "titre": "Date limite du 15 mai pour produire la déclaration et payer le solde",
+      "etat": "Fédéral · Annonce budgétaire",
+      "proposition": true,
+      "statutLegislatif": "proposé",
+      "verifieLe": "2026-12-06",
+      "resume": "Le budget de 2026 propose une date limite commune du 15 mai pour produire la déclaration T1 et payer le solde à partir de l’année d’imposition 2027, dont la déclaration est généralement produite en 2028. Nous n’avons pas confirmé l’adoption de cette proposition. Pour 2026, retenez le 30 avril 2027 pour la plupart des déclarations des particuliers et des soldes à payer. Les travailleurs autonomes admissibles et leur époux ou conjoint de fait peuvent produire leur déclaration au plus tard le 15 juin 2027. Le solde demeure généralement payable en avril.",
+      "sources": [
+        {
+          "libelle": "Proposition de Finances Canada sur la date de production",
+          "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-fr.html"
+        }
+      ],
+      "fiche": "/fr/lois/#filing-date"
+    },
+    {
+      "id": "north",
+      "titre": "Déductions pour les habitants de régions éloignées",
+      "etat": "Fédéral · Projet de loi à la deuxième lecture",
+      "proposition": true,
+      "statutLegislatif": "proposé",
+      "verifieLe": "2026-12-06",
+      "resume": "L’article 27 du projet de loi C-43 supprimerait le plafond de 20 % du revenu net pour la déduction pour résidence et modifierait d’autres limites. Le texte vise les années d’imposition 2027 et suivantes. Les déductions actuelles demeurent accessibles selon leurs propres règles. N’utilisez pas la déduction bonifiée proposée dans une déclaration de 2026.",
+      "sources": [
+        {
+          "libelle": "Projet de loi C-43, article 27",
+          "url": "https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-43/premiere-lecture"
+        },
+        {
+          "libelle": "Mesures de Finances Canada pour les régions éloignées",
+          "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-fr.html"
+        },
+        {
+          "libelle": "Formulaire T2222 de l’ARC pour l’année visée",
+          "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2222.html"
+        }
+      ],
+      "fiche": "/fr/lois/#north"
+    },
+    {
+      "id": "instalments",
+      "titre": "Hausse des seuils pour les acomptes provisionnels",
+      "etat": "Fédéral · Projet de loi à la deuxième lecture",
+      "proposition": true,
+      "statutLegislatif": "proposé",
+      "verifieLe": "2026-12-06",
+      "resume": "À compter de l’année d’imposition 2028, l’article 61 ferait passer le seuil fédéral des acomptes provisionnels des particuliers de 3 000 $ à 7 500 $ hors Québec et de 1 800 $ à 4 500 $ au Québec. Ces seuils déterminent quand l’impôt doit être payé au cours de l’année. Consultez les règles de l’ARC en vigueur pour savoir si vous devez verser des acomptes.",
+      "sources": [
+        {
+          "libelle": "Projet de loi C-43, article 61",
+          "url": "https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-43/premiere-lecture"
+        },
+        {
+          "libelle": "Critères actuels de l’ARC pour les acomptes provisionnels",
+          "url": "https://www.canada.ca/fr/agence-revenu/services/paiements/paiements-arc/paiements-particuliers/impots-acomptes-provisionnels.html"
+        }
+      ],
+      "fiche": "/fr/lois/#instalments"
+    },
+    {
+      "id": "rate",
+      "titre": "Taux de la première tranche d’imposition fédérale des particuliers",
+      "etat": "Fédéral · Loi sanctionnée le 12 mars 2026",
+      "proposition": false,
+      "statutLegislatif": "adopté",
+      "verifieLe": "2026-12-06",
+      "resume": "Le projet de loi C-4 a reçu la sanction royale le 12 mars 2026. Le taux de la première tranche fédérale est fixé à 14,5 % pour 2025 et à 14 % pour 2026 et les années suivantes. Il s’applique seulement à la partie du revenu dans cette tranche. Le taux est intégré au calcul fédéral, sans demande distincte.",
+      "sources": [
+        {
+          "libelle": "Texte sanctionné du projet de loi C-4",
+          "url": "https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-4/sanction-royal"
+        },
+        {
+          "libelle": "Loi de l’impôt sur le revenu, article 117",
+          "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-117.html"
+        },
+        {
+          "libelle": "Tranches d’imposition de 2026 selon l’ARC",
+          "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html"
+        }
+      ],
+      "fiche": "/fr/lois/#rate"
+    },
+    {
+      "id": "groceries",
+      "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+      "etat": "Fédéral · Loi sanctionnée le 12 février 2026",
+      "proposition": false,
+      "statutLegislatif": "adopté",
+      "verifieLe": "2026-12-06",
+      "resume": "Le projet de loi C-19 a reçu la sanction royale le 12 février 2026. Il augmente les montants maximaux de 25 % pendant cinq années de prestations à compter de juillet 2026. Le supplément ponctuel de 2025-2026 a ses propres règles. Pour juillet 2026 à juin 2027, le montant dépend de votre admissibilité et des données de votre déclaration de 2025. La hausse du maximum prévu par la loi ne donne donc pas le même versement à chaque ménage.",
+      "sources": [
+        {
+          "libelle": "Texte sanctionné du projet de loi C-19",
+          "url": "https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-19/sanction-royal"
+        },
+        {
+          "libelle": "Périodes de prestations de l’ARC",
+          "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-epicerie-besoins-essentiels/dates-versement.html"
+        }
+      ],
+      "fiche": "/fr/lois/#groceries"
+    },
+    {
+      "id": "pei",
+      "titre": "Prestation de l’Île-du-Prince-Édouard pour les besoins essentiels",
+      "etat": "Île-du-Prince-Édouard · Loi adoptée et en vigueur",
+      "proposition": false,
+      "statutLegislatif": "adopté",
+      "verifieLe": "2026-12-06",
+      "resume": "Le 22 juin 2026, la province a confirmé l’adoption du projet de loi 23. La nouvelle prestation minimale s’applique depuis le 1er juillet 2026. Les versements de juillet et d’octobre ont été faits dans le cadre de l’ancien crédit de taxe de vente. L’ARC situe son remplacement en novembre 2026. Vérifiez la période de prestations et les conditions applicables à votre ménage.",
+      "sources": [
+        {
+          "libelle": "Confirmation du ministère des Finances de l’Île-du-Prince-Édouard",
+          "url": "https://www.princeedwardisland.ca/fr/information/finances-et-abordabilite/regime-provincial-dimpot-sur-le-revenu"
+        },
+        {
+          "libelle": "Guide de l’ARC sur les prestations de l’Île-du-Prince-Édouard",
+          "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-ile-prince-edouard.html"
+        }
+      ],
+      "fiche": "/fr/lois/#pei"
+    }
+  ]
+}

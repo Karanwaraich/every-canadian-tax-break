@@ -1,0 +1,150 @@
+{
+ "id": "newfoundland-and-labrador-income-supplement",
+ "langue": "fr-CA",
+ "titre": "Supplément de revenu de Terre-Neuve-et-Labrador",
+ "accroche": "Vous résidez à Terre-Neuve-et-Labrador et votre revenu est faible ou modeste.",
+ "provinceOuTerritoire": "Terre-Neuve-et-Labrador",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Cette prestation provinciale peut atteindre 520 $ par année pour une personne seule ou 589 $ pour un couple, plus 231 $ par enfant de moins de 19 ans. Elle est versée avec l’Allocation canadienne pour l’épicerie et les besoins essentiels. Un montant distinct pour invalidité peut s’ajouter.",
+ "pourQui": "Vous résidez à Terre-Neuve-et-Labrador et votre revenu est faible ou modeste. L’ARC part du revenu net déclaré en 2025 par vous et votre conjoint. Elle rajuste le total pour certains versements liés aux enfants ou au régime d’épargne-invalidité.",
+ "valeur": "Jusqu’à 520 $ par année pour une personne seule ou 589 $ pour un couple. Chaque enfant de moins de 19 ans peut ajouter 231 $.",
+ "demarches": [
+  "Produisez votre déclaration de 2025 même sans impôt à payer. Votre conjoint doit aussi produire la sienne. La demande est généralement automatique.",
+  "Consultez l’avis de prestations de l’ARC. La province verse le supplément avec l’Allocation canadienne pour l’épicerie et les besoins essentiels."
+ ],
+ "exemple": "Sam, 32 ans, vit sans conjoint à Terre-Neuve-et-Labrador. L’ARC retient un revenu de 30 000 $ pour 2025. Sans enfant ni montant pour personne handicapée, Sam reçoit 520 $ pour l’année, soit 130 $ par trimestre.",
+ "aSurveiller": "Les personnes dont le revenu est le plus faible ne touchent pas nécessairement le plein montant de base de 520 $. Si vous ou votre conjoint avez droit au crédit d’impôt pour personnes handicapées, vérifiez aussi le supplément provincial. Il a son propre plafond de revenu. Si vous êtes arrivé au Canada récemment, vérifiez la demande de prestations fédérales destinée aux nouveaux arrivants.",
+ "precautions": [
+  "Les personnes dont le revenu est le plus faible ne touchent pas nécessairement le plein montant de base de 520 $.",
+  "Si vous ou votre conjoint avez droit au crédit d’impôt pour personnes handicapées, vérifiez aussi le supplément provincial. Il a son propre plafond de revenu.",
+  "Si vous êtes arrivé au Canada récemment, vérifiez la demande de prestations fédérales destinée aux nouveaux arrivants."
+ ],
+ "piecesAConserver": [
+  "Votre avis de prestations de l’ARC et, s’il y a lieu, l’avis d’approbation du crédit d’impôt pour personnes handicapées."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-terre-neuve-labrador.html",
+  "https://www.assembly.nl.ca/legislation/sr/regulations/rc160032.htm",
+  "https://www.gov.nl.ca/fin/tax-programs-incentives/personal/income-supplement/",
+  "https://assembly.nl.ca/Legislation/sr/Regulations/rc160032.htm",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-income-supplement/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-income-supplement/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-income-supplement.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-income-supplement.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-07",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "precisionSurLeMontant": "Pour une personne seule sans enfant, le montant de base est de 254 $ si le revenu ne dépasse pas 15 000 $. Il augmente jusqu’à 520 $ à 20 000 $ de revenu et reste à ce niveau jusqu’à 40 000 $. Au-delà de 40 000 $, le paiement familial de base baisse de 9 ¢ par dollar de revenu supplémentaire, jusqu’à zéro.",
+ "admissibiliteDetaillee": "Vous devez habiter à Terre-Neuve-et-Labrador et satisfaire aux conditions de revenu et de situation familiale. L’ARC utilise le revenu familial net rajusté de 2025. Le montant de base commence à 254 $ et atteint 520 $ pour un revenu entre 20 000 $ et 40 000 $. Le versement diminue au-delà de 40 000 $. Pour le revenu rajusté, l’ARC additionne les revenus nets de votre déclaration fédérale de 2025 et de celle de votre conjoint, s’il y a lieu. Elle soustrait la prestation universelle pour la garde d’enfants (PUGE) et les revenus de REEI, puis ajoute les remboursements de ces montants.",
+ "modeDeDemande": "Produisez votre déclaration de 2025, ainsi que votre conjoint s’il y a lieu. L’ARC vérifie l’admissibilité automatiquement. Si vous venez d’arriver au Canada, consultez la demande fédérale pour les nouveaux résidents concernant l’Allocation canadienne pour l’épicerie et les besoins essentiels.",
+ "exceptionADistinguer": "Les personnes ayant les revenus les plus faibles ne reçoivent pas nécessairement le montant de base intégral de 520 $. Si vous ou votre conjoint avez droit au crédit d’impôt pour personnes handicapées, vérifiez le montant provincial supplémentaire pour invalidité, qui a son propre seuil de revenu. Les nouveaux arrivants peuvent consulter la demande fédérale de prestations qui leur est destinée.",
+ "documentsAVerifier": "Conservez votre avis de prestations de l’ARC ainsi que toute confirmation d’admissibilité au crédit d’impôt pour personnes handicapées.",
+ "baseDeCalcul": "Pour une personne seule sans enfant, le montant de base est de 254 $ si le revenu ne dépasse pas 15 000 $. Il augmente jusqu’à 520 $ à 20 000 $ de revenu et reste à ce niveau jusqu’à 40 000 $. Au-delà de 40 000 $, le paiement familial de base baisse de 9 ¢ par dollar de revenu supplémentaire, jusqu’à zéro.",
+ "dispositionApplicable": "Newfoundland and Labrador Income Supplement and Seniors’ Benefit Regulations, art. 3",
+ "loiVerifieeLe": "2026-12-07",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 520,
+  "frequence": "annuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "Montant de base maximal de Terre-Neuve-et-Labrador pour un adulte seul, de juillet 2026 à juin 2027, avant les suppléments. Il est versé avec la prestation fédérale trimestrielle.",
+  "periode": "Juillet 2026 à juin 2027",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-terre-neuve-labrador.html"
+ },
+ "exempleChiffre": {
+  "montant": 520,
+  "unite": "Prestation annuelle",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Sam, 32 ans, vit sans conjoint à Terre-Neuve-et-Labrador. L’ARC retient un revenu de 30 000 $ pour 2025. Sans enfant ni montant pour personne handicapée, Sam reçoit 520 $ pour l’année, soit 130 $ par trimestre.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-terre-neuve-labrador.html",
+  "maximumVerifie": true
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-terre-neuve-labrador.html",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.assembly.nl.ca/legislation/sr/regulations/rc160032.htm",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.gov.nl.ca/fin/tax-programs-incentives/personal/income-supplement/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://assembly.nl.ca/Legislation/sr/Regulations/rc160032.htm",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "newfoundland-and-labrador-seniors-benefit",
+   "titre": "Prestation aux aînés de Terre-Neuve-et-Labrador",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-seniors-benefit/"
+  },
+  {
+   "id": "newfoundland-and-labrador-disability-benefit",
+   "titre": "Prestation pour personnes handicapées de Terre-Neuve-et-Labrador",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/newfoundland-and-labrador-disability-benefit/"
+  }
+ ],
+ "versement": {
+  "idDuGroupe": "canada-groceries-and-essentials-benefit",
+  "nomDuVersement": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+  "composantes": [
+   "canada-groceries-and-essentials-benefit",
+   "newfoundland-and-labrador-income-supplement"
+  ],
+  "memeDepot": true,
+  "precision": "Chaque composante admissible est déjà incluse dans le versement. Ne l’ajoutez pas une deuxième fois au dépôt combiné.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-terre-neuve-labrador.html"
+ }
+}

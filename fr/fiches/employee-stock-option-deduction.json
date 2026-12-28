@@ -1,0 +1,103 @@
+{
+ "id": "employee-stock-option-deduction",
+ "langue": "fr-CA",
+ "titre": "Déduction pour options d’achat d’actions des employés",
+ "accroche": "Vous avez exercé des options d’achat d’actions au travail? Vérifiez la déduction sur votre T4.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Déduction",
+ "resume": "Une déduction de 4 000 $ réduit votre impôt de 1 200 $ à un taux de 30 %.",
+ "pourQui": "Votre employeur vous a accordé des options qui ont donné lieu à un avantage imposable. Votre T4 indique une déduction pour les titres admissibles. Si seul l’avantage y figure, demandez au service de la paie quelles options donnent droit à la déduction.",
+ "valeur": "Une déduction de 4 000 $ réduit votre impôt de 1 200 $ à un taux de 30 %.",
+ "demarches": [
+  "Au bas de chaque T4, cherchez les codes 39 et 41 dans la section « Autres renseignements ». Pour 2025, vérifiez aussi les codes 91 et 92.",
+  "Inscrivez chaque code et son montant une seule fois. Si votre logiciel a déjà importé le T4, vérifiez les montants avant d’en ajouter.",
+  "Vérifiez la déduction pour options d’achat de titres à la ligne 24900. En cas d’écart, demandez au service de la paie de vérifier le feuillet."
+ ],
+ "exemple": "Jon habite en Alberta. Son revenu d’emploi de 88 000 $ comprend un avantage de 8 000 $ au code 38. Le code 39 indique 4 000 $. Il déduit ces 4 000 $ et économise 1 200 $ si ce montant est imposé à 30 %.",
+ "aSurveiller": "La case 14 comprend déjà l’avantage indiqué au code 38 ou 90. Ne l’ajoutez pas une deuxième fois à votre revenu.",
+ "precautions": [
+  "La case 14 comprend déjà l’avantage indiqué au code 38 ou 90. Ne l’ajoutez pas une deuxième fois à votre revenu."
+ ],
+ "piecesAConserver": [
+  "Gardez la convention d’options, la preuve du prix payé pour les actions, votre T4 et les relevés de vente."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-24900-deductions-options-achat-titres.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-110.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/remplir-produire-declarations-renseignements/t4-information-employeurs/feuillet-t4.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-24901-additional-security-options-deduction.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/employee-stock-option-deduction/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/employee-stock-option-deduction/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/employee-stock-option-deduction.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/employee-stock-option-deduction.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deduction"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "La déduction correspond généralement à la moitié de l’avantage lié aux options admissibles. L’économie dépend du taux d’impôt qui s’appliquerait au montant déduit.",
+ "admissibiliteDetaillee": "Votre employeur vous a accordé des options qui ont donné lieu à un avantage imposable. Votre T4 indique une déduction pour les titres admissibles. Si seul l’avantage y figure, demandez au service de la paie quelles options donnent droit à la déduction.",
+ "modeDeDemande": "Pour 2025, vérifiez les codes 39, 41, 91 et 92 du T4 à la ligne 24900. Si un code 91 ou 92 figure sur le T4, vérifiez la ligne 24901. Pour 2026, vérifiez les codes 39 et 41.",
+ "exceptionADistinguer": "La case 14 comprend déjà l’avantage indiqué au code 38 ou 90. Ne l’ajoutez pas une deuxième fois à votre revenu.",
+ "documentsAVerifier": "Gardez la convention d’options, la preuve du prix payé pour les actions, votre T4 et les relevés de vente.",
+ "baseDeCalcul": "La déduction correspond généralement à la moitié de l’avantage lié aux options admissibles. L’économie dépend du taux d’impôt qui s’appliquerait au montant déduit.",
+ "lignesDeDeclaration": [
+  "24900",
+  "24901"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, al. 110(1)d) et d.1)",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-24900-deductions-options-achat-titres.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-110.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/remplir-produire-declarations-renseignements/t4-information-employeurs/feuillet-t4.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-24901-additional-security-options-deduction.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-employment-amount",
+   "titre": "Montant canadien pour emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/"
+  },
+  {
+   "id": "employee-contributions-to-a-registered-pension-plan",
+   "titre": "Cotisations salariales à un régime de pension agréé",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/employee-contributions-to-a-registered-pension-plan/"
+  }
+ ]
+}

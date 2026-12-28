@@ -1,0 +1,93 @@
+{
+ "id": "federal-dividend-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt fédéral pour dividendes",
+ "accroche": "Vous avez reçu des dividendes imposables d’une société canadienne imposable, généralement dans un compte de placement non enregistré.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les dividendes canadiens imposables peuvent donner droit à un crédit fédéral qui tient compte de l’impôt déjà payé par la société. Le montant dépend du type de dividende.",
+ "pourQui": "Vous avez reçu des dividendes imposables d’une société canadienne imposable, généralement dans un compte de placement non enregistré.",
+ "valeur": "Le crédit fédéral indiqué sur votre feuillet réduit l’impôt fédéral à payer.",
+ "demarches": [
+  "Inscrivez dans votre logiciel le dividende imposable et le crédit indiqués sur votre feuillet.",
+  "Si vous n’avez pas de feuillet, utilisez la feuille de calcul de l’ARC."
+ ],
+ "exemple": "Ravi gagne 62 000 $ en Ontario. Son feuillet de dividendes indique un crédit fédéral de 90 $. S’il doit assez d’impôt fédéral, ce crédit réduit sa facture de 90 $.",
+ "aSurveiller": "Les dividendes versés par des sociétés étrangères ne sont pas admissibles.",
+ "precautions": [
+  "Les dividendes versés par des sociétés étrangères ne sont pas admissibles."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets de placement ou vos relevés de dividendes."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-40425-credit-impot-federal-dividendes.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Demandez le crédit dans la déclaration où vous inscrivez le dividende canadien imposable. Pour la plupart des particuliers, la déclaration de 2026 doit être produite au plus tard le 30 avril 2027.",
+ "admissibiliteDetaillee": "Le dividende doit provenir d’une société canadienne imposable et être inclus dans votre déclaration. Les dividendes étrangers sont exclus.",
+ "modeDeDemande": "Inscrivez le dividende imposable et le crédit indiqués sur vos feuillets. Sans feuillet, utilisez la feuille de travail fédérale pour calculer le montant de la ligne 40425.",
+ "baseDeCalcul": "Utilisez le dividende imposable et le crédit correspondant. Le taux du crédit diffère selon qu’il s’agit de dividendes déterminés ou d’autres dividendes canadiens.",
+ "lignesDeDeclaration": [
+  "40425"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 121",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-40425-credit-impot-federal-dividendes.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "investment-interest-and-management-fees",
+   "titre": "Intérêts et frais de gestion liés aux placements",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/investment-interest-and-management-fees/"
+  },
+  {
+   "id": "federal-foreign-tax-credit",
+   "titre": "Crédit fédéral pour impôt étranger",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit/"
+  }
+ ]
+}

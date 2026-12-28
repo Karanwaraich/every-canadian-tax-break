@@ -1,0 +1,89 @@
+{
+ "id": "new-brunswick-child-tax-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation fiscale pour enfants du Nouveau-Brunswick",
+ "accroche": "Vous prenez soin d’un enfant de moins de 18 ans au Nouveau-Brunswick.",
+ "provinceOuTerritoire": "Nouveau-Brunswick",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Les familles admissibles reçoivent un versement provincial mensuel non imposable avec l’Allocation canadienne pour enfants. Un supplément lié au revenu de travail ou un supplément scolaire annuel peut s’ajouter.",
+ "pourQui": "Vous prenez soin d’un enfant de moins de 18 ans au Nouveau-Brunswick. L’ARC tient compte de votre revenu et de celui de votre conjoint, s’il y a lieu.",
+ "valeur": "Le montant dépend du revenu retenu par l’ARC et du nombre d’enfants. Un enfant admissible au supplément scolaire peut donner droit à 100 $ de plus.",
+ "demarches": [
+  "Demandez l’Allocation canadienne pour enfants. Tenez les déclarations des deux conjoints à jour afin que l’ARC puisse établir le versement provincial."
+ ],
+ "exemple": "Max vit au Nouveau-Brunswick avec un enfant né en 2018. L’ARC retient un revenu familial de 19 000 $ pour 2025. Max reçoit 100 $ de plus pour la rentrée scolaire en juillet 2026.",
+ "aSurveiller": "Le supplément scolaire a ses propres critères d’âge et de revenu.",
+ "precautions": [
+  "Le supplément scolaire a ses propres critères d’âge et de revenu."
+ ],
+ "piecesAConserver": [
+  "Votre avis de prestations pour enfants, la date de naissance de l’enfant et les déclarations de revenus de l’année précédente."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouveau-brunswick.html",
+  "https://laws.gnb.ca/en/document/cs/N-6.001",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-child-tax-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-child-tax-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-child-tax-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-child-tax-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "Vous devez prendre soin d’un enfant admissible de moins de 18 ans au Nouveau-Brunswick. Le revenu familial détermine le versement de base. Les suppléments ont leurs propres conditions de revenu familial, de revenu de travail ou d’âge de l’enfant.",
+ "modeDeDemande": "Demandez l’allocation canadienne pour enfants, puis produisez les déclarations annuelles des deux conjoints, s’il y a lieu. L’ARC utilise ces renseignements pour calculer les montants provinciaux. Ne présentez pas de demande séparée pour chaque supplément. Pour cette période, l’ARC utilise la déclaration de 2025.",
+ "baseDeCalcul": "L’ARC se base sur le revenu net inscrit dans les déclarations de l’année précédente des adultes et applique les ajustements prévus pour les prestations. Le supplément pour la rentrée scolaire a son propre seuil de revenu.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu du Nouveau-Brunswick, art. 51",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouveau-brunswick.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws.gnb.ca/en/document/cs/N-6.001",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

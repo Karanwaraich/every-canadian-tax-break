@@ -1,0 +1,89 @@
+{
+ "id": "nova-scotia-tax-refund-for-skilled-trades-and-occupations",
+ "langue": "fr-CA",
+ "titre": "Remboursement d’impôt de la Nouvelle-Écosse pour certains métiers spécialisés et professions",
+ "accroche": "Vous aviez moins de 30 ans au début de 2025, avez occupé un poste admissible et avez produit votre déclaration comme résident de la Nouvelle-Écosse.",
+ "provinceOuTerritoire": "Nouvelle-Écosse",
+ "periode": "Année d’imposition 2025",
+ "theme": "Travail",
+ "typeDeMesure": "Remboursement d’impôt",
+ "resume": "Le programme MOST rembourse l’impôt provincial payé sur un maximum de 50 000 $ de revenu admissible dans certains métiers, postes en soins infirmiers et professions du cinéma.",
+ "pourQui": "Vous aviez moins de 30 ans au début de 2025, avez occupé un poste admissible et avez produit votre déclaration comme résident de la Nouvelle-Écosse. Vérifiez votre occupation dans la liste provinciale des métiers spécialisés, du cinéma ou des soins infirmiers.",
+ "valeur": "Vous pouvez récupérer l’impôt de la Nouvelle-Écosse payé sur un maximum de 50 000 $ de revenu de travail admissible.",
+ "demarches": [
+  "Produisez d’abord votre déclaration de 2025.",
+  "Après réception de l’avis de cotisation de l’ARC, présentez la demande à la Nouvelle-Écosse au plus tard le 30 juin 2027."
+ ],
+ "exemple": "Kai, 24 ans, vit en Nouvelle-Écosse. Son salaire de 46 000 $ en 2025 provient entièrement d’un métier admissible. Son impôt provincial final est de 2 400 $. Tout son revenu est admissible et se situe sous le plafond de 50 000 $. Le programme MOST lui rembourse 2 400 $.",
+ "aSurveiller": "La demande en cours porte sur les revenus de 2025, même si la date limite pour la présenter tombe en 2027.",
+ "precautions": [
+  "La demande en cours porte sur les revenus de 2025, même si la date limite pour la présenter tombe en 2027."
+ ],
+ "piecesAConserver": [
+  "Votre avis de cotisation de 2025, vos feuillets, les renseignements sur votre employeur et la preuve de tout permis exigé."
+ ],
+ "sources": [
+  "https://www.novascotia.ca/more-opportunity-skilled-trades-and-occupations-tax-refund",
+  "https://novascotia.ca/just/regulations/regs/incsto.htm",
+  "https://novascotia.ca/finance/en/home/taxation/tax101/docs/most-guidelines.pdf"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-tax-refund-for-skilled-trades-and-occupations/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-tax-refund-for-skilled-trades-and-occupations/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-tax-refund-for-skilled-trades-and-occupations.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-tax-refund-for-skilled-trades-and-occupations.md"
+ },
+ "annees": [
+  2025
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "rebate"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025",
+ "admissibiliteDetaillee": "Pour 2025, vous devez respecter le critère d’âge, avoir travaillé en Nouvelle-Écosse pour un employeur admissible et produire une déclaration à titre de résident de la province. Une personne de 29 ans au 1ᵉʳ janvier 2025 peut être admissible. Les métiers et les soins infirmiers sont assujettis à des exigences de certification ou de permis.",
+ "modeDeDemande": "Après réception de votre avis de cotisation de l’ARC, faites une demande distincte auprès de la Nouvelle-Écosse au plus tard le 30 juin 2027 pour le revenu de 2025. Vérifiez votre emploi dans la liste provinciale des professions admissibles.",
+ "precisionLegislative": "Au moment de la vérification, le formulaire portait sur l’année d’imposition 2025. Il doit être remis au plus tard le 30 juin 2027.",
+ "exceptionADistinguer": "La demande disponible porte sur le revenu de 2025. Présentez-la après la cotisation de l’ARC et au plus tard le 30 juin 2027. Lors de la vérification, la province n’avait pas publié de demande pour les revenus de 2026 sur la page du programme.",
+ "baseDeCalcul": "La province retient un maximum de 50 000 $ de rémunération. Le remboursement correspond à l’impôt provincial sur la rémunération admissible.",
+ "dispositionApplicable": "Nova Scotia Tax Refund for Skilled Trades and Occupations Regulations, art. 4–8 et 10",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.novascotia.ca/more-opportunity-skilled-trades-and-occupations-tax-refund",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://novascotia.ca/just/regulations/regs/incsto.htm",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://novascotia.ca/finance/en/home/taxation/tax101/docs/most-guidelines.pdf",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-employment-amount",
+   "titre": "Montant canadien pour emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/"
+  },
+  {
+   "id": "labour-mobility-deduction-for-tradespeople",
+   "titre": "Déduction pour la mobilité de la main-d’œuvre pour les gens de métier",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/labour-mobility-deduction-for-tradespeople/"
+  }
+ ]
+}

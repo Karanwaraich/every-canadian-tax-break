@@ -1,0 +1,156 @@
+{
+ "id": "medical-expense-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit fédéral pour frais médicaux",
+ "accroche": "Vos assurances ont laissé une partie de la facture à votre charge?",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Santé et handicap",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Regroupez les frais admissibles que vous avez payés de votre poche pendant 12 mois consécutifs se terminant dans l’année d’imposition. Pour vous, votre conjoint et vos enfants de moins de 18 ans, le seuil est le moindre de 3 % de votre revenu net et de 2 890 $ en 2026 (2 834 $ en 2025).",
+ "pourQui": "Vous ou votre conjoint avez payé des soins admissibles pour vous, votre conjoint ou vos enfants de moins de 18 ans. Pour ces personnes, vos frais doivent dépasser le plus petit de deux montants en 2026. Ce sont 2 890 $ et 3 % du revenu net de la personne qui fait la demande. Utilisez la ligne 23600 de sa déclaration fédérale.",
+ "valeur": "En 2026, chaque dollar de frais au-dessus du seuil peut réduire votre impôt fédéral de 14 ¢, jusqu’à ce que cet impôt tombe à zéro. Au Québec, l’abattement fédéral ramène généralement l’économie à environ 11,7 % de cet excédent. Le crédit québécois se calcule à part.",
+ "demarches": [
+  "Comparez vos reçus aux relevés de votre assureur. Si le dentiste a facturé 800 $ et que votre assurance a couvert 500 $, inscrivez 300 $ dans votre logiciel.",
+  "Essayez la période de juillet 2025 à juin 2026 si elle regroupe vos plus grosses factures. Excluez les frais déjà demandés ou qui vous seront remboursés.",
+  "En couple, faites un essai avec chaque déclaration. Comparez le total de vos deux impôts et gardez les frais dans une seule déclaration."
+ ],
+ "exemple": "À Montréal, Léa a un revenu net de 50 000 $ et paie 3 000 $ de soins dentaires admissibles après assurance. Son seuil est de 1 500 $. Les 1 500 $ restants lui font économiser environ 175 $ d’impôt fédéral après l’abattement du Québec, si elle doit assez d’impôt.",
+ "aSurveiller": "Excluez les sommes que votre assureur peut vous rembourser. Ne réclamez pas de nouveau des frais déjà utilisés lors d’une demande antérieure. Certaines primes d’assurance maladie privée payées de votre poche peuvent être admissibles.",
+ "precautions": [
+  "Excluez les sommes que votre assureur peut vous rembourser.",
+  "Ne réclamez pas de nouveau des frais déjà utilisés lors d’une demande antérieure.",
+  "Certaines primes d’assurance maladie privée payées de votre poche peuvent être admissibles."
+ ],
+ "piecesAConserver": [
+  "Les reçus, les relevés d’assurance et les ordonnances exigées, s’il y a lieu."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/lignes-33099-33199-frais-medicaux-admissibles-vous-pouvez-demander-votre-declaration-revenus.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-118.2.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+  "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/medical-expenses/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "health-and-disability",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Comparez les frais admissibles payés au cours de toute période de 12 mois consécutifs qui se termine en 2026. Vous pourriez choisir, par exemple, la période du 1ᵉʳ novembre 2025 au 31 octobre 2026. Conservez vos preuves de paiement et excluez les frais déjà demandés. Vous pouvez choisir une autre date que le 31 décembre. Pour une personne décédée dans l’année, une période de 24 mois qui comprend la date du décès peut être admissible.",
+ "admissibiliteDetaillee": "Les dépenses doivent figurer sur la liste des frais admissibles de l’ARC et ne pas avoir déjà servi à une demande. Seule la partie non remboursée compte généralement. Un calcul distinct s’applique aux autres personnes à charge.",
+ "modeDeDemande": "Utilisez les lignes 33099 et 33199, selon le cas. Si l’un ou l’autre des conjoints peut faire la demande, comparez les deux déclarations. Gardez les reçus et les ordonnances exigées.",
+ "baseDeCalcul": "Additionnez vos frais admissibles. Soustrayez 2 890 $ ou 3 % de votre revenu net, selon le montant le moins élevé. Multipliez le reste par 14 %. Si vous subvenez aux besoins d’une autre personne, son revenu peut servir à calculer un seuil distinct.",
+ "baseDeCalculParProvince": {
+  "Québec": "Si vous habitez au Québec, multipliez les frais qui dépassent le seuil fédéral par 14 %, puis par 83,5 %. Le seuil est différent dans la déclaration du Québec. Additionnez votre revenu net et celui de la personne qui était votre conjoint ou conjointe à la fin de l’année, selon vos déclarations du Québec. Seule la partie des frais qui dépasse 3 % de ce total donne droit au crédit provincial."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, chaque dollar de frais admissibles au-delà du seuil fédéral peut réduire l’impôt fédéral d’environ 11,7 ¢. Le crédit québécois a son propre seuil."
+ },
+ "lignesDeDeclaration": [
+  "33099",
+  "33199"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118.2(1)–(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "exempleChiffre": {
+  "montant": 210,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "Année d’imposition 2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Une personne qui habite en Ontario et a un revenu net de 50 000 $ paie 3 000 $ de frais admissibles non remboursés durant une période de 12 mois se terminant en 2026. Le seuil est le moins élevé de 2 890 $ et de 3 % du revenu net, soit 1 500 $ ici. Les 1 500 $ restants donnent un crédit de 210 $ au taux de 14 %, à condition d’avoir assez d’impôt fédéral à payer.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/lignes-33099-33199-frais-medicaux-admissibles-vous-pouvez-demander-votre-declaration-revenus.html",
+   "usage": [
+    "Règles du programme",
+    "Documentation complémentaire",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-118.2.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Documentation complémentaire",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/medical-expenses/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "echeances": [
+  {
+   "date": "2026-12-31",
+   "nature": "Vérification",
+   "page": "https://everycanadiantaxbreak.com/fr/echeances/31-decembre/",
+   "source": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-118.2.html"
+  }
+ ],
+ "autresSituations": [
+  {
+   "question": "Et si mes frais sont inférieurs au seuil?",
+   "reponse": "Maya a un revenu net de 50 000 $. Son seuil est de 1 500 $. Si elle a payé 1 200 $ après le remboursement de l’assurance, ses frais ne dépassent pas le seuil. Son crédit fédéral pour ces frais est donc de 0 $."
+  },
+  {
+   "question": "Et si mon assurance a remboursé une partie de la facture?",
+   "reponse": "Si le dentiste facture 3 000 $ et que l’assurance rembourse 1 000 $, comptez les 2 000 $ que vous avez payés. Avec un seuil de 1 500 $, le crédit porte sur 500 $. En Ontario, cela peut réduire votre impôt fédéral de 70 $ si vous en devez assez."
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "refundable-medical-expense-supplement",
+   "titre": "Supplément remboursable pour frais médicaux",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/refundable-medical-expense-supplement/"
+  },
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  }
+ ]
+}

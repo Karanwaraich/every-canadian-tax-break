@@ -1,0 +1,136 @@
+{
+ "id": "quebec-senior-assistance-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour soutien aux aînés",
+ "accroche": "Vous ou votre conjoint avez au moins 70 ans? Produisez votre déclaration, même sans impôt à payer.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Crédit remboursable",
+ "resume": "Les résidents admissibles du Québec âgés de 70 ans ou plus et certains couples peuvent obtenir un crédit remboursable qui varie selon le revenu.",
+ "pourQui": "Vous ou votre conjoint devez notamment avoir au moins 70 ans à la fin de 2026 et remplir les conditions de résidence et de statut. Votre revenu familial détermine combien vous recevez.",
+ "valeur": "Jusqu’à 2 000 $ pour une personne admissible ou 4 000 $ pour deux conjoints admissibles. Le montant baisse au-delà de 28 405 $ de revenu pour une personne seule ou de 46 200 $ pour un couple.",
+ "demarches": [
+  "Produisez votre déclaration du Québec. Si vous avez un conjoint, veillez à ce qu’il produise aussi la sienne.",
+  "Revenu Québec calcule le crédit même si vous ne le demandez pas. Vérifiez ensuite votre avis de cotisation."
+ ],
+ "exemple": "Luc, 73 ans, vit seul au Québec. Son revenu familial de 2026 est de 27 000 $. Il remplit les autres conditions et reçoit le plein crédit de 2 000 $.",
+ "aSurveiller": "Les seuils de revenu ne sont pas les mêmes pour les couples et les personnes âgées célibataires.",
+ "precautions": [
+  "Les seuils de revenu ne sont pas les mêmes pour les couples et les personnes âgées célibataires."
+ ],
+ "piecesAConserver": [
+  "Votre avis de cotisation du Québec et toute entente pour partager le crédit."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/aide-par-ligne/451-a-480-remboursement-ou-solde-a-payer/ligne-463/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-463/",
+  "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_61_104",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/senior-assistance-tax-credit/amount-of-the-credit/",
+  "https://www.finances.gouv.qc.ca/Budget_and_update/budget/documents/Budget2627_BudgetSpeech.pdf#page=18"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-senior-assistance-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-senior-assistance-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-senior-assistance-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-senior-assistance-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "retirement",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "En 2026, le maximum est de 2 000 $ pour une personne âgée admissible. La réduction selon le revenu commence à 28 405 $ pour une personne seule et à 46 200 $ pour un couple. Le taux de réduction est de 5,47 %.",
+ "admissibiliteDetaillee": "Vous ou votre conjoint admissible devez avoir au moins 70 ans à la fin de l’année et respecter les conditions de résidence et de statut au Québec. Pour un couple, le calcul diffère selon qu’un seul conjoint ou les deux sont admissibles.",
+ "modeDeDemande": "Vous et votre conjoint, s’il y a lieu, devez produire votre déclaration du Québec. Revenu Québec calcule le montant. Les conjoints admissibles qui souhaitent se le partager peuvent tous deux signer le formulaire TP-1029.SA. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "En 2026, le crédit d’une personne âgée admissible sans conjoint commence à diminuer lorsque le revenu net de sa déclaration du Québec dépasse 28 405 $.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 4000
+ },
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 1029.8.61.104",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 2000,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Crédit remboursable de 2026 pour une personne seule admissible vivant au Québec, âgée de 70 ans ou plus à la fin de l’année et dont le revenu familial est de 28 405 $ ou moins. Le crédit diminue au-delà de ce seuil.",
+  "periode": "2026",
+  "source": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf"
+ },
+ "exempleChiffre": {
+  "montant": 2000,
+  "unite": "Crédit d’impôt remboursable",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Crédit remboursable de 2026 pour une personne seule admissible vivant au Québec, âgée de 70 ans ou plus à la fin de l’année et dont le revenu familial est de 28 405 $ ou moins. Le crédit diminue au-delà de ce seuil.",
+  "source": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf"
+ },
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/aide-par-ligne/451-a-480-remboursement-ou-solde-a-payer/ligne-463/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-463/",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_61_104",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+   "usage": [
+    "Montants et paramètres",
+    "Illustration"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/senior-assistance-tax-credit/amount-of-the-credit/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_and_update/budget/documents/Budget2627_BudgetSpeech.pdf#page=18",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "quebec-home-support-services-for-seniors",
+   "titre": "Crédit d’impôt pour maintien à domicile des aînés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors/"
+  },
+  {
+   "id": "age-amount-for-people-65-and-older",
+   "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/"
+  }
+ ]
+}

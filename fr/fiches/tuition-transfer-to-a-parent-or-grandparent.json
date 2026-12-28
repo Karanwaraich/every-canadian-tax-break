@@ -1,0 +1,90 @@
+{
+ "id": "tuition-transfer-to-a-parent-or-grandparent",
+ "langue": "fr-CA",
+ "titre": "Transfert des frais de scolarité à un parent ou à un grand-parent",
+ "accroche": "Une partie de vos frais de scolarité de l’année demeure inutilisée après le montant que vous devez déduire de votre propre impôt.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Études",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Un étudiant peut transférer à un proche admissible jusqu’à 5 000 $ de frais de scolarité fédéraux de l’année, moins la partie qu’il doit utiliser dans sa propre déclaration.",
+ "pourQui": "Une partie de vos frais de scolarité de l’année demeure inutilisée après le montant que vous devez déduire de votre propre impôt.",
+ "valeur": "Le transfert de 1 000 $ de frais admissibles peut réduire l’impôt fédéral d’un proche de 140 $, avant l’abattement du Québec.",
+ "demarches": [
+  "Inscrivez d’abord le certificat de l’établissement. Désignez le montant à transférer.",
+  "Le parent ou le grand-parent inscrit ce même montant dans sa déclaration."
+ ],
+ "exemple": "Anya gagne 65 000 $ en Saskatchewan. Son enfant utilise d’abord les frais de scolarité nécessaires pour son propre impôt, puis signe le transfert de 2 000 $ de frais de l’année à Anya. Elle peut économiser 280 $ d’impôt fédéral si elle en doit autant.",
+ "aSurveiller": "Les frais de scolarité inutilisés d’une année antérieure ne peuvent pas être transférés à un parent.",
+ "precautions": [
+  "Les frais de scolarité inutilisés d’une année antérieure ne peuvent pas être transférés à un parent."
+ ],
+ "piecesAConserver": [
+  "Le certificat de l’établissement d’enseignement et l’autorisation de transfert signée par l’étudiant."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-32400-frais-scolarite-montant-relatif-etudes-montant-manuels-transferes-enfant.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/tuition-transfer-to-a-parent-or-grandparent/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/tuition-transfer-to-a-parent-or-grandparent/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/tuition-transfer-to-a-parent-or-grandparent.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/tuition-transfer-to-a-parent-or-grandparent.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "education",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "Seuls les frais admissibles de l’année courante sont transférables. L’étudiant désigne un seul bénéficiaire et ne peut pas transférer un montant reporté d’une année antérieure. Des règles particulières s’appliquent si son conjoint demande certains crédits.",
+ "modeDeDemande": "L’étudiant remplit l’annexe 11 et signe la désignation sur son certificat de scolarité. Le parent ou grand-parent désigné demande le transfert à la ligne 32400. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Pour un transfert admissible de l’année courante, multipliez le montant transféré par 14 % en 2026. Au fédéral, le plafond de transfert est de 5 000 $, moins la partie dont l’étudiant a besoin pour réduire son propre impôt.",
+ "lignesDeDeclaration": [
+  "32400"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118.9",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-32400-frais-scolarite-montant-relatif-etudes-montant-manuels-transferes-enfant.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  },
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  }
+ ]
+}

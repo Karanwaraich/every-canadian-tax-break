@@ -1,0 +1,90 @@
+{
+ "id": "renting-out-a-former-principal-residence",
+ "langue": "fr-CA",
+ "titre": "Mise en location d’une ancienne résidence principale",
+ "accroche": "Vous avez transformé votre résidence principale en immeuble locatif.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Le choix prévu au paragraphe 45(2) peut reporter la constatation d’un gain lorsque vous commencez à louer votre résidence. Jusqu’à quatre années de location peuvent aussi donner droit à l’exemption pour résidence principale.",
+ "pourQui": "Vous avez transformé votre résidence principale en immeuble locatif. Vous pourriez reporter la vente réputée qui aurait normalement lieu au moment du changement d’usage. Sous certaines conditions, vous pouvez encore désigner le logement comme résidence principale pendant un maximum de quatre années de location.",
+ "valeur": "Vous pouvez reporter l’impôt sur le gain au moment du changement d’usage. L’économie définitive dépendra de la vente.",
+ "demarches": [
+  "Joignez une lettre signée à votre déclaration de l’année du changement d’usage pour informer l’ARC de votre choix.",
+  "Continuez de déclarer vos loyers et vos dépenses chaque année."
+ ],
+ "exemple": "Noah gagne 68 000 $ en Alberta. Quand il met sa maison en location, elle a pris 80 000 $ de valeur. S’il fait le choix fiscal requis, le changement d’usage ne donne lieu à aucun gain imposable cette année-là.",
+ "aSurveiller": "Demander une déduction pour amortissement sur l’immeuble met généralement fin à ce choix fiscal.",
+ "precautions": [
+  "Demander une déduction pour amortissement sur l’immeuble met généralement fin à ce choix fiscal."
+ ],
+ "piecesAConserver": [
+  "Une copie de la lettre signée confirmant votre choix, les relevés de location et la valeur de la résidence au changement d’usage."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/renseignements-techniques/impot-revenu/folios-impot-revenu/serie-1-particuliers/folio-3-questions-liees-a-unite-familiale/folio-impot-revenu-s1-f3-c2-residence-principale.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-45.html?wbdisable=true",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-54.1.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/renting-out-a-former-principal-residence/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/renting-out-a-former-principal-residence/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/renting-out-a-former-principal-residence.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/renting-out-a-former-principal-residence.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "housing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Envoyez normalement le choix signé en vertu du paragraphe 45(2) avec la déclaration de l’année où votre résidence principale est devenue un bien locatif.",
+ "admissibiliteDetaillee": "En règle générale, vous devez résider au Canada pour chaque année désignée et ne pouvez désigner une autre résidence pour la même année. Demander la déduction pour amortissement sur l’habitation peut mettre fin au choix. Une réinstallation admissible pour un emploi peut prolonger la limite habituelle de quatre années de désignation.",
+ "modeDeDemande": "Joignez une lettre de choix signée à la déclaration de l’année du changement d’usage. Continuez à déclarer les revenus de location et vérifiez les conditions avant de demander la déduction pour amortissement.",
+ "baseDeCalcul": "Le choix reporte la vente réputée du bien. Une éventuelle exemption dépend de votre résidence, des années désignées et des autres conditions.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 45(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/renseignements-techniques/impot-revenu/folios-impot-revenu/serie-1-particuliers/folio-3-questions-liees-a-unite-familiale/folio-impot-revenu-s1-f3-c2-residence-principale.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-45.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-54.1.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "principal-residence-exemption",
+   "titre": "Exemption pour résidence principale",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/principal-residence-exemption/"
+  },
+  {
+   "id": "nonresident-election-for-canadian-rental-income",
+   "titre": "Choix fiscal pour les non-résidents qui touchent des revenus de location au Canada",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/nonresident-election-for-canadian-rental-income/"
+  }
+ ]
+}

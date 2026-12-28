@@ -1,0 +1,98 @@
+{
+ "id": "amount-for-an-eligible-dependant",
+ "langue": "fr-CA",
+ "titre": "Montant pour une personne à charge admissible",
+ "accroche": "Vous étiez célibataire, séparé, divorcé ou veuf et subveniez aux besoins d’une personne apparentée admissible qui habitait avec vous.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Une personne seule ou séparée qui subvient aux besoins d’un proche vivant chez elle peut demander ce crédit pour une personne à charge admissible.",
+ "pourQui": "Vous étiez célibataire, séparé, divorcé ou veuf et subveniez aux besoins d’une personne apparentée admissible qui habitait avec vous. Des restrictions s’appliquent aux demandes partagées et aux pensions alimentaires.",
+ "valeur": "Le crédit diminue lorsque le revenu de la personne à charge augmente. L’économie ne peut pas dépasser l’impôt que vous devez.",
+ "demarches": [
+  "Indiquez votre situation conjugale et le revenu de la personne à charge.",
+  "Vérifiez si une autre personne peut demander le même montant."
+ ],
+ "exemple": "Noah gagne 50 000 $ au Manitoba. Sans conjoint, il subvient aux besoins de son enfant qui habite avec lui. Après le calcul fondé sur le revenu, il lui reste un montant admissible de 1 000 $. Son impôt fédéral diminue de 140 $ s’il en doit autant.",
+ "aSurveiller": "Deux personnes ne peuvent pas chacune demander le montant pour la même personne à charge. Vérifiez les règles en cas de garde partagée.",
+ "precautions": [
+  "Deux personnes ne peuvent pas chacune demander le montant pour la même personne à charge. Vérifiez les règles en cas de garde partagée."
+ ],
+ "piecesAConserver": [
+  "Le revenu de la personne à charge, les dates de cohabitation et toute entente de pension alimentaire."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30400-montant-personne-a-charge-admissible.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/depenses-fiscales/2026/partie-3.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/amount-for-an-eligible-dependant/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/amount-for-an-eligible-dependant/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/amount-for-an-eligible-dependant.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/amount-for-an-eligible-dependant.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "Vous devez généralement tenir le logement, y habiter avec le proche et subvenir à ses besoins. Des critères touchent l’état matrimonial, le lien de parenté, l’âge ou la déficience. Une seule demande est permise par ménage. La pension alimentaire pour enfants et la garde partagée peuvent restreindre le droit au crédit.",
+ "modeDeDemande": "Répondez aux questions d’admissibilité de la ligne 30400, puis remplissez l’annexe 5. En garde partagée, coordonnez la demande avec l’autre personne qui pourrait être admissible. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "L’économie diminue à mesure que le revenu de la personne à charge augmente. Elle ne peut pas dépasser l’impôt que vous auriez à payer.",
+ "lignesDeDeclaration": [
+  "30400"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(1)(b)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30400-montant-personne-a-charge-admissible.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/depenses-fiscales/2026/partie-3.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "caregiver-amount-for-a-partner-or-eligible-adult-dependant",
+   "titre": "Montant canadien pour aidants naturels pour un conjoint ou une personne à charge admissible de 18 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-partner-or-eligible-adult-dependant/"
+  },
+  {
+   "id": "spouse-or-common-law-partner-amount",
+   "titre": "Montant pour époux ou conjoint de fait",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/spouse-or-common-law-partner-amount/"
+  }
+ ]
+}

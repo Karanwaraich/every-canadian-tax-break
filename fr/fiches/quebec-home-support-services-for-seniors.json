@@ -1,0 +1,106 @@
+{
+ "id": "quebec-home-support-services-for-seniors",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour maintien à domicile des aînés",
+ "accroche": "Vous avez 70 ans ou plus? Certains services à domicile peuvent vous coûter moins cher.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Santé et handicap",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "En 2026, le Québec couvre 40 % des frais admissibles de maintien à domicile des aînés, contre 39 % en 2025. Les plafonds et les réductions selon le revenu varient selon le ménage et le lieu de résidence.",
+ "pourQui": "Vous résidiez au Québec à la fin de 2026. Si vous avez eu 70 ans pendant l’année, comptez les services rendus à partir de votre anniversaire.",
+ "valeur": "Le crédit de 2026 peut atteindre 40 % des dépenses admissibles. Les plafonds, le revenu familial et le degré d’autonomie peuvent changer le montant.",
+ "demarches": [
+  "Dans votre déclaration du Québec, indiquez votre type de logement et les services payés. Servez-vous des factures ou de l’annexe au bail, selon le cas.",
+  "Déclarez les avances reçues. Si vous êtes en couple au 31 décembre, une seule personne demande le crédit pour le couple."
+ ],
+ "exemple": "Lou a 72 ans et un revenu de 30 000 $ au Québec. Il paie 1 000 $ pour des services admissibles. Au plein taux de 40 %, son crédit est de 400 $ avant les avances.",
+ "aSurveiller": "Si vous avez eu 70 ans cette année, comptez les services reçus à partir de votre anniversaire.",
+ "precautions": [
+  "Si vous avez eu 70 ans cette année, comptez les services reçus à partir de votre anniversaire."
+ ],
+ "piecesAConserver": [
+  "Les factures, la preuve du paiement des services à domicile et tout avis de versements anticipés."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-maintien-a-domicile/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-458/",
+  "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_61_5",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+  "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Budget/2425/Budget2425_BudgetPlan.pdf#page=51"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "health-and-disability",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "En 2026, les deux seuils de revenu du ménage servant à réduire le crédit sont de 72 465 $ et de 117 395 $. Vérifiez quelle réduction s’applique, surtout si l’un des conjoints est non autonome.",
+ "admissibiliteDetaillee": "Vous résidiez au Québec et aviez au moins 70 ans à la fin de l’année. Si vous avez eu 70 ans en cours d’année, seuls les services fournis à partir de votre anniversaire sont admissibles.",
+ "modeDeDemande": "Suivez les instructions de la ligne 458 de la déclaration du Québec et de l’annexe J. Si les deux conjoints sont admissibles, un seul demande le crédit pour le couple. Tenez compte des versements anticipés reçus. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "En 2026, le crédit correspond à 40 % des dépenses admissibles de maintien à domicile, sous réserve des plafonds de dépenses et d’une réduction selon le revenu.",
+ "lignesDeDeclaration": [
+  "458"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 1029.8.61.5",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-maintien-a-domicile/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-458/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_61_5",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Budget/2425/Budget2425_BudgetPlan.pdf#page=51",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-accessibility-tax-credit",
+   "titre": "Crédit d’impôt pour l’accessibilité domiciliaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-accessibility-tax-credit/"
+  },
+  {
+   "id": "quebec-independent-living-tax-credit-for-seniors",
+   "titre": "Crédit d’impôt pour frais engagés par un aîné pour maintenir son autonomie",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-independent-living-tax-credit-for-seniors/"
+  }
+ ]
+}

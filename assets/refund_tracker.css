@@ -1,0 +1,30 @@
+#rt-panel [hidden]{display:none!important}
+#rt-panel p,#rt-panel li,#rt-panel dd{max-width:65ch;line-height:1.55}
+#rt-panel a{font-weight:600;text-underline-offset:.17em}
+.rt-accounts,.rt-agencies,.rt-buttons{display:flex;gap:.35rem 1.15rem;flex-wrap:wrap;align-items:center}
+.rt-accounts a,#rt-next a{display:inline-flex;min-height:44px;align-items:center;color:var(--red)}
+#rt-check{border-block:2px solid var(--ink);padding:.9rem 0 1.3rem;margin-top:.65rem}
+#rt-panel #rt-title{margin:.2rem 0}
+#rt-check fieldset{padding:0;border:0;margin:1rem 0 0;min-width:0}
+#rt-check legend,#rt-check label{display:block;font-size:1rem;font-weight:650;padding:0;margin:.95rem 0 .4rem}
+#rt-check legend{margin:0}
+#rt-check .rt-agencies label{display:flex;align-items:center;min-height:44px;gap:.5rem;margin:.2rem 0 0;cursor:pointer;font-weight:500}
+#rt-check input[type=radio]{width:1.15rem;height:1.15rem;margin:0;accent-color:var(--red)}
+#rt-check input[type=date],#rt-check select{display:block;width:100%;min-width:0;max-width:28rem;min-height:48px;box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--muted);font:inherit;font-size:1rem;border-radius:.35rem;padding:.55rem .45rem}
+#rt-check input[type=date]{max-width:17rem}
+#rt-hint,#rt-error{margin:.4rem 0;font-size:.94rem;color:var(--muted)}
+#rt-check #rt-error{color:var(--red);font-weight:580}
+#rt-panel #rt-error:empty{display:none}
+.rt-buttons{margin-top:1rem}
+#rt-reset{border:0;text-decoration:underline;text-underline-offset:.17em;font:inherit;background:none;color:inherit;padding:0;min-height:44px;cursor:pointer}
+#rt-result{margin-top:1rem;padding:.9rem 1rem .55rem;background:var(--card);border-inline-start:4px solid var(--red)}
+#rt-result h3{margin:0;font-size:1.28rem;line-height:1.26;scroll-margin-top:5rem}
+#rt-result p{margin:.6rem 0}
+.rt-waits{display:grid;grid-template-columns:auto 1fr;gap:0 1.3rem}
+.rt-waits dt,.rt-waits dd{margin:0;border-top:1px solid var(--line);padding:.9rem 0}
+.rt-waits dt{font-weight:650}
+.rt-list{padding-left:1.2rem}
+.rt-list li{margin:.65rem 0}
+.rt-sources summary{padding:.7rem 0;cursor:pointer;font-weight:600}
+@media(max-width:38rem){.rt-waits{display:block}.rt-waits dt{padding-bottom:0}.rt-waits dd{padding-top:.35rem;border:0}.rt-accounts{gap:0 1rem}.rt-agencies{gap:0 1rem}}
+@media print{.rt-buttons,.rt-accounts{display:none}#rt-result{break-inside:avoid}}

@@ -1,0 +1,25 @@
+#resp-tax{max-width:44rem;margin:1.25rem 0 2rem;line-height:1.48;overflow-wrap:anywhere}
+#resp-tax [hidden]{display:none!important}
+#resp-tax h2{font-size:clamp(1.3rem,4vw,1.7rem);letter-spacing:-.035em;line-height:1.18;margin:.8rem 0 .5rem}
+#resp-tax h3{font-size:1.13rem;line-height:1.25;margin:1rem 0 .5rem}
+#resp-tax p{margin:.4rem 0 .75rem}
+#resp-tax summary{font-weight:625;border-top:1px solid var(--line);padding:.72rem 0;cursor:pointer}
+#resp-tax .resp-links{display:flex;gap:.3rem 1rem;flex-wrap:wrap;font-size:.91rem}
+#resp-tax .resp-split{padding:clamp(.75rem,2vw,1.1rem);border:1px solid var(--line);border-radius:.56rem;background:var(--card);font-variant-numeric:tabular-nums;margin:.85rem 0}
+#resp-tax .resp-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;align-items:end;margin-bottom:.8rem}
+#resp-tax label{display:grid;font-weight:605;font-size:.94rem;gap:.35rem}
+#resp-tax input{box-sizing:border-box;min-width:0;width:100%;border:1px solid var(--muted);min-height:44px;padding:.54rem;font:400 1rem var(--sans);color:var(--ink);background:white;border-radius:.35rem}
+#resp-tax input[aria-invalid=true]{border-color:var(--red)}
+#resp-tax #resp-error{font-weight:570;color:var(--red)}
+#resp-tax dl,#resp-tax dd{margin:0}
+#resp-tax dl div,#resp-tax #resp-breakdown p{display:flex;align-items:baseline;justify-content:space-between;gap:.1rem .6rem;flex-wrap:wrap;margin:0}
+#resp-tax dl div{margin-top:.38rem;font-size:.95rem}
+#resp-tax dd,#resp-total{margin-left:auto;font-weight:690}
+#resp-tax dt{flex:1 1 10rem}
+#resp-tax .resp-bar{margin:.6rem 0 .7rem;display:flex;height:.68rem;border-radius:.22rem;background:#344047;overflow:hidden}
+#resp-share{width:66.6666667%;background:#7bada0}
+#resp-tax dt:before{content:"";display:inline-block;background:#344047;width:.65rem;height:.65rem;border-radius:.1rem;margin-right:.4rem}
+#resp-tax dl div:first-child dt:before{background:#7bada0}
+#resp-tax button{margin-top:.3rem;min-height:44px;background:none;font:620 .96rem var(--sans);text-decoration:underline;text-underline-offset:.2em;color:var(--red);border:0;cursor:pointer;padding:.3rem 0}
+@media(max-width:490px){#resp-tax .resp-inputs{grid-template-columns:1fr}}
+@media print{#resp-tax #resp-editor,#resp-tax #resp-edit{display:none}}

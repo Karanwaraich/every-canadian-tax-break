@@ -1,0 +1,115 @@
+{
+ "id": "manitoba-homeowners-affordability-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt du Manitoba pour l’abordabilité des propriétés résidentielles",
+ "accroche": "Vous êtes propriétaire d’une habitation au Manitoba et l’occupez comme résidence principale.",
+ "provinceOuTerritoire": "Manitoba",
+ "periode": "Année d’imposition 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Au Manitoba, vous pouvez réduire les taxes scolaires sur votre résidence principale d’au plus 1 600 $ pour 2026, jusqu’à concurrence des taxes scolaires admissibles.",
+ "pourQui": "Vous êtes propriétaire d’une habitation au Manitoba et l’occupez comme résidence principale. Des taxes scolaires sont imposées sur cette propriété.",
+ "valeur": "Jusqu’à 1 600 $ de moins en taxes scolaires admissibles pour 2026.",
+ "demarches": [
+  "Vérifiez d’abord si le crédit figure sur votre compte de taxes municipales.",
+  "Si vous y avez droit et qu’il n’y figure pas, inscrivez-le dans la section du Manitoba de votre logiciel d’impôt."
+ ],
+ "exemple": "Eve gagne 48 000 $ au Manitoba. En 2026, ses taxes scolaires admissibles s’élèvent à 1 900 $. Le crédit de 1 600 $ appliqué à son compte lui laisse 300 $ de taxes scolaires à payer.",
+ "aSurveiller": "Si le crédit figure déjà sur votre compte de taxes foncières, ne le demandez pas de nouveau.",
+ "precautions": [
+  "Si le crédit figure déjà sur votre compte de taxes foncières, ne le demandez pas de nouveau."
+ ],
+ "piecesAConserver": [
+  "Votre compte de taxes municipales indiquant les taxes scolaires et le crédit déjà appliqué."
+ ],
+ "sources": [
+  "https://www.gov.mb.ca/finance/tao/hatc.html",
+  "https://web2.gov.mb.ca/laws/statutes/ccsm/i010.php",
+  "https://www.gov.mb.ca/finance/personal/pcredits.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-homeowners-affordability-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-homeowners-affordability-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-homeowners-affordability-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-homeowners-affordability-tax-credit.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "tax-year-2026",
+ "quandAgir": "Vérifiez sur votre compte de taxes municipales de 2026 si une avance y figure. Une déclaration de résidence principale est généralement reconduite. Si une nouvelle déclaration est nécessaire, renseignez-vous auprès de la municipalité. Les propriétaires admissibles qui n’ont pas reçu l’avance peuvent demander le montant dans leur déclaration de revenus de 2026.",
+ "admissibiliteDetaillee": "La propriété doit être votre résidence principale. Les résidences de vacances et les immeubles locatifs qui ne sont pas votre résidence principale sont exclus.",
+ "modeDeDemande": "Vérifiez le crédit déjà porté à votre compte municipal d’impôt foncier. Si vous y avez droit et qu’il a été omis, demandez-le dans votre déclaration de revenus. Ne demandez pas deux fois le même montant.",
+ "baseDeCalcul": "Votre crédit ne peut dépasser ni les taxes scolaires admissibles sur votre habitation ni le maximum annuel de 1 600 $.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1600
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Manitoba), art. 5.4(1)–(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 1600,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Réduction de la taxe scolaire en 2026 pour une résidence principale admissible dont la taxe scolaire brute est d’au moins 1 600 $. Un crédit déjà appliqué au compte de taxes foncières ne peut pas être demandé une seconde fois.",
+  "periode": "2026",
+  "source": "https://www.gov.mb.ca/finance/tao/hatc.html"
+ },
+ "exempleChiffre": {
+  "montant": 1600,
+  "unite": "Réduction de taxe scolaire",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Réduction de la taxe scolaire en 2026 pour une résidence principale admissible dont la taxe scolaire brute est d’au moins 1 600 $. Un crédit déjà appliqué au compte de taxes foncières ne peut pas être demandé une seconde fois.",
+  "source": "https://www.gov.mb.ca/finance/tao/hatc.html"
+ },
+ "references": [
+  {
+   "url": "https://www.gov.mb.ca/finance/tao/hatc.html",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/i010.php",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.gov.mb.ca/finance/personal/pcredits.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "home-accessibility-tax-credit",
+   "titre": "Crédit d’impôt pour l’accessibilité domiciliaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-accessibility-tax-credit/"
+  }
+ ]
+}

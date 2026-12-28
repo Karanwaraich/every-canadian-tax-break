@@ -1,0 +1,122 @@
+{
+ "id": "educator-school-supply-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour fournitures scolaires d’éducateur admissible",
+ "accroche": "Vous êtes enseignant ou éducateur de la petite enfance admissible et avez acheté des fournitures servant à l’enseignement dans une école ou une garderie admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit remboursable",
+ "resume": "Un éducateur admissible peut recevoir jusqu’à 250 $ par année. Le crédit correspond à 25 % d’un maximum de 1 000 $ de fournitures admissibles payées de sa poche.",
+ "pourQui": "Vous êtes enseignant ou éducateur de la petite enfance admissible et avez acheté des fournitures servant à l’enseignement dans une école ou une garderie admissible.",
+ "valeur": "Le crédit rembourse 25 ¢ par dollar sur un maximum de 1 000 $ de frais admissibles. Le remboursement peut atteindre 250 $.",
+ "demarches": [
+  "Additionnez les achats que vous avez payés et excluez tout remboursement de votre établissement.",
+  "Inscrivez le total dans la section des fournitures scolaires pour éducateurs."
+ ],
+ "exemple": "Eva gagne 61 000 $ au Manitoba. Elle paie de sa poche 400 $ de fournitures scolaires admissibles pour sa classe, sans remboursement. Elle obtient un crédit de 100 $.",
+ "aSurveiller": "Soustrayez la partie remboursée par votre établissement d’enseignement ou par une autre personne.",
+ "precautions": [
+  "Soustrayez la partie remboursée par votre établissement d’enseignement ou par une autre personne."
+ ],
+ "piecesAConserver": [
+  "Vos reçus. L’ARC peut demander une attestation signée par votre employeur."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/lignes-46800-46900-credit-impot-fournitures-scolaires-educateur-admissible.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=305"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/educator-school-supply-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/educator-school-supply-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/educator-school-supply-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/educator-school-supply-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Demandez les fournitures admissibles pour l’année civile où vous les avez payées, même si l’année scolaire couvre deux années civiles. Gardez les reçus. Si l’ARC le demande, obtenez une attestation écrite de l’employeur.",
+ "precisionSurLeMontant": "En 2026, un éducateur admissible qui paie lui-même 1 000 $ de dépenses admissibles non remboursées peut obtenir un crédit remboursable de 250 $, au taux de 25 %.",
+ "admissibiliteDetaillee": "Les enseignants et les éducateurs de la petite enfance admissibles qui travaillent dans une école canadienne admissible ou un établissement de garde réglementé peuvent demander les fournitures d’enseignement visées. Les frais remboursés sont généralement exclus.",
+ "modeDeDemande": "Inscrivez les frais admissibles à la ligne 46800 et le crédit à la ligne 46900. Gardez les reçus et soyez prêt à obtenir une attestation signée de l’employeur.",
+ "baseDeCalcul": "Calculez 25 % des premiers 1 000 $ dépensés pour des fournitures admissibles. Vous pouvez recevoir le crédit même si vous n’avez pas d’impôt à payer.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 250
+ },
+ "lignesDeDeclaration": [
+  "46800",
+  "46900"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 122.9(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 250,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Crédit remboursable en 2026 pour un éducateur admissible qui paie 1 000 $ de fournitures admissibles sans remboursement. Le crédit vaut 25 % des frais.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=305"
+ },
+ "exempleChiffre": {
+  "montant": 250,
+  "unite": "Crédit d’impôt remboursable",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Crédit remboursable en 2026 pour un éducateur admissible qui paie 1 000 $ de fournitures admissibles sans remboursement. Le crédit vaut 25 % des frais.",
+  "source": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=305"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/lignes-46800-46900-credit-impot-fournitures-scolaires-educateur-admissible.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Montants et paramètres",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=305",
+   "usage": [
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-employment-amount",
+   "titre": "Montant canadien pour emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/"
+  },
+  {
+   "id": "unreimbursed-employee-expenses",
+   "titre": "Frais d’emploi non remboursés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/unreimbursed-employee-expenses/"
+  }
+ ]
+}

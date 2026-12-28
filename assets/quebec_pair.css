@@ -1,0 +1,53 @@
+#qc-pair{max-width:41rem;margin:0 auto 2.5rem;line-height:1.5;overflow-wrap:anywhere}
+#qc-pair [hidden]{display:none!important}
+#qc-pair p{margin-block:.75rem}
+#qc-pair .qp-lead{font-size:1.12rem}
+#qc-pair h2{margin:1.5rem 0 .8rem;letter-spacing:-.035em;font-size:clamp(1.35rem,4vw,1.75rem);line-height:1.15}
+#qc-pair h3{font-size:1.08rem;line-height:1.35;margin:1.1rem 0 .45rem}
+#qc-pair .qp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#qc-pair .qp-actions,#qc-pair .qp-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem .9rem}
+#qc-pair .qp-actions{margin:1.15rem 0 .85rem}
+#qc-pair .qp-actions h2{margin:0}
+#qc-pair fieldset{padding:0 0 .85rem;min-width:0;border:0;margin:0}
+#qc-pair legend{font-size:1.02rem;font-weight:690;letter-spacing:-.02em;margin:0;padding:0 0 .3rem}
+#qc-pair label{color:var(--muted);font-size:.95rem;font-weight:550}
+#qc-pair .qp-health{align-items:center;margin-bottom:1rem}
+#qc-pair .qp-health p{font-size:.95rem;margin:0;line-height:1.38}
+#qc-pair button,#qc-pair input{background:var(--card);box-sizing:border-box;font:inherit;font-size:1rem;min-width:0;max-width:100%;border:1px solid #81867f;min-height:46px;padding:.58rem .66rem;color:var(--ink);border-radius:.42rem}
+#qc-pair input{display:block;width:100%;font-size:1.12rem;font-variant-numeric:tabular-nums;margin-top:.22rem}
+#qc-pair button{font-weight:620;cursor:pointer}
+#qc-pair .btn{background:var(--red);border-color:var(--red);color:white;padding-inline:1rem;font-weight:700}
+#qc-pair button:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+#qc-pair .btn:hover{background:#922616}
+#qc-pair #qp-example{border:none;text-decoration:underline;text-underline-offset:.2em;background:none;padding-inline:.25rem}
+#qc-pair #qp-error{color:var(--red);font-weight:600}
+#qc-pair #qp-error:empty{display:none}
+#qc-pair input[aria-invalid=true]{border-color:var(--red)}
+#qc-pair details{border:0;border-block:1px solid var(--line);border-radius:0;margin:0;background:none;padding:0}
+#qc-pair details+details{border-top:0}
+#qc-pair details[open]{padding-bottom:.65rem}
+#qc-pair summary{font-weight:650;cursor:pointer;padding:.85rem 0;line-height:1.4}
+#qc-pair summary+p{margin-top:0}
+#qp-results{border-top:2px solid var(--ink);margin:1.5rem 0;scroll-margin-top:1rem}
+#qc-pair #qp-heading{margin-top:1rem}
+#qp-demo{color:var(--muted);font-size:.96rem}
+#qc-pair #qp-findings{list-style:none;padding:0;margin:0}
+#qc-pair #qp-findings li{margin:0;padding:.75rem 0;border-bottom:1px solid var(--line);break-inside:avoid}
+#qc-pair #qp-findings p{margin:.25rem 0 0}
+#qc-pair .qp-row{padding:.7rem 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+#qc-pair .qp-row a{margin-left:auto}
+#qc-pair a{text-underline-offset:3px}
+#qc-pair .qp-row b{font-size:1.08rem;min-width:7rem;text-align:right;color:#15613c}
+#qc-pair #qp-copied{padding-left:.5rem;font-size:.92rem}
+@media(max-width:32rem){
+ #qc-pair .qp-grid{gap:.65rem}
+ #qc-pair .qp-health p{font-size:.88rem}
+ #qc-pair label{font-size:.9rem}
+ #qc-pair .qp-row b{min-width:0;flex-basis:100%;text-align:left}
+ #qc-pair .qp-actions{gap:.35rem .65rem}
+ #qc-pair .btn{padding-inline:.65rem;font-size:.98rem}
+}
+@media print{
+ #qc-pair #qp-fields,#qc-pair button{display:none}
+ #qc-pair .qp-row{break-inside:avoid}
+}

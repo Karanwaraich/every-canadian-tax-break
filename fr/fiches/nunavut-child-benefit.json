@@ -1,0 +1,114 @@
+{
+ "id": "nunavut-child-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour enfants du Nunavut",
+ "accroche": "Vous prenez soin d’un enfant de moins de 18 ans.",
+ "provinceOuTerritoire": "Nunavut",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Une famille admissible du Nunavut peut recevoir une prestation mensuelle non imposable par enfant admissible. L’ARC la verse avec l’Allocation canadienne pour enfants.",
+ "pourQui": "Vous prenez soin d’un enfant de moins de 18 ans. L’ARC tient compte du revenu inscrit dans votre déclaration et, s’il y a lieu, dans celle de votre époux ou conjoint de fait.",
+ "valeur": "Jusqu’à 58 $ par mois par enfant admissible.",
+ "demarches": [
+  "Demandez l’Allocation canadienne pour enfants et assurez-vous que vous et votre partenaire produisez une déclaration chaque année."
+ ],
+ "exemple": "Ava vit au Nunavut avec un enfant. L’ARC retient un revenu familial de 20 000 $. L’enfant est admissible toute l’année, ce qui donne 58 $ par mois, ou 696 $ sur 12 mois. Le supplément lié au revenu de travail est distinct.",
+ "aSurveiller": "La prestation de base et le supplément pour les travailleurs ont des règles différentes.",
+ "precautions": [
+  "La prestation de base et le supplément pour les travailleurs ont des règles différentes."
+ ],
+ "piecesAConserver": [
+  "Votre avis de prestations pour enfants et le revenu inscrit dans vos déclarations de l’année précédente."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/nunavut.html",
+  "https://assembly.nu.ca/sites/default/files/2026-05/Bill_4_AATA_Income_Tax_Act_EF.pdf#page=3",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+  "https://assembly.nu.ca/bills-and-legislation"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-child-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-child-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-child-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-child-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "Vous devez prendre soin d’un enfant admissible de moins de 18 ans au Nunavut. Le revenu familial net rajusté détermine si vous recevez le montant intégral ou un versement réduit.",
+ "modeDeDemande": "Demandez l’allocation canadienne pour enfants et faites vos impôts chaque année, votre conjoint aussi s’il y a lieu. L’ARC détermine le montant du Nunavut sans demande territoriale distincte. Pour cette période de versement, elle utilise la déclaration de 2025.",
+ "precisionLegislative": "Les changements de juillet 2026 et l’indexation figurent dans la loi modificative sanctionnée. La version de 2011, accessible sur le site du territoire, est antérieure aux changements.",
+ "baseDeCalcul": "Pour une famille avec un enfant dont le revenu retenu par l’ARC est de 20 000 $, la prestation peut atteindre 58 $ par mois. Elle peut diminuer si le revenu augmente. L’ARC la verse avec l’Allocation canadienne pour enfants.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 58
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Nunavut), art. 3.2, modifiée par le projet de loi 4, assented to June 11, 2026",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "exempleChiffre": {
+  "montant": 58,
+  "unite": "Prestation mensuelle",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Une famille admissible du Nunavut avec un enfant et un revenu familial net rajusté de 20 000 $ peut recevoir la pleine prestation de base de 58 $ par mois. L’ARC la verse avec l’Allocation canadienne pour enfants. Un revenu familial plus élevé peut réduire le montant territorial.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/nunavut.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/nunavut.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://assembly.nu.ca/sites/default/files/2026-05/Bill_4_AATA_Income_Tax_Act_EF.pdf#page=3",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+   "usage": [
+    "Règles et dates",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://assembly.nu.ca/bills-and-legislation",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

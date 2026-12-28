@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Every Canadian Tax Break//Échéances//FR-CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Échéances fiscales canadiennes
+BEGIN:VEVENT
+UID:december-31-2026-12-31@everycanadiantaxbreak.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr-CA:Aide-mémoire fiscal de fin d’année
+DESCRIPTION;LANGUAGE=fr-CA:Vérifiez les cotisations et les dons de 2026\,
+  les échéances liées à l’âge et les reçus à garder. Certaines d
+ émarches doivent être faites avant la fin de l’année. D’autres peu
+ vent attendre votre déclaration. Source officielle : https://www.canada.
+ ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-conne
+ xes/dates-importantes-reer-reei-reep.html
+URL:https://everycanadiantaxbreak.com/fr/echeances/31-decembre/
+END:VEVENT
+BEGIN:VEVENT
+UID:march-1-2027-03-01@everycanadiantaxbreak.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr-CA:Cotisations au REER pour 2026
+DESCRIPTION;LANGUAGE=fr-CA:Dernière journée pour cotiser afin d’obteni
+ r une déduction en 2026\, dans la limite de vos droits. Si vous avez eu 
+ 71 ans en 2026\, la date limite pour votre propre REER était le 31 déce
+ mbre. Source officielle : https://www.canada.ca/fr/agence-revenu/services
+ /impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-r
+ eei-reep.html
+URL:https://everycanadiantaxbreak.com/fr/echeances/1-mars/
+END:VEVENT
+BEGIN:VEVENT
+UID:april-30-2027-04-30@everycanadiantaxbreak.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr-CA:Déclarations de la plupart des particuliers et pai
+ ement du solde
+DESCRIPTION;LANGUAGE=fr-CA:La plupart des particuliers doivent produire le
+ ur déclaration de 2026 au plus tard le 30 avril. Tout solde de 2026 est 
+ généralement exigible à cette date\, même pour les travailleurs auton
+ omes qui peuvent produire leur déclaration plus tard. Certains oublis de
+ s années antérieures peuvent encore être corrigés. Source officielle 
+ : https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/prog
+ rammes-educatifs/preparer-pour-produire-votre-declaration-revenus.html
+URL:https://everycanadiantaxbreak.com/fr/echeances/30-avril/
+END:VEVENT
+BEGIN:VEVENT
+UID:june-15-2027-06-15@everycanadiantaxbreak.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr-CA:Déclarations des travailleurs autonomes
+DESCRIPTION;LANGUAGE=fr-CA:Les personnes à leur compte en 2026 et leur co
+ njoint peuvent généralement produire leur déclaration au plus tard le 
+ 15 juin. Le solde était normalement payable le 30 avril. Les sociétés 
+ ont une autre échéance. L’ARC prévoit aussi une exception pour les a
+ bris fiscaux. Source officielle : https://www.canada.ca/fr/services/impot
+ s/ressources-intention-des-petites-et-moyennes-entreprises/dates-limites-
+ production-declarations-revenus-2026-entreprises-canadiennes-travailleurs
+ -independants.html
+URL:https://everycanadiantaxbreak.com/fr/echeances/15-juin/
+END:VEVENT
+END:VCALENDAR

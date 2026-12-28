@@ -1,0 +1,252 @@
+{
+  "language": "en-CA",
+  "starter": "I file in [province] for [year]. My household or work changed in these ways: [details].\nUse https://everycanadiantaxbreak.com/llms.txt to find credits or deductions I may have missed.\nGive me a shortlist ranked by relevance, the missing fact that decides each one, and the receipt or return line to open.",
+  "kit": "https://everycanadiantaxbreak.com/ai-resources/tax-audit-folder.zip",
+  "jobs": [
+    {
+      "id": "A1",
+      "title": "Install ChatGPT Desktop and connect your tax folder",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/private-tax-workspace/",
+      "file": "document-register.csv",
+      "prompt": "Read records/ recursively. Make an inventory by relative path, tax year, issuer and document type. Identify amended copies, unreadable pages and years with no filed return.\n\nUse the records I made available for this task. Write output/document-register.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "A2",
+      "title": "Get the slips and notices you’ll need",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/collect-tax-records/",
+      "file": "missing-documents.csv",
+      "prompt": "Build a year-by-issuer document register. Match employers, banks and schools to slips received. Separate missing documents from replaced versions. Draft one request per missing item.\n\nUse the records I made available for this task. Write output/missing-documents.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "A3",
+      "title": "File for free after checking your slips",
+      "guide": "https://everycanadiantaxbreak.com/file-for-free/#with-ai",
+      "file": "import-review.csv",
+      "prompt": "Match the software’s slip list to the issuer, year and boxes on each slip. Record manual versus imported entries, missing slips and superseded versions.\n\nUse the records I made available for this task. Write output/import-review.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "B1",
+      "title": "Audit a past Canadian tax return from your desktop",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-past-tax-returns/",
+      "file": "differences.csv",
+      "prompt": "Reconstruct comparable amounts in ledger.csv. Use the kit’s exact header and stages. Separate years, taxpayers, federal and Québec lines. Sum eligible components only when they measure the same thing. Run the comparison, then write decisions.md with the file and page, reason, open evidence and next action for each difference.\nUse shortlist and get_entry for any potential missed claim. If the catalogue does not cover the filing year, use the archived government forms. Without MCP, start at https://everycanadiantaxbreak.com/llms.txt.\nRun python3 audit.py compare from the kit folder to generate output/differences.csv. Do not edit its computed amounts by hand."
+    },
+    {
+      "id": "B2",
+      "title": "Catch errors before you file",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/before-you-file/",
+      "file": "before-filing.csv",
+      "prompt": "Compare this year's draft with the slip inventory and last year's filed return. For each changed line show both amounts, the source, likely explanation and the exact software screen or form to open. Keep legitimate changes separate.\n\nUse the records I made available for this task. Write output/before-filing.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "B3",
+      "title": "What changed on your notice of assessment?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/read-notice-of-assessment/",
+      "file": "assessment-changes.csv",
+      "prompt": "Compare the filed return to the latest notice, line by line where both show an amount. Quote each explanation with its page. Distinguish a change in assessed tax from a payment or credit on the account.\n\nUse the records I made available for this task. Write output/assessment-changes.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "B4",
+      "title": "Draft a reply to a CRA review letter",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/cra-review-letter/",
+      "file": "reply-draft.md",
+      "prompt": "Extract the deadline, tax year, claim and requested documents from the letter. Match each request to a file and page. Draft a short cover letter with an attachment index and list what's still missing separately.\n\nUse the records I made available for this task. Write output/reply-draft.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C1",
+      "title": "Sort bank transactions and receipts into tax expenses",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/receipts-to-expense-ledger/",
+      "file": "receipt-register.csv",
+      "prompt": "Match receipts to transactions using date, merchant and amount. Track refunds, reimbursements and personal portions separately. Flag split payments, unmatched charges and competing matches.\n\nUse the records I made available for this task. Write output/receipt-register.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C2",
+      "title": "Which partner can claim the expense?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/who-claims-family-expenses/",
+      "file": "household-claims.csv",
+      "prompt": "Build a claim allocation table by receipt, payer, beneficiary, year, eligible claimant and combined limit. Compare only permitted allocations in separate software drafts and record both household balances.\n\nUse the records I made available for this task. Write output/household-claims.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C3",
+      "title": "Check the cost behind a T5008 slip",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-investment-costs/",
+      "file": "investment-cost.csv",
+      "prompt": "Build a chronological adjusted-cost-base ledger by identical property, covering applicable taxable accounts. Show units, CAD purchases, disposition proceeds, fees, adjustments and remaining cost. Queue transfers, exchange rates and missing transactions separately.\n\nUse the records I made available for this task. Write output/investment-cost.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C4",
+      "title": "Build your T2125 from invoices and bank deposits",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/self-employed-tax-workbook/",
+      "file": "business-income.csv",
+      "prompt": "Match each invoice to payments and platform statements. Break gross sales, sales tax collected, fees, refunds and net deposits into separate columns. Reconcile deposits to the bank. List operating expenses and potential capital purchases separately.\n\nUse the records I made available for this task. Write output/business-income.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C5",
+      "title": "Prepare the records for a rental property",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/rental-property-records/",
+      "file": "rental-income.csv",
+      "prompt": "Build a separate register per property. Match rents received to months, split mortgage principal and interest from lender statements, and set aside improvements for capital treatment review.\n\nUse the records I made available for this task. Write output/rental-income.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "C6",
+      "title": "How much room is left in your TFSA, RRSP or FHSA?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-contribution-room/",
+      "file": "account-room.csv",
+      "prompt": "Start from a dated opening balance for each plan. Classify every transaction as contribution, direct transfer or withdrawal. Show effective year, running room and the source for each adjustment.\n\nUse the records I made available for this task. Write output/account-room.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D1",
+      "title": "A tax checklist for new parents",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/had-a-baby/#with-ai",
+      "file": "family-benefits.md",
+      "prompt": "Read registration confirmations and child care records. Produce two lists: benefit applications with confirmation dates and care payments with payer, provider, period and receipt status.\n\nUse the records I made available for this task. Write output/family-benefits.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D2",
+      "title": "What to keep after buying your first home",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/bought-a-first-home/#with-ai",
+      "file": "home-purchase.csv",
+      "prompt": "Extract purchase and occupancy dates, ownership shares, FHSA activity and home buyers’ withdrawals. Keep each program’s eligibility and any shared purchase limit on separate rows.\n\nUse the records I made available for this task. Write output/home-purchase.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D3",
+      "title": "What to record after your first freelance job",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/started-freelancing/#with-ai",
+      "file": "invoice-payments.csv",
+      "prompt": "Match deposits to invoices. Identify owner transfers, sales taxes, platform fees and receivables. Return unmatched deposits with the evidence needed to classify them.\n\nUse the records I made available for this task. Write output/invoice-payments.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D4",
+      "title": "Check your first year of retirement income",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/turning-65/#with-ai",
+      "file": "pension-income.csv",
+      "prompt": "Classify each payment by source, slip, box, recipient and tax withheld. Separate public benefits from workplace pensions. Identify the evidence and year-specific rule for any splitting proposal.\n\nUse the records I made available for this task. Write output/pension-income.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D5",
+      "title": "Prepare for your first Canadian return",
+      "guide": "https://everycanadiantaxbreak.com/guides/first-tax-return-in-canada/#with-ai",
+      "file": "residency-timeline.csv",
+      "prompt": "Build a dated timeline from leases, family moves and income records. Split income by period, country and currency. Flag overlapping residence claims or a missing conversion rate for review.\n\nUse the records I made available for this task. Write output/residency-timeline.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D6",
+      "title": "Where did your unused tuition amount go?",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/starting-university/#with-ai",
+      "file": "tuition-continuity.csv",
+      "prompt": "Reconcile opening unused tuition, current fees, amount used, designated transfers and closing balance by year. Keep carried amounts separate from current fees and separate federal from provincial records.\n\nUse the records I made available for this task. Write output/tuition-continuity.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D7",
+      "title": "Prepare the records for your T2201 disability tax credit application",
+      "guide": "https://everycanadiantaxbreak.com/breaks/disability-tax-credit/#with-ai",
+      "file": "disability-years.csv",
+      "prompt": "Read the approval period and each notice. Build a year-by-year table of approval, claimant, credit already assessed, transfer and outstanding request. Identify the first year with missing evidence.\n\nUse the records I made available for this task. Write output/disability-years.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "D8",
+      "title": "What should a caregiver keep for tax time?",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/caring-for-a-parent/#with-ai",
+      "file": "caregiver-support.csv",
+      "prompt": "Build a support register by relative, recipient, year and type of support. Record residence and shared support where relevant. Identify which evidence answers each federal or provincial condition.\n\nUse the records I made available for this task. Write output/caregiver-support.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "E1",
+      "title": "Check both returns when you file in Quebec",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/quebec-two-tax-returns/",
+      "file": "quebec-crosswalk.csv",
+      "prompt": "Pair slips by employer and year. Make separate columns for federal and Québec wages, taxable benefits and withholding, preserving box and return line for each. Explain differences without adding the slips together.\n\nUse the records I made available for this task. Write output/quebec-crosswalk.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "F2",
+      "title": "Connect ChatGPT or Claude to the Canadian tax catalogue",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/tax-workspace-instructions/",
+      "file": "catalogue-sources.csv",
+      "prompt": "Run the directory’s shortlist for my province, filing year and situation. Call get_entry for each relevant ID and record the official source, applicable period and evidence I still need. Save output/catalogue-sources.csv. If local MCP is unavailable, use https://everycanadiantaxbreak.com/llms.txt and the linked public JSON files."
+    },
+    {
+      "id": "F3",
+      "title": "Should I upload my T4 or notice of assessment to ChatGPT or Claude?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/upload-t4-to-chatgpt/",
+      "file": "sharing-plan.md",
+      "prompt": "Work from my description of the task. List the files or fields you need, which account settings apply, and which documents can stay outside the shared folder.\n\nUse the records I made available for this task. Write output/sharing-plan.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "F4",
+      "title": "Find the tax rule for the year you filed",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/common-ai-tax-errors/",
+      "file": "rule-sources.csv",
+      "prompt": "For each disputed item open the catalogue entry and the government form or guide for the filing year. Record the passage, effective date, relevant evidence and any unresolved interpretation.\n\nUse the records I made available for this task. Write output/rule-sources.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "F5",
+      "title": "Do it yourself, visit a free clinic or hire tax help?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/choose-tax-help/",
+      "file": "preparer-brief.md",
+      "prompt": "Prepare a one-page brief covering years, unresolved issues, documents ready, requested work, fees to clarify and who files any adjustment.\n\nUse the records I made available for this task. Write output/preparer-brief.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "F6",
+      "title": "Is that CRA refund text real?",
+      "guide": "https://everycanadiantaxbreak.com/cra-scams/#with-ai",
+      "file": "message-check.md",
+      "prompt": "Using the message as quoted text, extract its claimed sender, request, date and payment channel. Do not follow its links. List what can be verified directly through the official account or published phone number.\n\nUse the records I made available for this task. Write output/message-check.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "G1",
+      "title": "Canadian tax brackets for 2026, by province and territory",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/canadian-tax-brackets/",
+      "file": "rate-bands.csv",
+      "prompt": "Split taxable income across the published 2026 rate bands for my province and the federal table. Show income inside each band, its rate and the product. Separate bracket tax from the final balance after credits and withholding.\n\nUse the records I made available for this task. Write output/rate-bands.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q1",
+      "title": "Did that receipt make it onto your tax return?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/ten-minute-tax-check/",
+      "file": "receipt-trace.csv",
+      "prompt": "Trace this receipt from its file and page to the itemized worksheet, then to the schedule total and filed line. If only the total is available, name the worksheet that would settle the match.\n\nUse the records I made available for this task. Write output/receipt-trace.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q2",
+      "title": "Federal refunds for 2016 close December 31, 2026",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/2016-tax-adjustment-deadline/",
+      "file": "refund-request.md",
+      "prompt": "Using the 2016 archived forms, identify the filed line, documented correction, reason and evidence. Check the applicable federal time limit and submission method. Draft the request and list any separate Québec procedure.\n\nUse the records I made available for this task. Write output/refund-request.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q3",
+      "title": "Check the return your tax preparer filed",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-prepared-return/",
+      "file": "preparer-questions.md",
+      "prompt": "Cross-reference the documents I sent with the filed schedules. For each open item draft one specific question naming the amount, document and missing worksheet or explanation.\n\nUse the records I made available for this task. Write output/preparer-questions.md. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q4",
+      "title": "What can a pre-filled CRA return miss?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-cra-prefilled-return/",
+      "file": "prefill-gaps.csv",
+      "prompt": "Inventory populated fields, then match receipts and household changes against the draft. Separate items already imported, evidence-based omissions and items requiring confirmation.\n\nUse the records I made available for this task. Write output/prefill-gaps.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q5",
+      "title": "Medical expenses for glasses, dental work and prescriptions",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/medical-receipts-glasses-dental-pharmacy/",
+      "file": "medical-net.csv",
+      "prompt": "Match each receipt to the insurer’s statement by service date and patient. Separate paid, reimbursed and net amounts. Preserve payment date, prescription requirement and earlier claims for period selection.\n\nUse the records I made available for this task. Write output/medical-net.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q6",
+      "title": "Which unused tax amounts can I still claim?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/unused-carryforward-amounts/",
+      "file": "carryforwards.csv",
+      "prompt": "Build a continuity table by type and originating year. Show opening, new amount, use, expiry if applicable and closing. Trace each figure to a notice or schedule and record where federal and provincial balances differ.\n\nUse the records I made available for this task. Write output/carryforwards.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    },
+    {
+      "id": "Q7",
+      "title": "Approved for the disability tax credit? Check past returns",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/disability-credit-past-years/",
+      "file": "reassessment-status.csv",
+      "prompt": "Compare approved years against the latest assessments for the claimant and any eligible transferee. Give each year a status, notice date and next step. Separate pending requests from years with no request on record.\n\nUse the records I made available for this task. Write output/reassessment-status.csv. For every finding, include the relative filename and page, box or line that supports it. Leave unknown amounts blank."
+    }
+  ]
+}

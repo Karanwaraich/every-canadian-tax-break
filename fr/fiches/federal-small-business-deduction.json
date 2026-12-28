@@ -1,0 +1,100 @@
+{
+ "id": "federal-small-business-deduction",
+ "langue": "fr-CA",
+ "titre": "Déduction fédérale accordée aux petites entreprises",
+ "accroche": "Votre société privée sous contrôle canadien tire un revenu d’une entreprise exploitée activement au Canada et dispose d’une partie de son plafond des affaires.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Entreprise",
+ "typeDeMesure": "Taux d’imposition réduit",
+ "resume": "Le taux fédéral net ordinaire est de 9 % sur le revenu admissible d’une entreprise exploitée activement, avant l’impôt provincial ou territorial.",
+ "pourQui": "Votre société privée sous contrôle canadien tire un revenu d’une entreprise exploitée activement au Canada et dispose d’une partie de son plafond des affaires.",
+ "valeur": "La société pourrait payer 9 $ d’impôt fédéral par tranche de 100 $ de bénéfice, au lieu de 15 $.",
+ "demarches": [
+  "Vérifiez le plafond partagé avec les sociétés associées.",
+  "Demandez la déduction dans la déclaration de revenus de la société."
+ ],
+ "exemple": "La petite entreprise de Sonia en Alberta a un bénéfice admissible de 10 000 $. Au taux fédéral de 9 %, elle doit 900 $, comparativement à 1 500 $ au taux de 15 %. Elle économise 600 $.",
+ "aSurveiller": "Le revenu de placement et le capital de la société ou de son groupe peuvent réduire le plafond.",
+ "precautions": [
+  "Le revenu de placement et le capital de la société ou de son groupe peuvent réduire le plafond."
+ ],
+ "piecesAConserver": [
+  "La déclaration de revenus de la société et la répartition du plafond des affaires entre les sociétés associées."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4012/guide-t2-declaration-revenus-societes-chapitre-4-page-4-declaration-t2.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-125.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/declaration-revenus-societes/quand-devez-vous-produire-votre-declaration-revenus-societes.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/taux-impot-societes.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "special-rule"
+ ],
+ "topicId": "business",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Utilisez l’année d’imposition de la société. Produisez sa déclaration T2 dans les six mois suivant la fin de cette année. Pour une année d’imposition de moins de 51 semaines, le paragraphe 125(5) réduit le plafond des affaires au prorata du nombre de jours de l’année sur 365. Avant d’appliquer le taux, tenez compte des sociétés associées et des réductions applicables.",
+ "admissibiliteDetaillee": "Une société demeurée sous contrôle canadien et privée toute l’année peut être admissible. Le plafond des affaires ordinaire de 500 000 $ est partagé par les sociétés associées. Il peut diminuer selon le capital imposable ou les revenus de placement passifs. Les entreprises de prestation de services personnels sont généralement exclues.",
+ "modeDeDemande": "Calculez le revenu admissible d’entreprise exploitée activement et le plafond disponible dans la T2. Demandez la déduction à la ligne 430. Répartissez le plafond à l’annexe 23 si nécessaire.",
+ "baseDeCalcul": "Comparez le taux fédéral général des sociétés de 15 % au taux réduit de 9 %. La province peut aussi percevoir un impôt, et les actionnaires peuvent avoir de l’impôt à payer lorsque la société leur verse de l’argent.",
+ "lignesDeDeclaration": [
+  "430"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 125(1)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4012/guide-t2-declaration-revenus-societes-chapitre-4-page-4-declaration-t2.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-125.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/declaration-revenus-societes/quand-devez-vous-produire-votre-declaration-revenus-societes.html",
+   "usage": [
+    "Règles et dates",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/taux-impot-societes.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "capital-dividends-from-a-private-corporation",
+   "titre": "Dividendes en capital versés par une société privée",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/capital-dividends-from-a-private-corporation/"
+  },
+  {
+   "id": "scientific-research-and-experimental-development-incentives",
+   "titre": "Encouragements fiscaux pour la recherche scientifique et le développement expérimental",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives/"
+  }
+ ]
+}

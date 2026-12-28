@@ -1,0 +1,148 @@
+{
+ "id": "b-c-family-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation familiale de la Colombie-Britannique",
+ "accroche": "Vous vivez en Colombie-Britannique avec un enfant de moins de 18 ans admissible à l’Allocation canadienne pour enfants.",
+ "provinceOuTerritoire": "Colombie-Britannique",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "La C.-B. ajoute un montant non imposable à l’Allocation canadienne pour enfants. Le maximum mensuel est de 145,83 $ pour le premier enfant, plus jusqu’à 41,66 $ pour un parent seul. Il peut s’ajouter 91,66 $ pour le deuxième enfant et 75 $ par enfant supplémentaire.",
+ "pourQui": "Vous vivez en Colombie-Britannique avec un enfant de moins de 18 ans admissible à l’Allocation canadienne pour enfants. L’ARC part du revenu net familial de 2025 et exclut certains versements liés aux enfants ou à l’épargne-invalidité.",
+ "valeur": "Jusqu’à 145,83 $ par mois pour le premier enfant. Un parent seul pourrait recevoir jusqu’à 41,66 $ de plus par mois.",
+ "demarches": [
+  "Vérifiez que chaque enfant est inscrit à l’allocation fédérale. Sinon, présentez une demande à l’enregistrement de la naissance, dans votre compte de l’ARC ou par la poste.",
+  "Vous et votre conjoint devez produire vos déclarations de 2025. La prestation provinciale accompagne le versement fédéral."
+ ],
+ "exemple": "Maya et son conjoint vivent en Colombie-Britannique avec leur enfant de huit ans toute l’année. L’ARC retient un revenu familial de 29 000 $ pour 2025. La province ajoute environ 146 $ par mois à leur prestation fédérale pour enfants.",
+ "aSurveiller": "Signalez la garde partagée à l’ARC. Votre montant peut différer de celui de l’exemple de garde à temps plein. Les montants de la Colombie-Britannique et du fédéral sont versés ensemble. Consultez le détail du versement dans votre dossier à l’ARC.",
+ "precautions": [
+  "Signalez la garde partagée à l’ARC. Votre montant peut différer de celui de l’exemple de garde à temps plein.",
+  "Les montants de la Colombie-Britannique et du fédéral sont versés ensemble. Consultez le détail du versement dans votre dossier à l’ARC."
+ ],
+ "piecesAConserver": [
+  "Votre avis de prestations pour enfants de l’ARC."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-colombie-britannique.html",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_01",
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/comment-demande.html",
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/dates-versement.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-family-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/b-c-family-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/b-c-family-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/b-c-family-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-07",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "precisionSurLeMontant": "Un deuxième enfant peut donner droit à 91,66 $ de plus par mois et chaque enfant suivant, à 75 $. Au-delà de 30 176 $ de revenu, la prestation annuelle diminue de 4 ¢ par dollar de revenu supplémentaire. Jusqu’à 96 562 $ de revenu, les minimums mensuels sont de 64,58 $ pour le premier enfant, de 62,50 $ pour le deuxième et de 60,41 $ pour chacun des suivants. Au-delà de 96 562 $, la prestation annuelle restante diminue de 4 ¢ par dollar de revenu supplémentaire, jusqu’à zéro.",
+ "admissibiliteDetaillee": "Vous devez résider en Colombie-Britannique et avoir un enfant de moins de 18 ans admissible à l’allocation canadienne pour enfants. L’ARC utilise votre revenu familial net rajusté de 2025. Les versements diminuent au-delà de 30 176 $. Au-dessus de 96 562 $, le montant annuel restant diminue de 4 % de l’excédent, jusqu’à zéro. Pour le revenu rajusté, l’ARC part des revenus nets fédéraux de 2025 des deux conjoints, s’il y a lieu, soustrait la PUGE et les revenus de REEI, puis ajoute les remboursements correspondants.",
+ "modeDeDemande": "Inscrivez chaque enfant à l’allocation canadienne pour enfants. Aucune demande distincte n’est nécessaire en Colombie-Britannique. Produisez votre déclaration de 2025 et demandez à votre conjoint de faire de même. Signalez les déménagements et les changements de garde à l’ARC.",
+ "exceptionADistinguer": "Signalez la garde partagée à l’ARC. Le montant peut différer de celui de l’exemple de garde à temps plein. Les prestations fédérale et britanno-colombienne sont versées ensemble. Vous pouvez en voir le détail dans votre compte de l’ARC.",
+ "documentsAVerifier": "Conservez votre avis de l’ARC pour l’allocation pour enfants.",
+ "baseDeCalcul": "Un deuxième enfant peut donner droit à 91,66 $ de plus par mois et chaque enfant suivant, à 75 $. Au-delà de 30 176 $ de revenu, la prestation annuelle diminue de 4 ¢ par dollar de revenu supplémentaire. Jusqu’à 96 562 $ de revenu, les minimums mensuels sont de 64,58 $ pour le premier enfant, de 62,50 $ pour le deuxième et de 60,41 $ pour chacun des suivants. Au-delà de 96 562 $, la prestation annuelle restante diminue de 4 ¢ par dollar de revenu supplémentaire, jusqu’à zéro.",
+ "dispositionApplicable": "British Columbia Income Tax Act, art. 13.092",
+ "loiVerifieeLe": "2026-12-07",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 145.83,
+  "frequence": "mensuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "Montant mensuel maximal de juillet 2026 à juin 2027 pour le premier enfant admissible en Colombie-Britannique, avant le supplément pour parent seul. Le versement accompagne l’allocation fédérale pour enfants.",
+  "periode": "Juillet 2026 à juin 2027",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-colombie-britannique.html"
+ },
+ "exempleChiffre": {
+  "montant": 145.83,
+  "unite": "Prestation mensuelle",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Maya et son conjoint vivent en Colombie-Britannique avec leur enfant de huit ans toute l’année. L’ARC retient un revenu familial de 29 000 $ pour 2025. La province ajoute environ 146 $ par mois à leur prestation fédérale pour enfants.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-colombie-britannique.html",
+  "maximumVerifie": true
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-colombie-britannique.html",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_01",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/comment-demande.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/dates-versement.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "b-c-renters-tax-credit",
+   "titre": "Crédit d’impôt de la Colombie-Britannique pour les locataires",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-renters-tax-credit/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Estimer votre prestation provinciale pour enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/prestations-provinciales-pour-enfants/#region=BC"
+  }
+ ],
+ "versement": {
+  "idDuGroupe": "canada-child-benefit",
+  "nomDuVersement": "Allocation canadienne pour enfants (ACE)",
+  "composantes": [
+   "canada-child-benefit",
+   "b-c-family-benefit"
+  ],
+  "memeDepot": true,
+  "precision": "Chaque composante admissible est déjà incluse dans le versement. Ne l’ajoutez pas une deuxième fois au dépôt combiné.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-colombie-britannique.html"
+ }
+}

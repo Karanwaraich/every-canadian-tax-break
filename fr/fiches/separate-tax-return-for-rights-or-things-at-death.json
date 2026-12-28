@@ -1,0 +1,102 @@
+{
+ "id": "separate-tax-return-for-rights-or-things-at-death",
+ "langue": "fr-CA",
+ "titre": "Déclaration distincte de droits ou de biens au décès",
+ "accroche": "Vous représentez une succession.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Choix fiscal",
+ "resume": "La succession peut choisir de déclarer séparément certaines sommes gagnées avant le décès. Les tranches d’imposition distinctes et certains crédits personnels supplémentaires peuvent réduire l’impôt total.",
+ "pourQui": "Vous représentez une succession. La personne décédée avait acquis le droit de recevoir un revenu admissible, mais ne l’avait pas reçu avant son décès.",
+ "valeur": "L’économie correspond à l’écart d’impôt entre les façons permises de produire les déclarations.",
+ "demarches": [
+  "Dressez la liste des revenus auxquels la personne avait déjà droit à son décès, sans les avoir reçus. Vérifiez lesquels peuvent aller dans la déclaration facultative de droits ou de biens.",
+  "Comparez le résultat de la déclaration finale seule avec celui obtenu en produisant aussi une déclaration distincte de droits ou de biens."
+ ],
+ "exemple": "Marie prépare la déclaration de son père, qui avait 62 000 $ de revenu en Ontario. Une partie du salaire gagné mais non versé est admissible à une déclaration distincte facultative. Le logiciel calcule 4 000 $ d’impôt avec une déclaration, ou 3 600 $ avec deux. La succession économise 400 $ en produisant les deux.",
+ "aSurveiller": "Certains revenus qui n’avaient pas encore été payés au décès ne peuvent pas figurer dans une déclaration distincte.",
+ "precautions": [
+  "Certains revenus qui n’avaient pas encore été payés au décès ne peuvent pas figurer dans une déclaration distincte."
+ ],
+ "piecesAConserver": [
+  "La déclaration finale, le détail des sommes dues à la personne décédée et le choix de produire la déclaration distincte."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/produire-declarations.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-70.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/dates-limites-produire-declarations.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/placements.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/quelles-declarations-produire.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/separate-tax-return-for-rights-or-things-at-death/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/separate-tax-return-for-rights-or-things-at-death/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/separate-tax-return-for-rights-or-things-at-death.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/separate-tax-return-for-rights-or-things-at-death.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "special-rule"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Produisez la déclaration au plus tard à la plus tardive des deux dates suivantes : un an après le décès ou 90 jours après l’envoi par l’ARC de l’avis de cotisation ou de nouvelle cotisation de la déclaration finale. Le solde doit habituellement être payé à la date limite de paiement de la déclaration finale.",
+ "admissibiliteDetaillee": "Le représentant légal doit identifier les droits ou biens admissibles que la personne détenait à son décès. Par exemple, un dividende déclaré avant le décès et payé après peut être admissible. Les immobilisations et les sommes qui doivent déjà figurer dans la déclaration finale ordinaire ne donnent pas toutes droit à une déclaration distincte.",
+ "modeDeDemande": "Préparez la déclaration finale et une T1 distincte portant la mention « 70(2) ». Inscrivez-y toutes les sommes admissibles à cette déclaration facultative. Vérifiez quels crédits et déductions peuvent être demandés de nouveau et lesquels doivent être répartis.",
+ "baseDeCalcul": "Comparez l’impôt total sur l’ensemble des déclarations permises. Les deux montants d’impôt sont hypothétiques et servent à illustrer la comparaison. L’économie réelle dépend des revenus admissibles, des crédits permis et des dates limites de production.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 70(2)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/produire-declarations.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-70.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/dates-limites-produire-declarations.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/placements.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/quelles-declarations-produire.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "spousal-rollover-of-capital-property-at-death",
+   "titre": "Transfert de biens en immobilisation à un conjoint au décès",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death/"
+  },
+  {
+   "id": "transfer-inherited-retirement-savings-to-a-dependents-rdsp",
+   "titre": "Transfert de l’épargne-retraite d’une personne décédée au REEI d’une personne à charge",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/transfer-inherited-retirement-savings-to-a-dependents-rdsp/"
+  }
+ ]
+}

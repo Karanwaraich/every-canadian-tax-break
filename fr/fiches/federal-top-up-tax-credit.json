@@ -1,0 +1,103 @@
+{
+ "id": "federal-top-up-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt compensatoire fédéral",
+ "accroche": "En 2026, c’est le total des montants admissibles servant au calcul des crédits qui doit dépasser 58 523 $.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 à 2030",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Ce crédit temporaire maintient à 15 % le taux fédéral effectif applicable à certains montants admissibles qui dépassent la première tranche d’imposition.",
+ "pourQui": "En 2026, c’est le total des montants admissibles servant au calcul des crédits qui doit dépasser 58 523 $. Un revenu supérieur à ce seuil ne suffit pas.",
+ "valeur": "En règle générale, le crédit supplémentaire correspond à 1 ¢ par dollar admissible au-delà du seuil de 2026.",
+ "demarches": [
+  "Inscrivez d’abord vos crédits admissibles, puis vérifiez si le logiciel applique le crédit compensatoire fédéral."
+ ],
+ "exemple": "Ellis gagne 120 000 $ au Manitoba. La feuille de calcul de 2026 établit à 60 523 $ les montants admissibles au crédit compensatoire. Seulement 2 000 $ dépassent le seuil de 58 523 $. Comme Ellis doit assez d’impôt, le crédit fédéral supplémentaire lui fait économiser 20 $.",
+ "aSurveiller": "Un salaire supérieur au seuil ne suffit pas, à lui seul, à vous rendre admissible.",
+ "precautions": [
+  "Un salaire supérieur au seuil ne suffit pas, à lui seul, à vous rendre admissible."
+ ],
+ "piecesAConserver": [
+  "La feuille de calcul du crédit fédéral et les reçus à l’appui des montants admissibles."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-34990-credit-impot-compensatoire.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-top-up-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/federal-top-up-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/federal-top-up-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/federal-top-up-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029,
+  2030
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "tax-year-2025-2030",
+ "quandAgir": "Calculez le crédit séparément dans la déclaration fédérale de chaque année visée. Il s’applique de 2025 à 2030 inclusivement. Si vous avez déjà reçu un avis de cotisation, vérifiez le calcul sur l’avis avant de demander une modification.",
+ "precisionSurLeMontant": "La comparaison porte sur les montants admissibles servant à calculer les crédits non remboursables. Le seuil est de 57 375 $ en 2025 et de 58 523 $ en 2026. Un revenu élevé ne suffit pas pour être admissible.",
+ "admissibiliteDetaillee": "Des crédits d’un montant inhabituellement élevé, par exemple des frais de scolarité reportés ou des frais médicaux admissibles, peuvent donner droit au complément. Le seuil pertinent est de 57 375 $ pour 2025 et de 58 523 $ pour 2026. Un revenu supérieur au seuil ne suffit pas.",
+ "modeDeDemande": "Utilisez la feuille de travail fédérale de l’année visée. Pour 2025, l’ARC fournit le calcul de la ligne 34990. Le complément peut réduire l’impôt fédéral à payer.",
+ "baseDeCalcul": "Pour 2026, retenez la partie des montants admissibles aux crédits qui dépasse le seuil de la première tranche d’imposition fédérale. Le salaire ne sert pas de base au calcul. Dans l’exemple, le crédit complémentaire est égal à 1 % × 2 000 $.",
+ "lignesDeDeclaration": [
+  "34990"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(11)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-34990-credit-impot-compensatoire.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "medical-expense-tax-credit",
+   "titre": "Crédit fédéral pour frais médicaux",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit/"
+  },
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  }
+ ]
+}

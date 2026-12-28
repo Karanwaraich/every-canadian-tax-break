@@ -1,0 +1,135 @@
+{
+ "id": "rdsp-disability-savings-grant-and-bond",
+ "langue": "fr-CA",
+ "titre": "Subvention et bon canadiens pour l’épargne-invalidité",
+ "accroche": "Le bénéficiaire du régime réside généralement au Canada et a droit au crédit d’impôt pour personnes handicapées.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Aide à l’épargne",
+ "resume": "Pour une année de droits, un REEI admissible peut recevoir une subvention de contrepartie allant jusqu’à 3 500 $. Un bon distinct, calculé selon le revenu, peut atteindre 1 000 $ pour l’année même sans cotisation personnelle.",
+ "pourQui": "Le bénéficiaire du régime réside généralement au Canada et a droit au crédit d’impôt pour personnes handicapées. Il peut accumuler des subventions et des bons jusqu’à la fin de l’année de ses 49 ans.",
+ "valeur": "Pour une année de nouveaux droits, la subvention peut atteindre 3 500 $. Le bon peut ajouter jusqu’à 1 000 $.",
+ "demarches": [
+  "Demandez à l’institution qui détient le régime enregistré d’épargne-invalidité (REEI) de faire la demande de subvention et de bon.",
+  "Avant de retirer des fonds, vérifiez si des subventions ou des bons devront être remboursés."
+ ],
+ "exemple": "Sam gagne 25 000 $ au Manitoba et a droit au taux de contrepartie maximal et au plein montant du bon. Une cotisation de 500 $ donne droit à une subvention de 1 500 $. Le bon ajoute 1 000 $. Le gouvernement verse ainsi 2 500 $ dans le régime.",
+ "aSurveiller": "L’argent est versé dans le régime. Un retrait hâtif peut entraîner un remboursement.",
+ "precautions": [
+  "L’argent est versé dans le régime. Un retrait hâtif peut entraîner un remboursement."
+ ],
+ "piecesAConserver": [
+  "Les relevés du régime, votre demande et les avis de subvention et de bon."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-invalidite-reei/subvention-canadienne-epargne-invalidite-canadien-epargne-invalidite.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/c-3.5/TexteComplet.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+  "https://www.canada.ca/fr/emploi-developpement-social/programmes/invalidite/epargne/montant.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/rdsp-disability-savings-grant-and-bond/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/rdsp-disability-savings-grant-and-bond/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/rdsp-disability-savings-grant-and-bond.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/rdsp-disability-savings-grant-and-bond.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Pour 2026, l’ARC fixe au 31 décembre la date limite pour ouvrir un REEI, cotiser afin d’obtenir une subvention et demander la subvention ou le bon. Le bon dépend du revenu et n’exige aucune cotisation personnelle. L’année des 49 ans du bénéficiaire est la dernière pour les deux mesures, y compris les droits inutilisés d’années antérieures.",
+ "precisionSurLeMontant": "Pour une année de droits, la subvention peut atteindre 3 500 $ et le bon, 1 000 $. Le rattrapage des droits inutilisés peut modifier le versement d’une année.",
+ "admissibiliteDetaillee": "Le bénéficiaire doit généralement être admissible au crédit d’impôt pour personnes handicapées et résider au Canada. Aucun nouveau droit ne s’accumule après l’année de ses 49 ans. Le revenu familial et les droits inutilisés influent sur les versements.",
+ "modeDeDemande": "Faites la demande auprès de l’institution qui administre le REEI. Avant un retrait, vérifiez si des subventions ou des bons devront être remboursés. Les plafonds à vie sont de 70 000 $ pour les subventions et de 20 000 $ pour les bons.",
+ "baseDeCalcul": "Jusqu’à la fin de l’année où le bénéficiaire atteint 18 ans, le gouvernement utilise le revenu des parents retenu pour les prestations pour enfants. Dès l’année de ses 19 ans, il utilise le revenu du bénéficiaire et celui de son époux ou conjoint de fait, s’il y a lieu. La subvention est versée en contrepartie des cotisations. Le bon peut être versé sans cotisation.",
+ "dispositionApplicable": "Loi canadienne sur l’épargne-invalidité, art. 6 et 7",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 4500,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, un bénéficiaire admissible ayant un revenu familial de 38 237 $ ou moins en 2024 peut recevoir une subvention de 3 500 $ sur une cotisation de 1 500 $. Un bon de 1 000 $ porte les versements gouvernementaux dans le REEI à 4 500 $. Le bon ne nécessite aucune cotisation. L’exemple exclut les droits reportés.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/fr/emploi-developpement-social/programmes/invalidite/epargne/montant.html"
+ },
+ "exempleChiffre": {
+  "montant": 2500,
+  "unite": "Dépôt dans un REEI",
+  "periode": "Année d’imposition 2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Le bénéficiaire a droit au taux de subvention le plus élevé et au plein bon selon son revenu, sans droits inutilisés des années précédentes. Une cotisation de 500 $ peut lui procurer une subvention de 1 500 $, en plus d’un bon de 1 000 $. Aucune cotisation n’est exigée pour le bon lui-même.",
+  "source": "https://www.canada.ca/fr/emploi-developpement-social/programmes/invalidite/epargne/montant.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-invalidite-reei/subvention-canadienne-epargne-invalidite-canadien-epargne-invalidite.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/c-3.5/TexteComplet.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/emploi-developpement-social/programmes/invalidite/epargne/montant.html",
+   "usage": [
+    "Documentation complémentaire",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "echeances": [
+  {
+   "date": "2026-12-31",
+   "nature": "Date limite conditionnelle",
+   "page": "https://everycanadiantaxbreak.com/fr/echeances/31-decembre/",
+   "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html"
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  },
+  {
+   "id": "canada-disability-benefit-for-adults",
+   "titre": "Prestation canadienne pour les personnes handicapées",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-disability-benefit-for-adults/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Estimer la subvention et le bon pour votre REEI",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/aide-pour-personnes-handicapees/"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+/* Long-form guide. Keep body text comfortable at phone and desktop widths. */
+.tax101-article{max-width:48rem;min-width:0;margin:clamp(1.1rem,4.4vw,3.5rem) auto clamp(2.4rem,6vw,5rem);color:var(--ink,#242621);font-size:1rem;line-height:1.63}
+.tax101-article :where(p,ul,ol,blockquote){max-width:69ch}
+.tax101-article p{margin:0 0 1rem}
+.tax101-article h1,.tax101-article h2,.tax101-article h3{color:var(--ink,#242621);text-wrap:balance}
+.tax101-article h1{margin:.42rem 0 1.05rem;font-size:clamp(2.1rem,5.8vw,4rem);line-height:1.04;letter-spacing:-.05em}
+.tax101-article h2{margin:2.35rem 0 .75rem;font-size:clamp(1.45rem,3.8vw,2.12rem);line-height:1.15;letter-spacing:-.035em}
+.tax101-article h3{margin:1.55rem 0 .45rem;font-size:clamp(1.12rem,2.4vw,1.37rem);line-height:1.32;letter-spacing:-.02em}
+.tax101-article .lead{max-width:62ch;color:var(--ink,#242621);font-size:clamp(1.06rem,2.45vw,1.3rem);line-height:1.48}
+.tax101-article section[id],.tax101-article :is(h2,h3)[id]{scroll-margin-top:1rem}
+.tax101-article :is(ul,ol){padding-left:1.3rem;margin:0 0 1.15rem}
+.tax101-article li+li{margin-top:.37rem}
+.tax101-article a{color:var(--ink,#242621);text-underline-offset:.18em;text-decoration-thickness:1px}
+.tax101-article a:hover,.tax101-article summary:hover{text-decoration:underline;text-decoration-thickness:2px}
+.tax101-article :is(a,summary,[tabindex]):focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:1px}
+.tax101-article :where(nav,aside,blockquote,details){margin:1.35rem 0}
+.tax101-article :where(aside,blockquote){border-left:3px solid #999c89;padding:.45rem 0 .45rem 1rem}
+.tax101-article :where(aside,blockquote)>:last-child{margin-bottom:0}
+.tax101-article :where(details)>summary{cursor:pointer;font-weight:650;min-height:44px;align-content:center}
+.tax101-article nav.crumb{font-size:.85rem;margin:0 0 1.2rem}
+.tax101-article .tax101-scroll-hint{display:none}
+.tax101-table-frame{max-width:100%;margin:1.2rem 0 1.7rem;overflow-x:auto;position:relative;overscroll-behavior-inline:contain}
+.tax101-article table{width:100%;border-collapse:collapse;margin:0;font-size:.925rem;line-height:1.38;font-variant-numeric:tabular-nums}
+.tax101-article table caption{padding:0 0 .65rem;text-align:left;font-weight:650;color:var(--ink,#242621)}
+.tax101-article th,.tax101-article td{padding:.68rem .65rem;vertical-align:top;text-align:left;border-bottom:1px solid var(--line,#d5d8ce)}
+.tax101-article thead th{background:#eeefe8;border-top:1px solid var(--line,#d5d8ce);font-weight:680}
+.tax101-article tbody th{font-weight:620}
+.tax101-article :where(th,td)>p:last-child{margin-bottom:0}
+@media(max-width:600px){
+ .tax101-article .tax101-scroll-hint{display:block;margin:.85rem 0 -.6rem;color:#4d544d;font-size:.82rem;line-height:1.4}
+ .tax101-article h2{margin-top:1.85rem}
+ .tax101-article :where(th,td){padding:.55rem .4rem}
+ .tax101-article table:has(thead th:nth-child(3)){min-width:29rem}
+ .tax101-article table:has(thead th:nth-child(4)){min-width:37rem}
+}
+@media print{
+ .tax101-article{max-width:none;font-size:10.5pt;line-height:1.36;margin:0}.tax101-article .crumb,.tax101-article nav,.tax101-article .tax101-scroll-hint{display:none}
+ .tax101-article :where(h1,h2,h3,caption){break-after:avoid}.tax101-table-frame{overflow:visible;max-width:none}.tax101-article table{min-width:0!important;font-size:9pt}.tax101-article tr{break-inside:avoid}
+}
+.tax101-article.inner{padding:0}
+.tax101-article .tax101-toc{padding:.9rem 0 1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:1.5rem 0 2rem}
+.tax101-article .tax101-toc h2{margin:0 0 .4rem;color:#4d544d;font-size:.91rem;line-height:1.4;letter-spacing:0}
+.tax101-article .tax101-toc ol{display:grid;gap:.08rem 1.25rem;margin:0;padding-left:1.35rem;list-style:decimal}
+.tax101-article .tax101-toc li{margin:0;padding-left:.12rem;font-size:.94rem;line-height:1.4}
+.tax101-article .tax101-toc li::marker{color:#596153;font-variant-numeric:tabular-nums;font-size:.82rem}
+.tax101-article .tax101-toc a{display:inline-flex;align-items:center;min-height:2rem}
+.tax101-article>section+section{border-top:1px solid var(--line);margin-top:2rem}
+.tax101-article .tax101-sources{border-top:1px solid var(--line);padding:.4rem 0}
+.tax101-article .tax101-sources a{overflow-wrap:anywhere}
+@media(min-width:701px){.tax101-article .tax101-toc ol{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+ .tax101-article table{font-size:.88rem}
+ .tax101-article table:has(thead th:nth-child(3)):not(:has(thead th:nth-child(4))){min-width:20rem;table-layout:fixed}
+ .tax101-article table:has(thead th:nth-child(3)):not(:has(thead th:nth-child(4))) :is(th,td):first-child{width:22%;overflow-wrap:anywhere}
+ .tax101-article table:has(thead th:nth-child(3)) th small{font-size:.74rem;font-weight:500}
+ .tax101-article .tax101-scroll-hint{display:none}
+}
+@media(max-width:350px){.tax101-article .tax101-scroll-hint{display:block}}
+
+/* A simple, printable federal tax bill for the opening example. */
+.tax101-article .tax101-bill{max-width:36rem;min-width:0;margin:1.15rem 0 1.25rem;background:#fffefa;border:1px solid #c7c9bc;border-radius:.35rem;padding:clamp(.9rem,2.7vw,1.45rem)}
+.tax101-bill figcaption{margin:0 0 .7rem;color:#51594c;font-size:.88rem;line-height:1.4;font-weight:580}
+.tax101-bill dl{margin:0;font-variant-numeric:tabular-nums}
+.tax101-bill dl>div{display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:.9rem;align-items:baseline;padding:.48rem 0}
+.tax101-bill dt{margin:0;line-height:1.42;font-weight:470}
+.tax101-bill dd{margin:0;white-space:nowrap;line-height:1.1;font-size:1.28rem;font-weight:620;letter-spacing:-.035em}
+.tax101-bill dl>div:last-child{margin-top:.16rem;padding:.75rem 0 .15rem;border-top:1px solid #9fa693}
+.tax101-bill dl>div:last-child dt{font-weight:670}
+.tax101-bill dl>div:last-child dd{font-size:clamp(1.55rem,3.6vw,2rem);font-weight:700}
+.tax101-bill dl>div:nth-child(2) dd{color:#255b3b}
+@media(max-width:420px){
+ .tax101-bill dt{font-size:.94rem}
+ .tax101-bill dl>div{column-gap:.62rem;font-size:1rem}
+ .tax101-article .tax101-bill{margin:.85rem 0 1rem}
+}
+@media print{
+ .tax101-article .tax101-bill{color:#000;background:transparent;break-inside:avoid}
+}

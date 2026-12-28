@@ -1,0 +1,39 @@
+#instalments{max-width:43rem;margin:0 auto 2.5rem;line-height:1.52;overflow-wrap:anywhere}
+#instalments [hidden]{display:none!important}
+#instalments p{margin:.75rem 0}
+#instalments h2{font-size:clamp(1.3rem,4vw,1.62rem);letter-spacing:-.035em;line-height:1.2;margin:1.65rem 0 .75rem}
+#instalments h3{font-size:1.1rem;line-height:1.4;margin:.8rem 0 .5rem}
+#instalments details{padding:0;margin:0;border:none;border-block:1px solid var(--line);border-radius:0;background:transparent}
+#instalments details+details{border-top:0}
+#instalments details[open]{padding-bottom:.75rem}
+#instalments summary{cursor:pointer;font-weight:650;line-height:1.4;padding:.85rem 0}
+#instalments summary+p{margin-top:0}
+#instalments ul{padding-left:1.25rem}
+#instalments li+li{margin-top:.55rem}
+#instalments .ip-bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin:1.1rem 0}
+#instalments .ip-bar h2{margin:0}
+#instalments .ip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+#instalments #ip-history{grid-template-columns:repeat(2,minmax(0,1fr))}
+#instalments fieldset{padding:0;margin:.95rem 0 1.1rem;min-width:0;border:0}
+#instalments legend{font-weight:690;padding:0;margin-bottom:.35rem}
+#instalments label{display:flex;flex-direction:column;justify-content:space-between;font-size:.95rem;font-weight:560}
+#instalments select,#instalments input[type=text],#instalments button{font:inherit;font-size:1rem;color:var(--ink);background:var(--card);border:1px solid #81867f;border-radius:.45rem;padding:.55rem .6rem;box-sizing:border-box;min-width:0;max-width:100%;min-height:46px}
+#instalments select,#instalments input[type=text]{width:100%;margin-top:.2rem;font-variant-numeric:tabular-nums}
+#instalments .ip-tick{display:flex;flex-direction:row;align-items:flex-start;justify-content:start;gap:.62rem;line-height:1.35;padding:.68rem 0;min-height:44px;cursor:pointer}
+#instalments .ip-tick input{flex:none;width:1.1rem;height:1.1rem;accent-color:var(--red);margin:.1rem 0 0}
+#instalments button{font-weight:650;cursor:pointer}
+#instalments button:enabled:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+#instalments .btn{background:var(--red);border-color:var(--red);color:white;padding-inline:1.1rem}
+#instalments .btn:hover{background:#922616}
+#instalments #ip-demo{border:0;background:none;text-decoration:underline;text-underline-offset:.2em}
+#instalments #ip-demo:disabled{color:var(--muted);text-decoration:none;cursor:default}
+#ip-error{color:var(--red);font-weight:600}
+#ip-error:empty{display:none}
+#instalments [aria-invalid=true]{border-color:var(--red)}
+#ip-heading{scroll-margin-top:1rem}
+#ip-results{border-block:2px solid var(--ink);margin-top:1.1rem;padding-bottom:.5rem}
+#ip-results>div{border-top:1px solid var(--line);break-inside:avoid}
+#ip-qc-why,#ip-fed-why{white-space:pre-line;font-variant-numeric:tabular-nums}
+#ip-timing{font-weight:660}
+@media(max-width:500px){#instalments .ip-grid,#instalments #ip-history{grid-template-columns:1fr}#instalments fieldset label{flex-direction:row;align-items:center;gap:.6rem}#instalments input[type=text]{width:49%}}
+@media print{#ip-controls{display:none}}

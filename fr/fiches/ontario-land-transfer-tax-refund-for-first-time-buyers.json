@@ -1,0 +1,114 @@
+{
+ "id": "ontario-land-transfer-tax-refund-for-first-time-buyers",
+ "langue": "fr-CA",
+ "titre": "Remboursement des droits de cession immobilière de l’Ontario pour une première habitation",
+ "accroche": "Vous avez au moins 18 ans et n’avez jamais été propriétaire d’une habitation, où que ce soit.",
+ "provinceOuTerritoire": "Ontario",
+ "periode": "Transferts de propriété en 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Remboursement",
+ "resume": "Les acheteurs admissibles d’une première habitation, neuve ou existante, peuvent récupérer jusqu’à 4 000 $ de droits de cession immobilière de l’Ontario.",
+ "pourQui": "Vous avez au moins 18 ans et n’avez jamais été propriétaire d’une habitation, où que ce soit. Des conditions de citoyenneté ou de résidence permanente s’appliquent. Vous devez emménager dans les neuf mois suivant l’achat. Les propriétés déjà détenues par votre partenaire peuvent influencer votre admissibilité.",
+ "valeur": "Jusqu’à 4 000 $ de remboursement des droits de cession immobilière de l’Ontario.",
+ "demarches": [
+  "Demandez à votre juriste de réclamer le remboursement au moment de l’enregistrement.",
+  "Sinon, présentez votre demande à la province dans les 18 mois suivant l’enregistrement."
+ ],
+ "exemple": "Jess gagne 68 000 $ en Ontario. Elle achète seule sa première habitation et doit 5 000 $ de droits de cession immobilière à la province. Après son remboursement de 4 000 $, il lui reste 1 000 $ à payer.",
+ "aSurveiller": "Excluez du remboursement ontarien les droits municipaux distincts perçus par Toronto.",
+ "precautions": [
+  "Excluez du remboursement ontarien les droits municipaux distincts perçus par Toronto."
+ ],
+ "piecesAConserver": [
+  "L’acte enregistré, l’état des ajustements, la preuve d’occupation et tout remboursement reçu."
+ ],
+ "sources": [
+  "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+  "https://www.ontario.ca/laws/statute/90l06",
+  "https://www.ontario.ca/document/land-transfer-tax/guide-real-estate-practitioners-land-transfer-tax-and-registration"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/ontario-land-transfer-tax-refund-for-first-time-buyers/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/ontario-land-transfer-tax-refund-for-first-time-buyers/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/ontario-land-transfer-tax-refund-for-first-time-buyers.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/ontario-land-transfer-tax-refund-for-first-time-buyers.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "rebate"
+ ],
+ "topicId": "housing",
+ "periodId": "transaction-year-2026",
+ "quandAgir": "Demandez le montant à l’enregistrement ou dans les 18 mois suivant l’enregistrement ou une disposition non enregistrée. Occupez l’habitation comme résidence principale dans les neuf mois du transfert. Si la citoyenneté ou la résidence permanente était la seule condition non remplie à la conclusion de la vente, le même délai de 18 mois s’applique.",
+ "admissibiliteDetaillee": "Vous devez avoir au moins 18 ans, n’avoir jamais été propriétaire d’une habitation où que ce soit et occuper le logement comme résidence principale dans les neuf mois. La propriété d’une habitation par votre conjoint pendant votre union peut vous rendre inadmissible. Des conditions de citoyenneté ou de résidence permanente s’appliquent.",
+ "modeDeDemande": "Demandez à votre avocat de réclamer le remboursement provincial lors de l’enregistrement, ou présentez une demande au ministère des Finances dans les 18 mois. Si vous achetez à plusieurs, la part de propriété admissible peut réduire le remboursement.",
+ "baseDeCalcul": "Le remboursement est limité à votre part admissible des droits payés, jusqu’à 4 000 $. Le remboursement de la Ville de Toronto, s’il y a lieu, se calcule séparément.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 4000
+ },
+ "dispositionApplicable": "Loi sur les droits de cession immobilière (Ontario), art. 9.2",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 4000,
+  "frequence": "unique",
+  "annees": [
+   2026
+  ],
+  "legende": "Pour un achat admissible en 2026 assujetti à des droits de cession immobilière ontariens d’au moins 4 000 $, l’acheteur admissible qui acquiert la totalité de sa première habitation peut récupérer 4 000 $. Une quote-part moindre ou des droits moins élevés peuvent réduire le remboursement. La taxe municipale distincte de Toronto est exclue.",
+  "periode": "2026",
+  "source": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers"
+ },
+ "exempleChiffre": {
+  "montant": 4000,
+  "unite": "Remboursement de taxe",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Pour un achat admissible en 2026 assujetti à des droits de cession immobilière ontariens d’au moins 4 000 $, l’acheteur admissible qui acquiert la totalité de sa première habitation peut récupérer 4 000 $. Une quote-part moindre ou des droits moins élevés peuvent réduire le remboursement. La taxe municipale distincte de Toronto est exclue.",
+  "source": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers"
+ },
+ "references": [
+  {
+   "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.ontario.ca/laws/statute/90l06",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.ontario.ca/document/land-transfer-tax/guide-real-estate-practitioners-land-transfer-tax-and-registration",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "first-home-savings-account-fhsa",
+   "titre": "Compte d’épargne libre d’impôt pour l’achat d’une première propriété (CELIAPP)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa/"
+  }
+ ]
+}

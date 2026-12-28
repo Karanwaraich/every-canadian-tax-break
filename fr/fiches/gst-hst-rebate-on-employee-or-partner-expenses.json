@@ -1,0 +1,92 @@
+{
+ "id": "gst-hst-rebate-on-employee-or-partner-expenses",
+ "langue": "fr-CA",
+ "titre": "Remboursement de la TPS/TVH pour les dépenses de salariés ou d’associés",
+ "accroche": "Vous êtes salarié ou associé d’une société de personnes.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Remboursement",
+ "resume": "Le salarié ou l’associé admissible qui a déduit des dépenses peut récupérer une partie de la TPS/TVH qu’il a payée sur ces dépenses.",
+ "pourQui": "Vous êtes salarié ou associé d’une société de personnes. Vous avez déduit des dépenses de travail comprenant de la TPS ou de la TVH. Votre employeur ou votre société de personnes doit généralement être inscrit à cette taxe.",
+ "valeur": "Vous pouvez récupérer une partie de la taxe payée sur des dépenses admissibles. En Alberta, une dépense de 105 $ taxes comprises peut donner droit à un remboursement de 5 $.",
+ "demarches": [
+  "Inscrivez d’abord les dépenses de travail.",
+  "Ouvrez ensuite la section du remboursement de TPS/TVH pour salariés ou associés."
+ ],
+ "exemple": "Omar gagne 60 000 $ en Alberta. Il a déduit 210 $ de fournitures de travail, TPS comprise. Toutes les fournitures sont admissibles. Il récupère les 10 $ de taxe compris dans le prix.",
+ "aSurveiller": "Vous devez généralement déclarer le remboursement comme revenu l’année où vous le recevez. D’autres règles s’appliquent aux immobilisations.",
+ "precautions": [
+  "Vous devez généralement déclarer le remboursement comme revenu l’année où vous le recevez. D’autres règles s’appliquent aux immobilisations."
+ ],
+ "piecesAConserver": [
+  "Les reçus datés indiquant les taxes de vente et, au besoin, l’attestation de l’employeur."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45700-remboursement-tps-tvh-a-intention-salaries-associes.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/E-15/section-253.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-22900-autres-depenses-emploi/remboursement-tps-tvh-salaries/comment-remplir-formulaire-gst370.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-rebate-on-employee-or-partner-expenses/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-rebate-on-employee-or-partner-expenses/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-rebate-on-employee-or-partner-expenses.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-rebate-on-employee-or-partner-expenses.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "rebate"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "En général, l’employeur doit être inscrit à la TPS/TVH et ne pas être une institution financière désignée. Un associé doit être membre d’une société de personnes inscrite et déclarer sa part du revenu.",
+ "modeDeDemande": "Remplissez le formulaire GST370 et inscrivez le remboursement à la ligne 45700. Le remboursement influe généralement sur le revenu de l’année où vous le recevez. Les dépenses en capital peuvent faire l’objet d’un traitement particulier. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "En Alberta, une dépense de 105 $ qui comprend la TPS de 5 % contient 5 $ de taxe. Le remboursement est différent dans les provinces qui perçoivent la TVH.",
+ "lignesDeDeclaration": [
+  "45700"
+ ],
+ "dispositionApplicable": "Loi sur la taxe d’accise, art. 253(1)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45700-remboursement-tps-tvh-a-intention-salaries-associes.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/E-15/section-253.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-22900-autres-depenses-emploi/remboursement-tps-tvh-salaries/comment-remplir-formulaire-gst370.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "unreimbursed-employee-expenses",
+   "titre": "Frais d’emploi non remboursés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/unreimbursed-employee-expenses/"
+  },
+  {
+   "id": "home-office-expenses-for-employees",
+   "titre": "Frais de bureau à domicile pour les employés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-office-expenses-for-employees/"
+  }
+ ]
+}

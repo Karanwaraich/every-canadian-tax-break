@@ -1,0 +1,126 @@
+{
+ "id": "child-disability-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour enfants handicapés",
+ "accroche": "Votre enfant a moins de 18 ans, est reconnu admissible au crédit d’impôt pour personnes handicapées par l’ARC et vous avez droit à l’Allocation canadienne pour enfants.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Prestation non imposable",
+ "resume": "De juillet 2026 à juin 2027, une famille admissible peut recevoir jusqu’à 290 $ par mois par enfant admissible. Le montant commence à diminuer lorsque le revenu familial net rajusté dépasse 82 847 $.",
+ "pourQui": "Votre enfant a moins de 18 ans, est reconnu admissible au crédit d’impôt pour personnes handicapées par l’ARC et vous avez droit à l’Allocation canadienne pour enfants. L’ARC se sert du revenu familial net rajusté.",
+ "valeur": "Jusqu’à 290 $ par mois par enfant, de juillet 2026 à juin 2027. La prestation diminue lorsque le revenu familial retenu par l’ARC d’après les déclarations de 2025 dépasse 82 847 $.",
+ "demarches": [
+  "Faites reconnaître l’admissibilité de l’enfant au crédit et demandez l’Allocation canadienne pour enfants.",
+  "Lorsque les deux conditions sont remplies, vérifiez l’avis de prestations de l’ARC."
+ ],
+ "exemple": "Emma vit au Manitoba avec un enfant. L’ARC retient un revenu familial de 50 000 $ pour 2025. Son enfant est admissible aux deux prestations toute l’année. Emma reçoit 290 $ par mois au titre de la prestation pour enfants handicapés, soit 3 480 $.",
+ "aSurveiller": "Même si le crédit d’impôt pour personnes handicapées a été approuvé, il faut quand même demander l’Allocation canadienne pour enfants.",
+ "precautions": [
+  "Même si le crédit d’impôt pour personnes handicapées a été approuvé, il faut quand même demander l’Allocation canadienne pour enfants."
+ ],
+ "piecesAConserver": [
+  "L’avis d’Allocation canadienne pour enfants, l’approbation du crédit d’impôt pour personnes handicapées et les déclarations des deux conjoints."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/prestation-enfants-handicapes.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-122.61.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/child-disability-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/child-disability-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/child-disability-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/child-disability-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "quandAgir": "Lorsqu’elle établit l’admissibilité pour la première fois, l’ARC calcule automatiquement l’année de prestations en cours et les deux précédentes. Pour une période admissible plus ancienne, écrivez à votre centre fiscal. Une année de prestations va de juillet à juin de l’année suivante.",
+ "precisionSurLeMontant": "De juillet 2026 à juin 2027, une famille ayant un enfant admissible toute l’année peut recevoir 290 $ par mois pour cet enfant, soit 3 480 $ sur 12 mois. Le montant commence à diminuer si le revenu familial net rajusté de 2025 dépasse 82 847 $.",
+ "admissibiliteDetaillee": "L’enfant doit avoir moins de 18 ans, être admissible au crédit d’impôt pour personnes handicapées et être visé par l’allocation canadienne pour enfants. Un professionnel de la santé atteste la déficience et l’ARC détermine l’admissibilité au crédit.",
+ "modeDeDemande": "Si vous recevez déjà l’allocation canadienne pour enfants pour un enfant admis au crédit d’impôt pour personnes handicapées, l’ARC calcule automatiquement la prestation pour enfants handicapés. Faites vos impôts chaque année pour tenir les versements à jour.",
+ "baseDeCalcul": "De juillet 2026 à juin 2027, le maximum est de 3 480 $ par enfant. L’ARC utilise le revenu inscrit dans vos déclarations de 2025.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 290
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 122.61(1)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 3480,
+  "frequence": "annuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "Supplément non imposable maximal de juillet 2026 à juin 2027 pour un enfant admissible au crédit d’impôt pour personnes handicapées. Le montant diminue à mesure que le revenu familial augmente.",
+  "periode": "Juillet 2026 à juin 2027",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/prestation-enfants-handicapes.html"
+ },
+ "exempleChiffre": {
+  "montant": 3480,
+  "unite": "Versement de prestation",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Supplément non imposable maximal de juillet 2026 à juin 2027 pour un enfant admissible au crédit d’impôt pour personnes handicapées. Le montant diminue à mesure que le revenu familial augmente.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/prestation-enfants-handicapes.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/prestation-enfants-handicapes.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres",
+    "Illustration"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-122.61.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Estimer votre allocation canadienne pour enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/allocation-canadienne-pour-enfants/"
+  }
+ ]
+}

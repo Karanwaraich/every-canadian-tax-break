@@ -1,0 +1,38 @@
+#two-jobs{max-width:42rem;margin:0 auto 2.5rem;line-height:1.5;overflow-wrap:anywhere}
+#two-jobs [hidden]{display:none!important}
+#two-jobs p{margin:.75rem 0}
+#two-jobs h2{font-size:clamp(1.3rem,4vw,1.62rem);letter-spacing:-.035em;line-height:1.2;margin:1.65rem 0 .75rem}
+#two-jobs .tj-small,#two-jobs .tj-equation{font-size:.95rem;line-height:1.45;color:var(--muted)}
+#two-jobs .tj-equation{margin-top:.15rem;font-variant-numeric:tabular-nums}
+#two-jobs details{padding:0;margin:0;border:none;border-block:1px solid var(--line);border-radius:0;background:transparent}
+#two-jobs details+details{border-top:0}
+#two-jobs details[open]{padding-bottom:.75rem}
+#two-jobs summary{cursor:pointer;font-weight:650;line-height:1.4;padding:.85rem 0}
+#two-jobs summary+p{margin-top:0}
+#two-jobs ul,#two-jobs ol{padding-left:1.25rem;margin:.75rem 0}
+#two-jobs li+li{margin-top:.5rem}
+#two-jobs .tj-note{border-left:3px solid var(--line);padding-left:1rem}
+#two-jobs .tj-actions,#two-jobs .tj-sum{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin:1rem 0}
+#two-jobs .tj-sum{border-top:1px solid var(--line);margin:.85rem 0 0;padding-top:.85rem}
+#two-jobs .tj-sum strong{font-weight:720;font-size:1.4rem;font-variant-numeric:tabular-nums}
+#two-jobs .tj-sum h3{font-size:1.05rem;line-height:1.4;margin:0}
+#two-jobs .tj-controls{margin-top:1.65rem;border-top:2px solid var(--ink)}
+#two-jobs .tj-actions h2{margin:0}
+#two-jobs .tj-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+#two-jobs fieldset{padding:0;margin:1rem 0;min-width:0;border:0}
+#two-jobs legend{font-weight:690;padding:0;margin-bottom:.35rem}
+#two-jobs label{display:flex;justify-content:space-between;flex-direction:column;color:var(--muted);font-size:.95rem;font-weight:550}
+#two-jobs input,#two-jobs button{font:inherit;font-size:1rem;color:var(--ink);background:var(--card);border:1px solid #81867f;border-radius:.45rem;padding:.55rem .65rem;box-sizing:border-box;min-width:0;max-width:100%;min-height:46px}
+#two-jobs input{width:100%;margin-top:.2rem;font-variant-numeric:tabular-nums}
+#two-jobs button{font-weight:660;cursor:pointer}
+#two-jobs button:enabled:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+#two-jobs .btn{background:var(--red);border-color:var(--red);color:white;padding-inline:1.1rem}
+#two-jobs .btn:hover{background:#922616}
+#two-jobs #tj-example{border:0;background:none;text-decoration:underline;text-underline-offset:.2em}
+#two-jobs #tj-example:disabled{color:var(--muted);text-decoration:none;cursor:default}
+#tj-error{color:var(--red);font-weight:600}
+#tj-error:empty{display:none}
+#two-jobs [aria-invalid=true]{border-color:var(--red)}
+#two-jobs #tj-heading{scroll-margin-top:1rem}
+@media(max-width:330px){#two-jobs .tj-grid{grid-template-columns:1fr}}
+@media print{#two-jobs button,#two-jobs .tj-controls{display:none}#two-jobs #tj-results{break-inside:avoid}}

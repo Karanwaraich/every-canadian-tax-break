@@ -1,0 +1,90 @@
+{
+ "id": "p-e-i-child-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour enfants de l’Île-du-Prince-Édouard",
+ "accroche": "Vous prenez soin d’un enfant de moins de 18 ans à l’Île-du-Prince-Édouard.",
+ "provinceOuTerritoire": "Île-du-Prince-Édouard",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Cette prestation provinciale non imposable s’ajoute à l’Allocation canadienne pour enfants. Pour la période visée, les familles admissibles peuvent recevoir 34,16 $ ou 24,16 $ par enfant par mois selon leur revenu.",
+ "pourQui": "Vous prenez soin d’un enfant de moins de 18 ans à l’Île-du-Prince-Édouard. L’ARC tient compte du revenu indiqué dans votre déclaration et, s’il y a lieu, dans celle de votre époux ou conjoint de fait. Le total retenu doit être de 80 000 $ ou moins.",
+ "valeur": "Selon le revenu, la prestation est de 34,16 $ ou de 24,16 $ par mois par enfant admissible.",
+ "demarches": [
+  "Demandez l’Allocation canadienne pour enfants.",
+  "Chaque partenaire doit produire sa déclaration annuelle, s’il y a lieu."
+ ],
+ "exemple": "Ty vit à l’Île-du-Prince-Édouard avec un enfant. L’ARC retient un revenu familial de 60 000 $ pour 2025. À 24,16 $ par mois, Ty reçoit 289,92 $ sur 12 mois.",
+ "aSurveiller": "Vérifiez le revenu retenu par l’ARC pour calculer vos prestations. Votre salaire brut seul pourrait vous placer dans la mauvaise tranche.",
+ "precautions": [
+  "Vérifiez le revenu retenu par l’ARC pour calculer vos prestations. Votre salaire brut seul pourrait vous placer dans la mauvaise tranche."
+ ],
+ "piecesAConserver": [
+  "Les avis de prestations pour enfants, les dates de garde et le revenu indiqué dans les déclarations de l’année précédente."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-ile-prince-edouard.html",
+  "https://www.princeedwardisland.ca/sites/default/files/0432/I-01-Income%20Tax%20Act_1.pdf#page=39",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/ile-prince-edouard/5002-pc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-child-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-child-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-child-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-child-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "L’enfant doit avoir moins de 18 ans. Le revenu familial net rajusté détermine le palier du versement. Pour cette période, aucune prestation provinciale pour enfants n’est versée si ce revenu dépasse 80 000 $.",
+ "modeDeDemande": "Demandez l’allocation canadienne pour enfants. Gardez à jour les déclarations des deux conjoints, s’il y a lieu. L’ARC utilise la même demande pour la prestation provinciale.",
+ "baseDeCalcul": "Selon le revenu, le versement mensuel est de 34,16 $ ou de 24,16 $ par enfant admissible.",
+ "dispositionApplicable": "Prince Edward Island Income Tax Act, art. 36.3.1",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-ile-prince-edouard.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/sites/default/files/0432/I-01-Income%20Tax%20Act_1.pdf#page=39",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/ile-prince-edouard/5002-pc.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

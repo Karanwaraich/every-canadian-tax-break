@@ -1,0 +1,103 @@
+{
+ "id": "nonresident-election-for-canadian-pension-and-benefit-income",
+ "langue": "fr-CA",
+ "titre": "Choix fiscal pour les non-résidents qui touchent des pensions ou des prestations canadiennes",
+ "accroche": "Vous étiez non-résident du Canada aux fins de l’impôt et avez touché une pension ou une prestation canadienne admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Choix fiscal",
+ "resume": "Un non-résident peut choisir, en vertu de l’article 217, de calculer l’impôt sur certaines pensions et prestations canadiennes et récupérer une partie de l’impôt retenu au Canada.",
+ "pourQui": "Vous étiez non-résident du Canada aux fins de l’impôt et avez touché une pension ou une prestation canadienne admissible. Votre revenu de toutes provenances entre dans le calcul.",
+ "valeur": "Vous pouvez récupérer l’excédent d’impôt canadien retenu sur vos versements.",
+ "demarches": [
+  "Demandez à votre préparateur, ou cherchez dans votre logiciel, la déclaration spéciale pour non-résidents.",
+  "Comparez l’impôt calculé aux retenues canadiennes. Si ce choix vous avantage, produisez la déclaration au plus tard le 30 juin 2027, ou à la date antérieure qui s’applique à vous."
+ ],
+ "exemple": "Ana habite à l’étranger et a un revenu mondial de 40 000 $, dont une pension de l’Ontario. Le Canada a retenu 1 500 $. Si la déclaration spéciale établit son impôt à 900 $, elle reçoit un remboursement de 600 $.",
+ "aSurveiller": "Vos autres revenus canadiens peuvent changer votre date limite de production. La plupart des soldes d’impôt de 2026 sont payables au plus tard le 30 avril 2027.",
+ "precautions": [
+  "Vos autres revenus canadiens peuvent changer votre date limite de production. La plupart des soldes d’impôt de 2026 sont payables au plus tard le 30 avril 2027."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets canadiens, le détail des retenues d’impôt et les documents sur vos revenus de toutes provenances."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/qui-produire.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-217.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/quand-produire.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/comment-remplir-article-217/annexe-a.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/comment-remplir-article-217/annexe-c.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nonresident-election-for-canadian-pension-and-benefit-income/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nonresident-election-for-canadian-pension-and-benefit-income/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nonresident-election-for-canadian-pension-and-benefit-income.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nonresident-election-for-canadian-pension-and-benefit-income.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "special-rule"
+ ],
+ "topicId": "retirement",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Pour le choix prévu à l’article 217, la date limite habituelle de production est le 30 juin de l’année suivante. Tout solde doit être payé au plus tard le 30 avril. D’autres revenus de source canadienne peuvent devancer la date limite de production.",
+ "admissibiliteDetaillee": "Vous avez reçu un revenu admissible de source canadienne pendant une période de non-résidence. Cela peut comprendre le RPC, le RRQ, la Sécurité de la vieillesse et certains revenus de pension ou de régimes de retraite. Si vous étiez résident une partie de l’année, appliquez ces règles à votre période de non-résidence. Le revenu mondial influe sur la comparaison.",
+ "modeDeDemande": "Remplissez la déclaration des non-résidents et les annexes applicables, dont le calcul prévu à l’article 217. Suivez les instructions pour déclarer le revenu canadien admissible, le revenu mondial et l’impôt canadien retenu. Comparez le résultat avec les retenues.",
+ "baseDeCalcul": "Comparez les retenues d’impôt admissibles avec l’impôt à payer selon la déclaration spéciale des non-résidents. Seul l’excédent est remboursé.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 217",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/qui-produire.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-217.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/quand-produire.html",
+   "usage": [
+    "Règles et dates",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/comment-remplir-article-217/annexe-a.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/impot-international-non-residents/particuliers-depart-canada-entree-canada-non-residents/choix-prevu-a-article-217/comment-remplir-article-217/annexe-c.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  },
+  {
+   "id": "canadian-deduction-for-u-s-social-security-benefits",
+   "titre": "Déduction canadienne pour les prestations de sécurité sociale des États-Unis",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canadian-deduction-for-u-s-social-security-benefits/"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "scholarship-and-bursary-exemption",
+ "langue": "fr-CA",
+ "titre": "Exemption pour bourses d’études et de perfectionnement",
+ "accroche": "La bourse est liée à votre inscription à un programme d’études admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Études",
+ "typeDeMesure": "Exonération d’impôt",
+ "resume": "Un étudiant admissible à temps plein peut généralement exonérer une bourse destinée à soutenir ses études dans le programme. L’exonération peut être moindre pour des études à temps partiel.",
+ "pourQui": "La bourse est liée à votre inscription à un programme d’études admissible. Des limites particulières s’appliquent aux études à temps partiel.",
+ "valeur": "Une bourse entièrement exonérée n’ajoute rien à votre revenu imposable.",
+ "demarches": [
+  "Vérifiez la lettre d’attribution et votre statut d’inscription.",
+  "Déclarez la partie imposable, s’il y en a une."
+ ],
+ "exemple": "Kim gagne 22 000 $ en Ontario et reçoit une bourse de 2 000 $ pour ses études à temps plein dans un programme universitaire admissible. La bourse est entièrement exonérée. Kim ajoute 0 $ à son revenu imposable.",
+ "aSurveiller": "Des études à temps partiel peuvent limiter la portion exonérée.",
+ "precautions": [
+  "Des études à temps partiel peuvent limiter la portion exonérée."
+ ],
+ "piecesAConserver": [
+  "La lettre d’attribution de la bourse, la preuve d’inscription et les dates des études."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/revenu-personnel/ligne-13000-autres-revenus/ligne-13010-bourses-etudes-perfectionnement-entretien-subvention-recue-artiste-projet.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-56.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/revenu-personnel/ligne-13000-autres-revenus/exemption-bourses-etudes-inscription-a-temps-partiel.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/scholarship-and-bursary-exemption/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/scholarship-and-bursary-exemption/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/scholarship-and-bursary-exemption.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/scholarship-and-bursary-exemption.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "tax-free"
+ ],
+ "topicId": "education",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Utilisez l’année où vous recevez la bourse. L’inscription admissible peut avoir lieu cette année-là, l’année précédente ou l’année suivante si elle correspond à la période d’études que la bourse finance.",
+ "admissibiliteDetaillee": "La bourse doit se rapporter à l’inscription comme étudiant admissible durant la période d’études visée. À temps partiel, le plafond dépend des frais de scolarité et du matériel liés au programme. D’autres bourses peuvent donner droit à l’exemption de base de 500 $. Des règles distinctes visent les bourses postdoctorales.",
+ "modeDeDemande": "Consultez les conditions de la bourse et la case 105 du T4A. Utilisez la feuille de travail de l’ARC si elle s’applique et inscrivez uniquement la partie imposable à la ligne 13010.",
+ "baseDeCalcul": "L’exemption peut couvrir toute la bourse si elle est liée à une inscription admissible à temps plein. Les règles sont différentes pour les études à temps partiel et les travaux postdoctoraux.",
+ "lignesDeDeclaration": [
+  "13010"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 56(3) et (3.1)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/revenu-personnel/ligne-13000-autres-revenus/ligne-13010-bourses-etudes-perfectionnement-entretien-subvention-recue-artiste-projet.html",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-56.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/revenu-personnel/ligne-13000-autres-revenus/exemption-bourses-etudes-inscription-a-temps-partiel.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  },
+  {
+   "id": "registered-education-savings-plan-resp",
+   "titre": "Régime enregistré d’épargne-études (REEE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp/"
+  }
+ ]
+}

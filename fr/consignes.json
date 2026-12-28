@@ -1,0 +1,235 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-07",
+  "language": "fr-CA",
+  "prompts": [
+    {
+      "id": "A1",
+      "title": "Installez ChatGPT et branchez votre dossier d’impôt",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/dossier-impots-confidentiel/",
+      "prompt": "Présente mon exemple en tableau avec l’année, la province, le feuillet, la case et le montant. Laisse vides les champs manquants. Demande-moi quelle case vérifier ensuite.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "A2",
+      "title": "Rassembler ses feuillets et ses avis de cotisation",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/reunir-documents-fiscaux/",
+      "prompt": "Transforme cette liste en inventaire, avec une ligne par émetteur, année et type de document. Signale les modifications et les pièces manquantes. N’additionne pas l’original et son remplacement.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "A3",
+      "title": "Produire gratuitement après avoir vérifié ses feuillets",
+      "guide": "https://everycanadiantaxbreak.com/fr/impots-gratuits/#avec-ia",
+      "prompt": "Compare les feuillets attendus aux feuillets importés selon l’émetteur, l’année et le type. Indique les absences, les doublons et les modifications. Je ferai les changements dans mon logiciel.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "B1",
+      "title": "Vérifiez une ancienne déclaration à partir de votre dossier fiscal",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-anciennes-declarations/",
+      "prompt": "Prépare une feuille de vérification pour [année] dans [province]. Pour chaque piste, indique le montant déclaré, la cotisation, la pièce, la règle de l’année, le motif possible de refus et la vérification à faire. Sépare les montants déjà demandés, les preuves manquantes et les dossiers prêts à vérifier. Une ligne vide ne justifie pas une demande.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "B2",
+      "title": "Repérez les erreurs avant de transmettre",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/avant-de-transmettre/",
+      "prompt": "Compare le brouillon anonymisé à ma liste de feuillets et aux totaux de l’an dernier. Indique les écarts inexpliqués et la pièce à ouvrir. Signale tout feuillet manquant, même si l’écart est petit.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "B3",
+      "title": "Qu’est-ce qui a changé sur votre avis de cotisation?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/lire-avis-de-cotisation/",
+      "prompt": "Explique cet extrait anonymisé en langage courant. Distingue le changement, le motif réellement donné et ce que l’avis n’explique pas. Indique les pièces à vérifier. Ne devine pas mon délai.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "B4",
+      "title": "Préparez une réponse à une lettre d’examen de l’ARC",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/lettre-examen-arc/",
+      "prompt": "À partir du résumé de la lettre authentifiée, rédige un court mot d’accompagnement qui associe chaque demande aux pièces disponibles. Utilise des espaces réservés pour la référence et la date. Ne dis pas qu’une pièce manquante est jointe.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C1",
+      "title": "Classez transactions et reçus par dépense fiscale",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/classer-recus-et-depenses/",
+      "prompt": "Crée un index avec la date, la catégorie, la personne, le montant payé, le remboursement, le solde et le numéro de pièce. Isole les lignes sans pièce. Signale les doublons possibles sans les effacer.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C2",
+      "title": "Quel conjoint peut demander la dépense?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/repartir-depenses-familiales/",
+      "prompt": "Fais un tableau par dépense avec le payeur, la personne admissible, les choix permis, le risque de doublon et la règle officielle à vérifier. Ne propose un transfert que si la règle le permet.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C3",
+      "title": "Vérifier le coût inscrit sur un T5008",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-cout-placements/",
+      "prompt": "Rapproche les unités et le produit de vente de chaque feuillet. Indique l’origine de chaque coût. Signale les cases 20 vides, les devises, les transferts, les achats manquants et les pertes apparentes possibles. Ne déduis jamais le coût du produit de vente.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C4",
+      "title": "Préparez votre T2125 avec vos factures et dépôts",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/tableau-travail-autonome/",
+      "prompt": "Rapproche les factures et les dépôts, puis dresse une liste de dépenses distincte. Signale les dépenses mixtes, les immobilisations, les pièces manquantes et tout risque d’inscription aux taxes. Montre les totaux par trimestre. Vérifie la règle officielle avant de proposer une date.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C5",
+      "title": "Préparer les pièces d’un immeuble locatif",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/preparer-revenus-location/",
+      "prompt": "Prépare un tableau par immeuble pour le T776. Sépare les loyers, les intérêts, le capital, les dépenses courantes, les immobilisations possibles et l’usage personnel. Signale les baux, factures et ventilations à vérifier.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "C6",
+      "title": "Combien pouvez-vous encore verser dans un CELI, un REER ou un CELIAPP?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-droits-cotisation/",
+      "prompt": "Prépare un rapprochement distinct pour le CELI, le REER et le CELIAPP. Conserve le libellé et la date du solde initial. Signale les transferts, les dates manquantes et les retraits dont les droits reviennent l’an prochain. N’autorise aucun dépôt.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D1",
+      "title": "Une liste fiscale pour les nouveaux parents",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/naissance/#avec-ia",
+      "prompt": "Fais deux listes pour notre famille, une pour les prestations à demander et une pour les dépenses à vérifier dans la déclaration. Indique comment savoir si la demande a déjà été faite.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D2",
+      "title": "Quoi garder après l’achat d’une première propriété",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/premiere-propriete/#avec-ia",
+      "prompt": "Fais une ligne par programme avec son critère de propriété, ses dates, la personne admissible et la pièce à vérifier. Sépare les retraits des crédits d’impôt.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D3",
+      "title": "Que noter après son premier contrat à la pige?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/travail-autonome/#avec-ia",
+      "prompt": "Transforme ces notes anonymisées en registre de départ. Signale les dépôts non associés, les factures impayées et les frais de plateforme à vérifier. Exclus du total des ventes les virements personnels confirmés.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D4",
+      "title": "Vérifier sa première année de revenus de retraite",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/65-ans/#avec-ia",
+      "prompt": "Dresse un inventaire avec le type de payeur, le montant, l’impôt retenu et les règles de fractionnement à vérifier. Ne juge jamais un montant admissible sur le seul critère de mon âge.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D5",
+      "title": "Préparer sa première déclaration au Canada",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/premiere-declaration/#avec-ia",
+      "prompt": "Organise ces faits anonymisés en chronologie et en tableau des revenus. Sépare les faits des hypothèses. Liste les questions de résidence à soumettre à une personne qualifiée. Ne fixe pas ma date de résidence.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D6",
+      "title": "Où est passé votre montant inutilisé pour frais de scolarité?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/etudes/#avec-ia",
+      "prompt": "Rapproche le solde inutilisé, les nouveaux frais admissibles, le montant utilisé, le transfert de l’année et le solde final. Signale toute proposition de transférer des frais d’une année antérieure.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D7",
+      "title": "Rassemblez les pièces pour votre demande de CIPH avec le T2201",
+      "guide": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/#avec-ia",
+      "prompt": "Dresse une liste des démarches administratives du T2201, avec des tâches distinctes pour moi, le professionnel de la santé et l’ARC. Ne demande aucun diagnostic ni dossier médical.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "D8",
+      "title": "Quelles pièces conserver comme proche aidant?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/proche-aidant/#avec-ia",
+      "prompt": "Dresse la liste des faits nécessaires pour les mesures fédérale et provinciale visant les aidants. Sépare les programmes, indique les faits connus et signale tout chevauchement entre aidants.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "E1",
+      "title": "Vérifier les deux déclarations quand on habite au Québec",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/deux-declarations-quebec/",
+      "prompt": "Prépare un rapprochement fédéral et québécois. Indique le feuillet ou relevé, la case, l’organisme, la destination dans la déclaration et tout écart inexpliqué. Garde les montants distincts lorsque les règles diffèrent. Prévois deux cases pour les transmissions.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "F2",
+      "title": "Branchez ChatGPT ou Claude au répertoire fiscal canadien",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/consignes-dossier-impots/",
+      "prompt": "Lis les consignes du projet. Dis-moi quels fichiers tu peux utiliser et dans quels cas tu dois t’arrêter. Essaie tes consignes avec un reçu fictif sans année.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "F3",
+      "title": "Puis-je envoyer mon T4 ou mon avis de cotisation à ChatGPT ou à Claude?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/partager-t4-avec-chatgpt/",
+      "prompt": "Je veux comprendre [feuillet et case] pour [année, province]. Explique ce que la case représente, quelle autre case comparer et quel guide officiel consulter. Ne me demande pas de téléverser le feuillet.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "F4",
+      "title": "Retrouvez la règle fiscale de l’année visée",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/erreurs-ia-impots/",
+      "prompt": "Essaie de réfuter chaque suggestion anonymisée. Donne l’année de la source, le principal motif de refus possible et la preuve qui permettrait de trancher. Écris « inconnu » en l’absence de source vérifiée.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "F5",
+      "title": "Faire ses impôts soi-même, au comptoir gratuit ou avec un pro?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/choisir-aide-impots/",
+      "prompt": "Aide-moi à préparer trois questions sur le mandat, les honoraires et le suivi d’un préparateur. Voici ma situation générale, sans chiffres ni renseignements personnels. Ne prédis pas mon remboursement.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "F6",
+      "title": "Ce texto sur un remboursement vient-il de l’ARC?",
+      "guide": "https://everycanadiantaxbreak.com/fr/fraudes/#avec-ia",
+      "prompt": "Voici le message reformulé. Repère les indices de fraude et indique une façon indépendante de vérifier si l’organisme m’a contacté. N’ouvre aucun lien et ne déclare pas que le message est authentique.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "G1",
+      "title": "Tranches d’imposition de 2026 par province et territoire",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/tranches-imposition-canada/",
+      "prompt": "Utilise seulement les barèmes officiels de [année] et de [province ou territoire]. Répartis la variation fictive de mon revenu imposable dans chaque tranche traversée. Montre les calculs et ce que l’estimation exclut.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q1",
+      "title": "Avez-vous déjà déclaré ce reçu?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verification-dix-minutes/",
+      "prompt": "Je vérifie un [type de reçu ou de feuillet] pour [année] dans [province]. Sans voir mes documents, indique l’annexe ou la case à ouvrir, ce qui prouverait que le montant est déjà compté et ce qui pourrait augmenter mon impôt. Donne la source officielle de l’année.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q2",
+      "title": "Remboursements fédéraux pour 2016 : échéance le 31 décembre 2026",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/date-limite-redressement-2016/",
+      "prompt": "Aide-moi à préparer un éventuel redressement fédéral pour 2016. Indique les pièces d’origine et les règles de 2016 à vérifier. Sépare les preuves, les faits à clarifier et le mode officiel de transmission. Ne promets aucun allègement.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q3",
+      "title": "Vérifier la déclaration produite par votre préparateur",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-declaration-preparateur/",
+      "prompt": "Rédige une demande polie pour obtenir ma déclaration complète et l’annexe qui montre [élément]. Demande si le montant a été utilisé, transféré ou reporté. Laisse des espaces pour l’année et le destinataire, sans identifiants personnels.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q4",
+      "title": "Que peut-il manquer dans une déclaration préremplie de l’ARC?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-declaration-preremplie/",
+      "prompt": "À partir de ma liste anonymisée, sépare ce que l’organisme pourrait détenir des reçus ou faits que je dois vérifier. Ne présume jamais qu’une donnée a été importée ni que j’ai reçu une invitation.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q5",
+      "title": "Frais médicaux pour lunettes, soins dentaires et médicaments",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/recus-medicaux-lunettes-dentiste-pharmacie/",
+      "prompt": "Classe ces articles anonymisés selon le guide fédéral des frais médicaux de [année]. Précise la condition, l’ordonnance requise s’il y a lieu, le remboursement et la preuve manquante. Ne demande pas mon diagnostic.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q6",
+      "title": "Quels montants inutilisés puis-je encore demander?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/montants-inutilises-a-reporter/",
+      "prompt": "Fais un tableau des reports. Pour chaque ligne, indique l’année d’origine, la dernière année admissible s’il y en a une, le solde initial, le montant utilisé ou transféré, le solde final, la pièce et la ligne de déclaration. Indique où mes propres pièces sont nécessaires.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "Q7",
+      "title": "Crédit d’impôt pour personnes handicapées approuvé? Vérifiez vos anciennes déclarations",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/credit-handicap-annees-passees/",
+      "prompt": "Fais une liste par année à partir des années approuvées et des montants cotisés anonymisés. Signale les redressements automatiques déjà faits, les transferts possibles, les preuves manquantes et les délais. Ne demande aucun renseignement médical.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "history",
+      "title": "Reconstituer les montants déclarés",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-anciennes-declarations/",
+      "prompt": "Fais une ligne par année, feuillet ou annexe, ligne, montant déclaré, montant de cotisation et source. Distingue vide, zéro et illisible. Ne tire aucune conclusion.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "compare",
+      "title": "Comparer deux années",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-anciennes-declarations/",
+      "prompt": "Compare les tableaux anonymisés de deux années. Repère les lignes modifiées, les nouveaux feuillets et les montants inutilisés. Sépare les écarts expliqués par un événement de ceux qui exigent une pièce. Cherche aussi les revenus oubliés et les dépenses surévaluées.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    },
+    {
+      "id": "challenge",
+      "title": "Vérifier ce qui pourrait invalider une demande",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-anciennes-declarations/",
+      "prompt": "Pour chaque piste, donne le meilleur motif de rejet, la règle officielle de l’année, la preuve requise et la décision à prendre. Classe-la comme déjà demandée, non justifiée, susceptible d’augmenter l’impôt ou prête à vérifier.\n\nUtilise les règles canadiennes de [année] dans [province ou territoire]. Utilise seulement les faits anonymisés que je choisis de donner. Ne demande ni originaux, ni identifiants, ni accès à un compte. Ne te connecte pas, ne transmets et ne produis rien. Pour chaque règle fiscale, cite la source officielle précise et l’année visée. Signale les preuves manquantes, les doublons et les changements qui pourraient augmenter mon impôt. Je vérifierai les pièces et prendrai la décision."
+    }
+  ]
+}

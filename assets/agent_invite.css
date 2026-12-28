@@ -1,0 +1,17 @@
+/* The prompt remains selectable when clipboard access or JavaScript is unavailable. */
+.agent-invite{min-width:0;align-self:center;color:var(--ink,#22251f);margin:0;padding-inline-start:clamp(1rem,3vw,2.1rem);border-inline-start:1px solid var(--line,#d7d4ca)}
+.agent-invite-heading{width:fit-content;cursor:pointer;margin:0;font:700 clamp(.98rem,1.3vw,1.14rem)/1.25 var(--sans);letter-spacing:-.015em}
+.agent-invite-help,.agent-invite-status,.agent-invite-manual{margin:.3rem 0 0;color:var(--muted,#5d6258);font:500 .88rem/1.4 var(--sans)}
+.agent-invite-prompt{display:block;max-width:45ch;margin:.35rem 0 0;color:var(--ink,#22251f);font:500 .94rem/1.48 var(--sans);overflow-wrap:anywhere;-webkit-user-select:text;user-select:text;cursor:text}
+.agent-invite-row{display:flex;align-items:center;gap:.3rem .9rem;flex-wrap:wrap;margin-top:.38rem}
+.agent-invite-copy{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:.25rem .7rem;border:1px solid var(--red,#b73724);border-radius:.35rem;background:transparent;color:var(--red,#b73724);font:700 .86rem/1.25 var(--sans);cursor:pointer}
+.agent-invite-copy:hover{background:var(--red,#b73724);color:#fff}.agent-invite-copy:active{background:#873023;border-color:#873023;color:#fff}
+.agent-invite-guide{display:inline-flex;align-items:center;min-height:36px;color:var(--ink,#22251f);font:550 .86rem/1.35 var(--sans);text-decoration:underline;text-underline-offset:3px}
+.agent-invite-guide:is(:hover,:focus-visible){color:var(--ink,#22251f);text-decoration-thickness:2px}
+.agent-invite :is(a,.agent-invite-copy,.agent-invite-prompt):focus-visible{outline:3px solid var(--ink,#22251f);outline-offset:3px}
+.agent-invite-status:empty{margin:0}.agent-invite [hidden]{display:none!important}
+@media(max-width:800px){.agent-invite{padding-inline-start:0;border-inline-start:0}.agent-invite-prompt{max-width:51ch}.agent-invite-copy,.agent-invite-guide{min-height:44px}}
+@media(pointer:coarse){.agent-invite-copy,.agent-invite-guide{min-height:44px}}
+@media print{.agent-invite{display:none!important}}
+
+.agent-invite-heading::marker{color:var(--ink)}.agent-invite-heading:focus-visible{outline:2px solid var(--ink);outline-offset:3px}

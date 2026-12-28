@@ -1,0 +1,97 @@
+{
+ "id": "caregiver-amount-for-a-partner-or-eligible-adult-dependant",
+ "langue": "fr-CA",
+ "titre": "Montant canadien pour aidants naturels pour un conjoint ou une personne à charge admissible de 18 ans ou plus",
+ "accroche": "Vous subvenez aux besoins d’un conjoint ou d’une personne à charge admissible de 18 ans ou plus qui a une déficience.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Un montant supplémentaire peut être accordé si vous subvenez aux besoins d’un conjoint ou d’une personne à charge adulte admissible ayant une déficience physique ou mentale.",
+ "pourQui": "Vous subvenez aux besoins d’un conjoint ou d’une personne à charge admissible de 18 ans ou plus qui a une déficience. Son revenu et les autres montants que vous demandez influencent le crédit.",
+ "valeur": "Chaque tranche utilisable de 1 000 $ du montant pour aidants naturels peut réduire l’impôt fédéral d’environ 140 $.",
+ "demarches": [
+  "Entrez le revenu de cette personne ainsi que les renseignements sur le soutien donné. Faites calculer ensemble les montants pour aidants naturels et pour personnes à charge."
+ ],
+ "exemple": "Lee gagne 65 000 $ en Alberta et subvient aux besoins de son conjoint qui a besoin de soins. Après les autres montants demandés par la famille, il reste 1 000 $ au titre des aidants naturels. L’impôt fédéral de Lee diminue d’un maximum de 140 $.",
+ "aSurveiller": "Les autres montants demandés par la famille peuvent réduire la portion du montant pour aidants naturels qui reste disponible.",
+ "precautions": [
+  "Les autres montants demandés par la famille peuvent réduire la portion du montant pour aidants naturels qui reste disponible."
+ ],
+ "piecesAConserver": [
+  "Le revenu de votre conjoint ou de la personne à charge et la preuve du soutien que vous lui apportez."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30425-aidant-naturel-epoux-personne-charge.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/depenses-fiscales/2026/partie-3.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-partner-or-eligible-adult-dependant/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-partner-or-eligible-adult-dependant/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-partner-or-eligible-adult-dependant.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-a-partner-or-eligible-adult-dependant.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "La personne à charge doit avoir une déficience admissible. Le montant supplémentaire dépend de son revenu net et des montants déjà demandés pour le conjoint ou la personne à charge admissible. Coordonnez les crédits à l’annexe 5 de l’année visée.",
+ "modeDeDemande": "Vérifiez tous les montants applicables ensemble dans l’annexe 5. Inscrivez le montant supplémentaire à la ligne 30425 et conservez l’attestation médicale demandée, le cas échéant. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Chaque tranche de 1 000 $ du montant pour aidants naturels que vous pouvez utiliser réduit l’impôt fédéral d’environ 140 $.",
+ "lignesDeDeclaration": [
+  "30425"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(1), al. (a), (b) et (e) de l’élément B",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30425-aidant-naturel-epoux-personne-charge.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/depenses-fiscales/2026/partie-3.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  },
+  {
+   "id": "spouse-or-common-law-partner-amount",
+   "titre": "Montant pour époux ou conjoint de fait",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/spouse-or-common-law-partner-amount/"
+  }
+ ]
+}

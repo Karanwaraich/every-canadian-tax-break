@@ -1,0 +1,114 @@
+{
+ "id": "personal-support-workers-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour les préposés aux services de soutien à la personne",
+ "accroche": "Vous fournissez des soins personnels supervisés dans un établissement de santé admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2026 à 2030",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit remboursable",
+ "resume": "Pour chacune des années de 2026 à 2030, les préposés aux services de soutien à la personne admissibles peuvent recevoir 5 % de leur revenu d’emploi admissible, jusqu’à 1 100 $ par année.",
+ "pourQui": "Vous fournissez des soins personnels supervisés dans un établissement de santé admissible. Votre travail aide les patients à se déplacer et à accomplir les activités de la vie quotidienne. Le travail en Colombie-Britannique, à Terre-Neuve-et-Labrador ou dans les Territoires du Nord-Ouest est exclu.",
+ "valeur": "Le crédit verse 5 ¢ par dollar de rémunération admissible, jusqu’à 1 100 $. Vous pouvez le recevoir même sans impôt à payer.",
+ "demarches": [
+  "Cherchez le code 96 sur chaque T4 de 2026. S’il manque, contactez le service de la paie.",
+  "Saisissez le code 96 dans la section du T4 sans ajouter ce montant une seconde fois à votre salaire."
+ ],
+ "exemple": "Enid gagne 47 000 $ en Ontario. Son employeur atteste que 18 000 $ de rémunération sont admissibles. À 5 % de 18 000 $, son crédit est de 900 $.",
+ "aSurveiller": "Le titre de votre poste ne suffit pas pour déterminer quels revenus sont admissibles.",
+ "precautions": [
+  "Le titre de votre poste ne suffit pas pour déterminer quels revenus sont admissibles."
+ ],
+ "piecesAConserver": [
+  "Votre feuillet d’emploi et le relevé des gains fourni par votre employeur."
+ ],
+ "sources": [
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/remplir-produire-declarations-renseignements/t4-information-employeurs/feuillet-t4.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/personal-support-workers-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/personal-support-workers-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/personal-support-workers-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/personal-support-workers-tax-credit.md"
+ },
+ "annees": [
+  2026,
+  2027,
+  2028,
+  2029,
+  2030
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2026-2030",
+ "quandAgir": "Seuls les revenus admissibles à compter de 2026 sont visés. Demandez le montant dans votre déclaration de 2026 produite en 2027. Vérifiez le code 96 du T4 pour les revenus admissibles attestés par l’employeur. Demandez au service de la paie de corriger les montants manquants ou inexacts.",
+ "precisionSurLeMontant": "Les travailleurs admissibles reçoivent 5 % de la rémunération admissible attestée. En 2026, le maximum de 1 100 $ est atteint à 22 000 $ de cette rémunération. La rémunération de fonctions exercées en Colombie-Britannique, à Terre-Neuve-et-Labrador ou dans les Territoires du Nord-Ouest est exclue.",
+ "admissibiliteDetaillee": "Un établissement de santé admissible doit vous employer pour fournir, sous direction, des soins individuels comprenant de l’aide pour les activités de la vie quotidienne et la mobilité. La rémunération de fonctions exercées en Colombie-Britannique, à Terre-Neuve-et-Labrador ou dans les Territoires du Nord-Ouest est exclue.",
+ "modeDeDemande": "Vérifiez sur votre T4 la rémunération admissible attestée par l’employeur et demandez le crédit dans votre déclaration. La première déclaration admissible est celle de 2026, à produire en 2027.",
+ "baseDeCalcul": "Calculez 5 % du salaire que votre employeur atteste pour ce travail. Le plafond de 1 100 $ est atteint à 22 000 $ de rémunération admissible.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1100
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 122.93(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 1100,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, un préposé aux services de soutien à la personne qui a un revenu d’emploi admissible attesté de 22 000 $ reçoit le crédit remboursable maximal de 1 100 $ au taux de 5 %. Les revenus gagnés pour des tâches accomplies en Colombie-Britannique, à Terre-Neuve-et-Labrador ou dans les Territoires du Nord-Ouest sont exclus.",
+  "periode": "2026",
+  "source": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/"
+ },
+ "exempleChiffre": {
+  "montant": 1100,
+  "unite": "Crédit d’impôt remboursable",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "En 2026, un préposé aux services de soutien à la personne qui a un revenu d’emploi admissible attesté de 22 000 $ reçoit le crédit remboursable maximal de 1 100 $ au taux de 5 %. Les revenus gagnés pour des tâches accomplies en Colombie-Britannique, à Terre-Neuve-et-Labrador ou dans les Territoires du Nord-Ouest sont exclus.",
+  "source": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/"
+ },
+ "references": [
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Règles du programme",
+    "Texte législatif",
+    "Montants et paramètres",
+    "Illustration",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie/remplir-produire-declarations-renseignements/t4-information-employeurs/feuillet-t4.html",
+   "usage": [
+    "Règles et dates",
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-employment-amount",
+   "titre": "Montant canadien pour emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/"
+  },
+  {
+   "id": "canada-workers-benefit",
+   "titre": "Allocation canadienne pour les travailleurs (ACT)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-workers-benefit/"
+  }
+ ]
+}

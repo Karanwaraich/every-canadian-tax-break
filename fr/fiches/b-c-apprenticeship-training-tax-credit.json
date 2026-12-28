@@ -1,0 +1,96 @@
+{
+ "id": "b-c-apprenticeship-training-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt de la Colombie-Britannique pour la formation d’apprentis",
+ "accroche": "Vous habitiez en Colombie-Britannique à la fin de l’année et avez atteint une étape reconnue de votre métier dans un programme de SkilledTradesBC.",
+ "provinceOuTerritoire": "Colombie-Britannique",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Un apprenti peut recevoir un versement lorsqu’il remplit les conditions d’un programme admissible de SkilledTradesBC.",
+ "pourQui": "Vous habitiez en Colombie-Britannique à la fin de l’année et avez atteint une étape reconnue de votre métier dans un programme de SkilledTradesBC.",
+ "valeur": "Terminer le niveau 3 d’un métier admissible peut donner droit à 2 000 $. Terminer le niveau 4 ou un niveau supérieur peut donner droit à 2 500 $.",
+ "demarches": [
+  "Vérifiez le niveau exigé pour votre métier.",
+  "Inscrivez l’étape terminée dans la section du crédit de formation de la Colombie-Britannique."
+ ],
+ "exemple": "Amy gagne 55 000 $ en Colombie-Britannique. Elle satisfait aux exigences du niveau 3 d’un métier visé. Son crédit de base pour la réussite de ce niveau est de 2 000 $.",
+ "aSurveiller": "Suivre une formation ne garantit pas le crédit si vous n’avez pas atteint l’étape exigée pour votre métier.",
+ "precautions": [
+  "Suivre une formation ne garantit pas le crédit si vous n’avez pas atteint l’étape exigée pour votre métier."
+ ],
+ "piecesAConserver": [
+  "La preuve de votre inscription au programme et de l’étape franchie."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/colombie-britannique/5010-pc.html",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_00",
+  "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/debt-management/bc-form-18k-march-2025-amendment-4.pdf#page=76",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/243_2007"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-apprenticeship-training-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/b-c-apprenticeship-training-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/b-c-apprenticeship-training-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/b-c-apprenticeship-training-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "La Colombie-Britannique a prolongé le crédit d’impôt pour formation des particuliers jusqu’au 31 décembre 2028. Le montant dépend du métier et de l’étape de formation achevée.",
+ "admissibiliteDetaillee": "Vous devez résider en Colombie-Britannique à la fin de l’année. L’admissibilité dépend du métier, du niveau de formation et de la date d’achèvement. Des dispositions bonifiées peuvent s’appliquer aux apprentis admissibles des Premières Nations et aux personnes handicapées.",
+ "modeDeDemande": "Remplissez le formulaire T1014 pour les particuliers et reportez le résultat sur le formulaire BC479. Vérifiez les exigences du programme pour votre métier. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "Le montant dépend de votre métier, de votre niveau et de votre date de fin de formation. Certains apprentis ont droit à un montant supérieur.",
+ "dispositionApplicable": "British Columbia Income Tax Act, art. 118–120 (crédits pour la formation des particuliers)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/colombie-britannique/5010-pc.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_00",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/debt-management/bc-form-18k-march-2025-amendment-4.pdf#page=76",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/243_2007",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "tools-for-employed-tradespeople",
+   "titre": "Déduction pour les outils des gens de métier salariés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/tools-for-employed-tradespeople/"
+  },
+  {
+   "id": "labour-mobility-deduction-for-tradespeople",
+   "titre": "Déduction pour la mobilité de la main-d’œuvre pour les gens de métier",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/labour-mobility-deduction-for-tradespeople/"
+  }
+ ]
+}

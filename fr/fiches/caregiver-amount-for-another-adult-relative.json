@@ -1,0 +1,94 @@
+{
+ "id": "caregiver-amount-for-another-adult-relative",
+ "langue": "fr-CA",
+ "titre": "Montant canadien pour aidants naturels pour un autre proche adulte",
+ "accroche": "Un proche adulte admissible dépend de vous en raison d’une déficience.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Le montant fédéral peut atteindre 8 773 $ par personne à charge admissible en 2026 (8 601 $ en 2025). Son revenu peut réduire le montant.",
+ "pourQui": "Un proche adulte admissible dépend de vous en raison d’une déficience. Son revenu net de 2026 doit être inférieur à 29 374 $.",
+ "valeur": "Jusqu’à environ 1 230 $ de moins en impôt fédéral, avant l’abattement du Québec. Le crédit diminue si le revenu du proche dépasse 20 601 $.",
+ "demarches": [
+  "Indiquez son revenu et la nature du soutien. Si d’autres personnes lui viennent en aide, convenez de la part demandée par chacune."
+ ],
+ "exemple": "Jo gagne 70 000 $ en Ontario. Sa sœur adulte n’a aucun revenu et dépend de Jo pour ses soins. Jo a droit au montant entier de 8 773 $. À 14 %, son impôt fédéral diminue d’un maximum de 1 228,22 $.",
+ "aSurveiller": "Si deux personnes soutiennent le même proche, vérifiez comment elles peuvent se partager le montant.",
+ "precautions": [
+  "Si deux personnes soutiennent le même proche, vérifiez comment elles peuvent se partager le montant."
+ ],
+ "piecesAConserver": [
+  "Le revenu du proche, les documents démontrant le soutien fourni et toute attestation médicale exigée."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30450-aidant-naturel-personne-charge-deficience.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-another-adult-relative/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-another-adult-relative/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-another-adult-relative.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/caregiver-amount-for-another-adult-relative.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Pour l’année où vous avez subvenu aux besoins de la personne à charge, utilisez son revenu net. Avant de produire vos déclarations, entendez-vous sur le partage avec les autres personnes admissibles qui l’aident. Le total des demandes ne peut pas dépasser le montant prévu pour cette personne.",
+ "precisionSurLeMontant": "En 2026, le montant maximal servant au calcul du crédit est de 8 773 $. Il diminue d’un dollar pour chaque dollar de revenu net de la personne à charge qui dépasse 20 601 $ et tombe à zéro à 29 374 $.",
+ "admissibiliteDetaillee": "Un parent adulte admissible doit être à votre charge en raison d’une déficience physique ou mentale durable. L’âge seul ne suffit pas. Vérifiez les conditions relatives au lien de parenté, à la résidence et au partage de la demande.",
+ "modeDeDemande": "Calculez le montant de la ligne 30450 à l’annexe 5. Si une autre personne soutient aussi le proche, entendez-vous sur le partage du montant admissible.",
+ "baseDeCalcul": "Vous pouvez économiser jusqu’à environ 1 230 $ d’impôt fédéral avant l’abattement du Québec. Le montant diminue si le revenu du proche dépasse 20 601 $.",
+ "lignesDeDeclaration": [
+  "30450"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(1), al. (d) de l’élément B",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30450-aidant-naturel-personne-charge-deficience.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  },
+  {
+   "id": "unused-disability-amount-from-a-dependant",
+   "titre": "Montant pour personnes handicapées transféré d’une personne à charge",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/unused-disability-amount-from-a-dependant/"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "Selected proposals and enacted changes. Proposals are excluded from current entitlements.",
+  "items": [
+    {
+      "id": "filing-date",
+      "title": "May 15 filing and payment date",
+      "status": "Federal · Budget announcement",
+      "proposal": true,
+      "legislativeStatus": "proposed",
+      "asOf": "2026-12-06",
+      "summary": "Budget 2026 proposes May 15 as a common T1 filing and balance-due date from the 2027 tax year, generally filed in 2028. The budget establishes the proposal, and we have not verified an enacted change. Keep April 30, 2027 for most 2026 individual returns and balances, and June 15, 2027 for eligible self-employed filers and their spouses or common-law partners. The June filing extension generally leaves the April payment date in place.",
+      "sources": [
+        {
+          "label": "Finance Canada’s filing-date proposal",
+          "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+        }
+      ],
+      "detail": "/legislation/#filing-date"
+    },
+    {
+      "id": "north",
+      "title": "Northern residents deductions",
+      "status": "Federal · Bill at second reading",
+      "proposal": true,
+      "legislativeStatus": "proposed",
+      "asOf": "2026-12-06",
+      "summary": "Clause 27 of Bill C-43 would remove the 20% net-income ceiling on the residency deduction and change other limits. It specifies 2027 and later tax years. The existing deductions remain available under their own rules. Do not use the proposed higher deduction on a 2026 return.",
+      "sources": [
+        {
+          "label": "Bill C-43, clause 27",
+          "url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-43/first-reading"
+        },
+        {
+          "label": "Finance Canada’s northern measures",
+          "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+        },
+        {
+          "label": "CRA’s T2222 for the applicable year",
+          "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2222.html"
+        }
+      ],
+      "detail": "/legislation/#north"
+    },
+    {
+      "id": "instalments",
+      "title": "Higher income tax instalment thresholds",
+      "status": "Federal · Bill at second reading",
+      "proposal": true,
+      "legislativeStatus": "proposed",
+      "asOf": "2026-12-06",
+      "summary": "For individuals, clause 61 would raise the federal instalment threshold from $3,000 to $7,500 outside Québec and from $1,800 to $4,500 for Québec residents, starting in the 2028 tax year. The thresholds govern when tax is paid during the year. Keep using the CRA’s applicable rules when deciding whether to make an instalment.",
+      "sources": [
+        {
+          "label": "Bill C-43, clause 61",
+          "url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-43/first-reading"
+        },
+        {
+          "label": "CRA’s current instalment tests",
+          "url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments.html"
+        }
+      ],
+      "detail": "/legislation/#instalments"
+    },
+    {
+      "id": "rate",
+      "title": "Lowest federal personal income tax rate",
+      "status": "Federal · Enacted March 12, 2026",
+      "proposal": false,
+      "legislativeStatus": "enacted",
+      "asOf": "2026-12-06",
+      "summary": "Bill C-4 received royal assent on March 12, 2026. The legislation sets the lowest federal rate at 14.5% for the 2025 tax year and 14% for 2026 and later years. It applies to income within that bracket. The change is built into the federal calculation and requires no separate application.",
+      "sources": [
+        {
+          "label": "Bill C-4 as enacted",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-4/royal-assent"
+        },
+        {
+          "label": "Income Tax Act, section 117",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html"
+        },
+        {
+          "label": "CRA’s 2026 brackets",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html"
+        }
+      ],
+      "detail": "/legislation/#rate"
+    },
+    {
+      "id": "groceries",
+      "title": "Canada Groceries and Essentials Benefit",
+      "status": "Federal · Enacted February 12, 2026",
+      "proposal": false,
+      "legislativeStatus": "enacted",
+      "asOf": "2026-12-06",
+      "summary": "Bill C-19 received royal assent on February 12, 2026. It increased maximum amounts by 25% for five benefit years beginning in July 2026. The separate 2025–26 top-up has its own rules. Your July 2026–June 2027 entitlement depends on eligibility and your 2025 tax information. An increase in the statutory maximum does not guarantee the same payment for every household.",
+      "sources": [
+        {
+          "label": "Bill C-19 as enacted",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-19/royal-assent"
+        },
+        {
+          "label": "CRA’s benefit periods",
+          "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/payment-dates.html"
+        }
+      ],
+      "detail": "/legislation/#groceries"
+    },
+    {
+      "id": "pei",
+      "title": "Island Essentials Benefit",
+      "status": "Prince Edward Island · Enacted and in effect",
+      "proposal": false,
+      "legislativeStatus": "enacted",
+      "asOf": "2026-12-06",
+      "summary": "The province confirmed on June 22, 2026 that Bill 23 had become law. The new minimum benefit applies from July 1, 2026. July and October payments were issued under the former sales tax credit. CRA dates the replacement to November 2026. Use the benefit period and household eligibility rules when checking a payment.",
+      "sources": [
+        {
+          "label": "P.E.I. Finance’s dated confirmation",
+          "url": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/provincial-personal-income-tax"
+        },
+        {
+          "label": "CRA’s P.E.I. benefit guide",
+          "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-prince-edward-island.html"
+        }
+      ],
+      "detail": "/legislation/#pei"
+    }
+  ]
+}

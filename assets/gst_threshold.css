@@ -1,0 +1,19 @@
+#gst-check{margin:1.3rem 0 2rem;max-width:46rem;line-height:1.5}
+#gst-check h2{font-size:clamp(1.4rem,4vw,1.85rem);letter-spacing:-.035em;line-height:1.16}
+#gst-check p{margin:.55rem 0 .8rem}
+#gst-check summary{font-weight:630;cursor:pointer;padding:.7rem 0;border-top:1px solid var(--line)}
+#gst-check form{padding:clamp(.8rem,3vw,1.3rem);border:1px solid var(--line);background:var(--card);border-radius:.7rem;margin:.5rem 0 1rem}
+#gst-check label{display:grid;min-width:0;gap:.25rem;font-size:.92rem;font-weight:620}
+#gst-check :is(input,select){box-sizing:border-box;min-width:0;width:100%;background:white;border:1px solid #74776e;border-radius:.35rem;padding:.52rem;color:inherit;font:400 1rem var(--sans);min-height:44px}
+#gst-check select{max-width:20rem}
+.gst-quarters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-bottom:.7rem}
+.gst-row{display:flex;flex-wrap:wrap;gap:0 1rem;align-items:center;margin-top:.4rem;font-size:.92rem}
+#gst-check button{font:600 .93rem var(--sans);cursor:pointer;min-height:44px}
+#gst-check button:not(.btn){background:none;border:0;color:var(--red);text-decoration:underline;text-underline-offset:.2rem;padding:0}
+#gst-check .btn{background:var(--red);color:white;border-color:var(--red)}
+#gst-result{border-top:1px solid var(--line);padding-top:.9rem;margin-top:.5rem}
+#gst-result h3{font-size:1.18rem;margin:0;line-height:1.3}
+#gst-result p:last-child{color:var(--muted);font-size:.93rem}
+#gst-error{color:var(--red);font-weight:620}
+#gst-check input[aria-invalid]{border:2px solid var(--red)}
+@media(max-width:435px){.gst-quarters{grid-template-columns:1fr;gap:.45rem}#gst-check form .gst-quarters label{grid-template-columns:1.15fr 1fr;align-items:center}}

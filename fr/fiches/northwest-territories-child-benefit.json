@@ -1,0 +1,128 @@
+{
+ "id": "northwest-territories-child-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour enfants des Territoires du Nord-Ouest",
+ "accroche": "Vous prenez soin d’un enfant de moins de 18 ans dans les Territoires du Nord-Ouest.",
+ "provinceOuTerritoire": "Territoires du Nord-Ouest",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Les familles admissibles reçoivent cette prestation mensuelle non imposable avec l’Allocation canadienne pour enfants.",
+ "pourQui": "Vous prenez soin d’un enfant de moins de 18 ans dans les Territoires du Nord-Ouest. Le revenu familial déclaré sert à calculer la prestation.",
+ "valeur": "Dans cet exemple, les versements totalisent environ 815 $.",
+ "demarches": [
+  "Demandez l’Allocation canadienne pour enfants. Produisez votre déclaration chaque année, tout comme votre conjoint."
+ ],
+ "exemple": "Ella vit aux Territoires du Nord-Ouest avec un enfant de moins de six ans toute l’année. L’ARC retient un revenu familial de 25 000 $ pour 2025. Le territoire verse 67,91 $ par mois, soit 814,92 $ sur 12 mois.",
+ "aSurveiller": "Le montant dépend de l’âge de l’enfant pendant la période de versement.",
+ "precautions": [
+  "Le montant dépend de l’âge de l’enfant pendant la période de versement."
+ ],
+ "piecesAConserver": [
+  "La date de naissance de l’enfant, les dates des périodes de garde et les dernières déclarations de revenus de la famille."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/territoires-nord-ouest.html",
+  "https://www.justice.gov.nt.ca/en/files/annual-statutes/2016-2017/chapters.pdf#page=153",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/territoires-nord-ouest/5012-pc.html",
+  "https://www.fin.gov.nt.ca/en/services/licences-taxes-and-fees/nwt-child-benefit"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/northwest-territories-child-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/northwest-territories-child-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/northwest-territories-child-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/northwest-territories-child-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "La prestation vise les familles à revenu faible ou moyen des Territoires du Nord-Ouest qui prennent soin d’un enfant admissible de moins de 18 ans.",
+ "modeDeDemande": "Demandez l’allocation canadienne pour enfants et produisez les déclarations annuelles des deux conjoints, s’il y a lieu. L’ARC utilise ces renseignements pour la prestation territoriale. Pour cette période de versement, elle se base sur la déclaration de 2025.",
+ "precisionLegislative": "Le recueil annuel des lois reproduit la modification adoptée. Pour les versements de juillet à juin, consultez le barème de l’ARC correspondant à cette période.",
+ "baseDeCalcul": "De juillet 2026 à juin 2027, l’ARC utilise les déclarations de 2025 des adultes. Si le revenu retenu est inférieur à 30 000 $, un enfant de moins de six ans peut donner droit à 67,91 $ par mois. L’Allocation canadienne pour enfants est versée séparément.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Territoires du Nord-Ouest), art. 3.2, modifiée par S.N.W.T. 2017, c. 10, art. 8",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 815,
+  "frequence": "annuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "Entre juillet 2026 et juin 2027, une famille admissible ayant un enfant de moins de 6 ans pendant toute la période et un revenu familial net rajusté de moins de 30 000 $ reçoit environ 815 $. L’ARC indique 67,91 $ par mois. Ce montant exclut les prestations fédérales pour enfants. Le calcul repose sur la déclaration de 2025.",
+  "periode": "Juillet 2026 à juin 2027",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/territoires-nord-ouest.html"
+ },
+ "exempleChiffre": {
+  "montant": 815,
+  "unite": "Versement de prestation",
+  "periode": "Juillet 2026 à juin 2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Entre juillet 2026 et juin 2027, une famille admissible ayant un enfant de moins de 6 ans pendant toute la période et un revenu familial net rajusté de moins de 30 000 $ reçoit environ 815 $. L’ARC indique 67,91 $ par mois. Ce montant exclut les prestations fédérales pour enfants. Le calcul repose sur la déclaration de 2025.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/territoires-nord-ouest.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/territoires-nord-ouest.html",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.justice.gov.nt.ca/en/files/annual-statutes/2016-2017/chapters.pdf#page=153",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/territoires-nord-ouest/5012-pc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.fin.gov.nt.ca/en/services/licences-taxes-and-fees/nwt-child-benefit",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

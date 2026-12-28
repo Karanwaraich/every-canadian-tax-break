@@ -1,0 +1,93 @@
+{
+ "id": "p-e-i-essentials-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour les besoins essentiels de l’Île-du-Prince-Édouard",
+ "accroche": "Vous avez au moins 19 ans et résidiez à l’Île-du-Prince-Édouard le premier jour du trimestre de versement.",
+ "provinceOuTerritoire": "Île-du-Prince-Édouard",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Ce versement a remplacé le crédit provincial pour la taxe de vente en novembre 2026. Pour cette période de versements, les résidents admissibles peuvent recevoir un minimum de 175 $ par année, peu importe leur revenu.",
+ "pourQui": "Vous avez au moins 19 ans et résidiez à l’Île-du-Prince-Édouard le premier jour du trimestre de versement.",
+ "valeur": "Les résidents admissibles peuvent recevoir au moins 175 $ pour cette période de versement, même avec un revenu élevé.",
+ "demarches": [
+  "Produisez votre déclaration annuelle. Vérifiez les versements du même cycle sous le nom actuel et l’ancien nom du programme."
+ ],
+ "exemple": "Ali, 42 ans, est célibataire et vit à l’Île-du-Prince-Édouard. L’ARC retient un revenu de 130 000 $ de sa déclaration de 2025. Admissible de juillet 2026 à juin 2027, il reçoit au moins 175 $ pour ces 12 mois.",
+ "aSurveiller": "Les versements déjà reçus pour cette période sont compris dans le total annuel.",
+ "precautions": [
+  "Les versements déjà reçus pour cette période sont compris dans le total annuel."
+ ],
+ "piecesAConserver": [
+  "L’avis de prestations, votre déclaration produite et le relevé des versements déjà reçus."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-ile-prince-edouard.html",
+  "https://www.princeedwardisland.ca/sites/default/files/0432/I-01-Income%20Tax%20Act_1.pdf#page=36",
+  "https://www.princeedwardisland.ca/en/information/finance-and-affordability/provincial-personal-income-tax"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-essentials-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-essentials-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-essentials-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-essentials-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "Vous devez avoir au moins 19 ans et résider à l’Île-du-Prince-Édouard le premier jour du trimestre de versement. Le revenu familial net rajusté et la situation familiale déterminent le montant et la fréquence des versements.",
+ "modeDeDemande": "Produisez une déclaration chaque année, même sans revenu. L’ARC vérifie l’admissibilité automatiquement. Les versements de juillet et d’octobre 2026 ont été émis dans le cadre du programme précédent et font partie de la même période.",
+ "baseDeCalcul": "Pour cette période de versement, une personne admissible qui réside dans la province reçoit au moins 175 $. L’ARC examine le revenu net inscrit dans votre déclaration et, s’il y a lieu, dans celle de votre époux ou conjoint de fait. Elle tient compte des sommes déjà versées pour l’année.",
+ "dispositionApplicable": "Prince Edward Island Income Tax Act, art. 36.3",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "changementLegislatif": {
+  "precision": "Modification de la prestation provinciale adoptée",
+  "date": "2026-12-12",
+  "page": "https://everycanadiantaxbreak.com/fr/lois/#pei"
+ },
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-ile-prince-edouard.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/sites/default/files/0432/I-01-Income%20Tax%20Act_1.pdf#page=36",
+   "usage": [
+    "Texte législatif"
+   ]
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/provincial-personal-income-tax",
+   "usage": [
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  }
+ ]
+}

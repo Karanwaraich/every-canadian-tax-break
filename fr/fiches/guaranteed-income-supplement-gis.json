@@ -1,0 +1,130 @@
+{
+ "id": "guaranteed-income-supplement-gis",
+ "langue": "fr-CA",
+ "titre": "Supplément de revenu garanti (SRG)",
+ "accroche": "Ce supplément mensuel non imposable s’ajoute à la pension de la Sécurité de la vieillesse.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Prestation de 2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Prestation",
+ "resume": "D’octobre à décembre 2026, une personne célibataire, veuve ou divorcée qui reçoit la pleine pension de la SV peut toucher jusqu’à 1 138,90 $ par mois de SRG.",
+ "pourQui": "Vous avez 65 ans ou plus, vous vivez au Canada et vous recevez la pension de la Sécurité de la vieillesse. Votre revenu est sous le seuil applicable à votre situation familiale. Une entente de parrainage en vigueur vous exclut généralement du SRG.",
+ "valeur": "D’octobre à décembre 2026, une personne célibataire, veuve ou divorcée qui reçoit la pleine pension de la SV peut toucher jusqu’à 1 138,90 $ par mois de SRG.",
+ "demarches": [
+  "Vérifiez si la lettre de Service Canada confirme votre inscription au SRG. Si vous touchez la SV sans avoir demandé le SRG, faites vérifier votre dossier.",
+  "Produisez votre déclaration au plus tard le 30 avril chaque année pour éviter une interruption des versements. Votre conjoint devrait faire de même.",
+  "Dans votre déclaration fédérale, comparez la case 21 du feuillet T4A(OAS) à la ligne 14600. Vérifiez la déduction correspondante à la ligne 25000."
+ ],
+ "exemple": "Ray habite au Manitoba. Il a gagné 36 000 $ l’an dernier et a pris sa retraite en mai. Il demande à Service Canada « Pouvez-vous calculer mon SRG cette année d’après une estimation de mon revenu depuis ma retraite? »",
+ "aSurveiller": "Votre salaire a baissé à la retraite ou une autre pension a diminué? Signalez-le à Service Canada dès que possible. Votre versement pourrait changer.",
+ "precautions": [
+  "Votre salaire a baissé à la retraite ou une autre pension a diminué? Signalez-le à Service Canada dès que possible. Votre versement pourrait changer."
+ ],
+ "piecesAConserver": [
+  "Conservez la lettre de décision et le feuillet T4A(OAS). Si vous venez de prendre votre retraite, gardez aussi votre dernier talon de paie et vos nouveaux relevés de pension."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/services/prestations/pensionspubliques/securite-vieillesse/supplement-revenu-garanti/admissibilite.html",
+  "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-11.html",
+  "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/apply.html",
+  "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+  "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/while-receiving.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-14600-net-federal-supplements.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-25000-deduction-autres-paiements.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/guaranteed-income-supplement-gis/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/guaranteed-income-supplement-gis/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/guaranteed-income-supplement-gis.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/guaranteed-income-supplement-gis.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "retirement",
+ "periodId": "benefit-year-2026",
+ "precisionSurLeMontant": "Pour ce groupe, le revenu annuel retenu par Service Canada doit être inférieur à 23 112 $. Il exclut la SV et le SRG. Pour les couples, le seuil dépend du revenu combiné et des prestations du conjoint. Si votre pension de la SV est partielle, demandez une estimation à Service Canada.",
+ "admissibiliteDetaillee": "Vous avez 65 ans ou plus, vous vivez au Canada et vous recevez la pension de la Sécurité de la vieillesse. Votre revenu est sous le seuil applicable à votre situation familiale. Une entente de parrainage en vigueur vous exclut généralement du SRG.",
+ "modeDeDemande": "Vérifiez si la lettre de Service Canada confirme votre inscription au SRG. Si vous touchez la SV sans avoir demandé le SRG, faites vérifier votre dossier. Produisez votre déclaration au plus tard le 30 avril chaque année pour éviter une interruption des versements. Votre conjoint devrait faire de même. Dans votre déclaration fédérale, comparez la case 21 du feuillet T4A(OAS) à la ligne 14600. Vérifiez la déduction correspondante à la ligne 25000. Vérifiez la ligne 14600 et utilisez la feuille de travail fédérale pour calculer la déduction de la ligne 25000.",
+ "exceptionADistinguer": "Votre salaire a baissé à la retraite ou une autre pension a diminué? Signalez-le à Service Canada dès que possible. Votre versement pourrait changer.",
+ "documentsAVerifier": "Conservez la lettre de décision et le feuillet T4A(OAS). Si vous venez de prendre votre retraite, gardez aussi votre dernier talon de paie et vos nouveaux relevés de pension.",
+ "baseDeCalcul": "Pour ce groupe, le revenu annuel retenu par Service Canada doit être inférieur à 23 112 $. Il exclut la SV et le SRG. Pour les couples, le seuil dépend du revenu combiné et des prestations du conjoint. Si votre pension de la SV est partielle, demandez une estimation à Service Canada.",
+ "lignesDeDeclaration": [
+  "14600",
+  "25000"
+ ],
+ "dispositionApplicable": "Loi sur la sécurité de la vieillesse, art. 11",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/services/prestations/pensionspubliques/securite-vieillesse/supplement-revenu-garanti/admissibilite.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-11.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/apply.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/while-receiving.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-14600-net-federal-supplements.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-25000-deduction-autres-paiements.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "old-age-security-pension-oas",
+   "titre": "Pension de la Sécurité de la vieillesse (SV)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/old-age-security-pension-oas/"
+  },
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  }
+ ]
+}

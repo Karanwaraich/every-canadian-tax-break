@@ -1,0 +1,92 @@
+{
+ "id": "trust-tax-allocated-to-beneficiaries-or-partners",
+ "langue": "fr-CA",
+ "titre": "Impôt d’une fiducie attribué aux bénéficiaires ou aux associés",
+ "accroche": "Votre feuillet de fiducie ou de société de personnes indique qu’une part d’un impôt spécial de fiducie vous a été attribuée.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Une fiducie peut attribuer à un bénéficiaire admissible une partie de l’impôt qu’elle a payé en vertu de la partie XII.2. Un particulier peut aussi en bénéficier par l’intermédiaire d’une société de personnes.",
+ "pourQui": "Votre feuillet de fiducie ou de société de personnes indique qu’une part d’un impôt spécial de fiducie vous a été attribuée.",
+ "valeur": "Vous pouvez demander le crédit indiqué sur votre feuillet, même si vous devez peu d’impôt.",
+ "demarches": [
+  "Inscrivez le crédit d’impôt spécial indiqué sur chaque feuillet dans votre logiciel.",
+  "Vérifiez que vous avez bien utilisé le montant du crédit figurant sur le feuillet."
+ ],
+ "exemple": "Omar gagne 60 000 $ au Manitoba. Son feuillet de fiducie lui attribue 125 $ d’impôt admissible. Il demande un crédit de 125 $ dans sa déclaration.",
+ "aSurveiller": "Le seul fait de recevoir une somme d’une fiducie ne donne pas droit au crédit.",
+ "precautions": [
+  "Le seul fait de recevoir une somme d’une fiducie ne donne pas droit au crédit."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets fiscaux de fiducie ou de société de personnes."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45600-credit-impot-fiducie-partie-2.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4013/guide-fiducies.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/trust-tax-allocated-to-beneficiaries-or-partners/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/trust-tax-allocated-to-beneficiaries-or-partners/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/trust-tax-allocated-to-beneficiaries-or-partners.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/trust-tax-allocated-to-beneficiaries-or-partners.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Pour 2026, les paragraphes 210.2(3) et (4) permettent d’attribuer des montants désignés aux bénéficiaires et aux associés admissibles. La fiducie ou la société de personnes doit répartir le crédit. Utilisez le feuillet de l’année d’imposition visée.",
+ "admissibiliteDetaillee": "Le feuillet de la fiducie ou de la société de personnes doit expressément indiquer un impôt de la partie XII.2. Le fait de recevoir un revenu de fiducie ne suffit pas pour obtenir le crédit.",
+ "modeDeDemande": "Pour 2025, additionnez les montants des cases 38 des T3 et 209 des T5013, tous feuillets confondus. Inscrivez le total à la ligne 45600. Utilisez le crédit qui vous est attribué, sans appliquer un pourcentage à la distribution.",
+ "baseDeCalcul": "Additionnez les montants qui vous sont attribués sur tous vos feuillets admissibles. Le crédit ne dépend pas simplement du montant que vous a versé la fiducie.",
+ "lignesDeDeclaration": [
+  "45600"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 210.2(3) et (4)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45600-credit-impot-fiducie-partie-2.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4013/guide-fiducies.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-dividend-tax-credit",
+   "titre": "Crédit d’impôt fédéral pour dividendes",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit/"
+  },
+  {
+   "id": "unused-limited-partnership-losses",
+   "titre": "Pertes inutilisées comme commanditaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/unused-limited-partnership-losses/"
+  }
+ ]
+}

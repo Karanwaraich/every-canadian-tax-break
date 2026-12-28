@@ -1,0 +1,108 @@
+{
+ "id": "quebec-education-savings-incentive-qesi",
+ "langue": "fr-CA",
+ "titre": "Incitatif québécois à l’épargne-études (IQEE)",
+ "accroche": "Vous cotisez à un REEE pour un enfant? Le Québec peut y ajouter de l’argent.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Année de cotisation 2026",
+ "theme": "Études",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Le Québec ajoute 10 % des cotisations nettes au REEE, jusqu’à 250 $ par année. Les droits inutilisés peuvent porter ce montant de base à 500 $. Les ménages à revenu faible ou moyen peuvent recevoir jusqu’à 50 $ de plus par année. La limite à vie est de 3 600 $ par enfant, tous régimes confondus.",
+ "pourQui": "L’enfant doit notamment avoir un numéro d’assurance sociale, avoir moins de 18 ans et résider au Québec le 31 décembre 2026. Des règles particulières visent les 16 et 17 ans.",
+ "valeur": "Le Québec ajoute normalement 10 $ par tranche de 100 $ de cotisations nettes, jusqu’à 250 $ pour l’année. Les droits inutilisés et le revenu familial peuvent augmenter le versement.",
+ "demarches": [
+  "Demandez au fournisseur du REEE s’il offre l’IQEE. C’est lui qui fait la demande auprès de Revenu Québec.",
+  "Vérifiez le dépôt sur le relevé du REEE. Vous n’avez rien à demander dans votre déclaration de revenus."
+ ],
+ "exemple": "Luc vit au Québec et son revenu familial est de 150 000 $. Il verse 2 000 $ de cotisations nettes admissibles en 2026. Le Québec ajoute 200 $ de base dans le REEE de son enfant.",
+ "aSurveiller": "Vérifiez que le fournisseur du REEE offre l’incitatif québécois à l’épargne-études et en a fait la demande.",
+ "precautions": [
+  "Vérifiez que le fournisseur du REEE offre l’incitatif québécois à l’épargne-études et en a fait la demande."
+ ],
+ "piecesAConserver": [
+  "Le relevé annuel du REEE indiquant les cotisations, les retraits et l’incitatif provincial."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/incitatif-quebecois-a-lepargne-etudes/determination-du-montant/",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/",
+  "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_128",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/determining-the-qesi-amount/",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/eligibility-requirements/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-education-savings-incentive-qesi/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-education-savings-incentive-qesi/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-education-savings-incentive-qesi.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-education-savings-incentive-qesi.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "education",
+ "periodId": "contribution-year-2026",
+ "admissibiliteDetaillee": "Le bénéficiaire doit avoir un numéro d’assurance sociale, avoir moins de 18 ans et résider au Québec le 31 décembre de l’année des cotisations. Des conditions supplémentaires s’appliquent à 16 et 17 ans.",
+ "modeDeDemande": "Demandez au fournisseur du REEE s’il offre l’Incitatif québécois à l’épargne-études. Le fiduciaire du régime fait la demande à Revenu Québec. L’argent est déposé directement dans le REEE. La famille n’inscrit aucune demande dans sa déclaration de revenus.",
+ "baseDeCalcul": "Pour ces cotisations nettes, l’incitatif de base du Québec correspond à 2 000 $ × 10 %. L’exemple exclut les droits inutilisés et les bonifications liées au revenu familial. Le maximum annuel de base est normalement de 250 $.",
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 1029.8.128",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/incitatif-quebecois-a-lepargne-etudes/determination-du-montant/",
+   "usage": [
+    "Règles du programme",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.legisquebec.gouv.qc.ca/fr/version/lc/I-3?code=se:1029_8_128",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/determining-the-qesi-amount/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/quebec-education-savings-incentive/eligibility-requirements/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "registered-education-savings-plan-resp",
+   "titre": "Régime enregistré d’épargne-études (REEE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp/"
+  },
+  {
+   "id": "canada-education-savings-grant",
+   "titre": "Subvention canadienne pour l’épargne-études",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-education-savings-grant/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Vérifier les bons et subventions supplémentaires pour votre REEE",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/subventions-et-bon-reee/#program=QC"
+  }
+ ]
+}

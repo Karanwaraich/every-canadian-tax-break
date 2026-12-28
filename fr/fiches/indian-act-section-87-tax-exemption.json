@@ -1,0 +1,112 @@
+{
+ "id": "indian-act-section-87-tax-exemption",
+ "langue": "fr-CA",
+ "titre": "Exemption fiscale prévue à l’article 87 de la Loi sur les Indiens",
+ "accroche": "Une partie ou la totalité de votre salaire peut être exonérée d’impôt.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Année d’imposition 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Exonération",
+ "resume": "Vous ne payez pas d’impôt sur la part de votre salaire qui est admissible.",
+ "pourQui": "Vous êtes inscrit au registre des Indiens en vertu de la Loi sur les Indiens ou vous avez le droit de l’être. Votre revenu doit aussi être lié à une réserve. Votre lieu de travail, votre résidence et le lieu de résidence de votre employeur peuvent tous compter.",
+ "valeur": "Vous ne payez pas d’impôt sur la part de votre salaire qui est admissible.",
+ "demarches": [
+  "Notez vos lieux de travail et la part de vos tâches effectuée à chaque endroit.",
+  "Avec le service de la paie, vérifiez les règles de l’ARC à l’aide du formulaire TD1-IN. Cherchez le salaire exonéré au code 71 de votre T4.",
+  "N’ajoutez pas ce salaire à votre revenu imposable. Utilisez le formulaire T90 pour déclarer le revenu exonéré aux fins du calcul de certaines prestations."
+ ],
+ "exemple": "Tara habite en Saskatchewan. Elle est inscrite en vertu de la Loi sur les Indiens et gagne 42 000 $ par année. Elle effectue toutes ses tâches dans un magasin situé sur une réserve. Selon la règle habituelle, ses 42 000 $ de salaire sont entièrement exonérés d’impôt.",
+ "aSurveiller": "Vérifiez chaque emploi séparément. Même si le salaire d’un emploi est exonéré, celui d’un autre peut être imposable.",
+ "precautions": [
+  "Vérifiez chaque emploi séparément. Même si le salaire d’un emploi est exonéré, celui d’un autre peut être imposable."
+ ],
+ "piecesAConserver": [
+  "Conservez votre T4, votre horaire et une liste des tâches accomplies dans chaque lieu de travail."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/autochtones/renseignements-indiens.html",
+  "https://laws-lois.justice.gc.ca/eng/acts/I-5/section-87.html",
+  "https://www.canada.ca/en/revenue-agency/services/indigenous-peoples/information-indians/indian-act-exemption-employment-income-guidelines.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/payments-first-nations.html",
+  "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/td1-in.html",
+  "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t90.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/indian-act-section-87-tax-exemption/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/indian-act-section-87-tax-exemption/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/indian-act-section-87-tax-exemption.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/indian-act-section-87-tax-exemption.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "tax-free"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2026",
+ "precisionSurLeMontant": "L’ARC examine les liens entre votre emploi et une réserve. Si vous y accomplissez au moins 90 % de vos tâches, le salaire de cet emploi est généralement exonéré en entier. Sous ce seuil, d’autres règles peuvent en exonérer une partie ou la totalité.",
+ "admissibiliteDetaillee": "Vous êtes inscrit au registre des Indiens en vertu de la Loi sur les Indiens ou vous avez le droit de l’être. Votre revenu doit aussi être lié à une réserve. Votre lieu de travail, votre résidence et le lieu de résidence de votre employeur peuvent tous compter.",
+ "modeDeDemande": "Notez vos lieux de travail et la part de vos tâches effectuée à chaque endroit. Avec le service de la paie, vérifiez les règles de l’ARC à l’aide du formulaire TD1-IN. Cherchez le salaire exonéré au code 71 de votre T4. N’ajoutez pas ce salaire à votre revenu imposable. Utilisez le formulaire T90 pour déclarer le revenu exonéré aux fins du calcul de certaines prestations.",
+ "exceptionADistinguer": "Vérifiez chaque emploi séparément. Même si le salaire d’un emploi est exonéré, celui d’un autre peut être imposable.",
+ "documentsAVerifier": "Conservez votre T4, votre horaire et une liste des tâches accomplies dans chaque lieu de travail.",
+ "baseDeCalcul": "L’ARC examine les liens entre votre emploi et une réserve. Si vous y accomplissez au moins 90 % de vos tâches, le salaire de cet emploi est généralement exonéré en entier. Sous ce seuil, d’autres règles peuvent en exonérer une partie ou la totalité.",
+ "dispositionApplicable": "Loi sur les Indiens, al. 87(1)b)",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/autochtones/renseignements-indiens.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-5/section-87.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/indigenous-peoples/information-indians/indian-act-exemption-employment-income-guidelines.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/payments-first-nations.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/td1-in.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t90.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "basic-personal-amount",
+   "titre": "Montant personnel de base fédéral",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/basic-personal-amount/"
+  },
+  {
+   "id": "canada-workers-benefit",
+   "titre": "Allocation canadienne pour les travailleurs (ACT)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-workers-benefit/"
+  }
+ ]
+}

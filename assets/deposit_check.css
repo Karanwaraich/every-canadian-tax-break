@@ -1,0 +1,35 @@
+#deposit-check{max-width:42rem;margin:0 auto 2rem;line-height:1.5}
+#deposit-check [hidden],#deposit-check p:empty{display:none!important}
+#deposit-check p{margin:.8rem 0}
+#deposit-check .dc-intro{font-size:1.08rem}
+#deposit-check fieldset{border:0;padding:0;margin:1.1rem 0 .8rem;min-width:0}
+#deposit-check legend,#deposit-check .dc-row label{display:block;font-weight:700;letter-spacing:-.01em;line-height:1.3;padding:0 0 .22rem}
+#deposit-check .dc-tabs,#deposit-check .dc-actions,#deposit-check .dc-links{display:flex;align-items:center;gap:.55rem .8rem;flex-wrap:wrap}
+#deposit-check .dc-tabs{gap:.45rem;align-items:stretch}
+#deposit-check .dc-tabs label,#deposit-check .dc-wait{display:flex;gap:.45rem;align-items:center;min-height:44px;cursor:pointer}
+#deposit-check .dc-tabs label{flex:1;border:1px solid #93978c;background:var(--card);border-radius:.45rem;padding:.5rem .65rem;line-height:1.25}
+#deposit-check .dc-tabs label:has(:checked){box-shadow:inset 0 0 0 1px var(--ink);border-color:var(--ink);font-weight:650}
+#deposit-check input:not([type=text]){width:1.14rem;height:1.14rem;flex-shrink:0;margin:0;accent-color:var(--red)}
+#deposit-check .dc-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(8.5rem,32%);align-items:center;gap:1rem;padding:.83rem 0;border-top:1px solid var(--line)}
+#deposit-check .dc-row span{font-size:.9rem;color:var(--muted);display:block;line-height:1.35}
+#deposit-check input[type=text]{width:100%;min-width:0;box-sizing:border-box;text-align:right;font:inherit;font-size:1.06rem;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--card);border-radius:.38rem;padding:.5rem;border:1px solid #878d81;min-height:44px}
+#deposit-check input:disabled{opacity:.6}
+#deposit-check input[aria-invalid=true]{border-color:var(--red)}
+#deposit-check button{background:none;font:inherit;font-weight:600;min-height:44px;color:var(--ink);border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:.4rem .12rem}
+#deposit-check .btn{background:var(--red);color:white;text-decoration:none;border-radius:.42rem;padding:.68rem 1rem}
+#deposit-check .btn:hover{background:#93261b}
+#deposit-check .dc-actions{margin:.5rem 0 1.4rem}
+#dc-error{font-weight:650;color:var(--red)}
+#dc-result{border-top:2px solid var(--ink);padding:.1rem 0}
+#deposit-check h2{font-size:clamp(1.32rem,4vw,1.7rem);margin:1rem 0 .65rem;line-height:1.25;scroll-margin-top:3rem}
+#deposit-check #dc-parts{list-style:none;padding:0;margin:.8rem 0}
+#deposit-check #dc-parts li{display:flex;justify-content:space-between;gap:.3rem .7rem;flex-wrap:wrap;align-items:baseline;padding:.58rem 0;margin:0;border-bottom:1px solid var(--line)}
+#dc-parts b{font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto}
+#deposit-check .dc-official{font-size:1.1rem;margin-top:1.25rem}
+#deposit-check details{border:0;border-top:1px solid var(--line);background:transparent;padding:0;margin:.8rem 0}
+#deposit-check summary{cursor:pointer;font-weight:620;padding:.78rem 0}
+#deposit-check details p{margin-top:0}
+#deposit-check .dc-links{gap:.1rem 1.1rem}
+#deposit-check .dc-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+@media(max-width:34rem){#deposit-check .dc-row{grid-template-columns:1fr;gap:.38rem}#deposit-check input[type=text]{text-align:left}#deposit-check .dc-actions{gap:.27rem .92rem}#deposit-check .dc-tabs label{padding:.48rem .42rem}#deposit-check .dc-wait{margin-bottom:.55rem}}
+@media print{#deposit-check .dc-actions{display:none}}

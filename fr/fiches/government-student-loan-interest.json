@@ -1,0 +1,92 @@
+{
+ "id": "government-student-loan-interest",
+ "langue": "fr-CA",
+ "titre": "Intérêts payés sur un prêt étudiant gouvernemental",
+ "accroche": "Les intérêts portent sur un prêt étudiant gouvernemental admissible contracté à votre nom.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Études",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les intérêts payés sur un prêt d’études gouvernemental admissible peuvent réduire l’impôt fédéral de l’emprunteur. Le remboursement du capital ne donne pas droit au crédit.",
+ "pourQui": "Les intérêts portent sur un prêt étudiant gouvernemental admissible contracté à votre nom. Vous ou une autre personne avez payé ces intérêts.",
+ "valeur": "Un paiement de 500 $ d’intérêts admissibles sur un prêt étudiant peut réduire l’impôt fédéral d’environ 70 $.",
+ "demarches": [
+  "Reportez les intérêts figurant sur votre relevé à la rubrique des prêts étudiants. Excluez le capital remboursé et les prêts privés."
+ ],
+ "exemple": "Amir gagne 46 000 $ au Manitoba. En 2022, il a payé 500 $ d’intérêts admissibles sur son prêt étudiant gouvernemental, sans avoir encore demandé le crédit. S’il a assez d’impôt fédéral à payer en 2026, il économise 70 $.",
+ "aSurveiller": "La partie fédérale du prêt d’études canadien ne porte plus intérêt depuis le 1er avril 2023. Les intérêts antérieurs et ceux de certains prêts provinciaux peuvent encore être admissibles. Les intérêts sur un prêt étudiant privé ou sur une marge de crédit ne sont pas admissibles.",
+ "precautions": [
+  "La partie fédérale du prêt d’études canadien ne porte plus intérêt depuis le 1er avril 2023. Les intérêts antérieurs et ceux de certains prêts provinciaux peuvent encore être admissibles.",
+  "Les intérêts sur un prêt étudiant privé ou sur une marge de crédit ne sont pas admissibles."
+ ],
+ "piecesAConserver": [
+  "Le relevé d’intérêts du fournisseur du prêt étudiant gouvernemental."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31900-interets-payes-vos-prets-etudiants.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.62.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/government-student-loan-interest/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/government-student-loan-interest/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/government-student-loan-interest.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/government-student-loan-interest.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "education",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Demandez les intérêts admissibles dans la déclaration de l’année où vous les avez payés ou de l’une des cinq années d’imposition suivantes. Par exemple, 2026 est la dernière année où vous pouvez demander les intérêts inutilisés payés en 2021.",
+ "admissibiliteDetaillee": "Seul l’emprunteur peut demander le crédit, même si un parent a payé les intérêts. Les marges de crédit étudiantes privées et les prêts regroupés chez un prêteur privé ne sont pas admissibles.",
+ "modeDeDemande": "Utilisez le relevé d’intérêts du prêteur pour la ligne 31900. Notez les montants non demandés et utilisez les plus anciens en premier. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Pour 2026, multipliez les intérêts admissibles sur votre prêt étudiant que vous demandez par le taux fédéral de base de 14 %. Le crédit provincial se calcule séparément.",
+ "baseDeCalculParProvince": {
+  "Québec": "Multipliez les intérêts admissibles par 14 %, puis par 83,5 %. Vous devez avoir suffisamment d’impôt fédéral à payer pour utiliser le crédit. Vous pourriez aussi avoir droit à un crédit distinct au Québec."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, des intérêts admissibles de 500 $ sur un prêt étudiant peuvent réduire l’impôt fédéral d’environ 58 $, après l’abattement du Québec."
+ },
+ "lignesDeDeclaration": [
+  "31900"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118.62",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31900-interets-payes-vos-prets-etudiants.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.62.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  },
+  {
+   "id": "canada-training-credit",
+   "titre": "Crédit canadien pour la formation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-training-credit/"
+  }
+ ]
+}

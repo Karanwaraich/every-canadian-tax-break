@@ -1,0 +1,30 @@
+#t4-lookup{max-width:47rem;margin:1.1rem 0 2.5rem;line-height:1.45;scroll-margin-top:1rem}
+#t4-lookup [hidden]{display:none!important}
+#t4-lookup h2{font:650 1rem/1.4 var(--sans);letter-spacing:0;margin:0}
+#t4-lookup .bx-intro{margin:.35rem 0 1.2rem;color:var(--muted);font-size:.98rem}
+#t4-lookup label{display:block;font-weight:680;margin:.4rem 0}
+#t4-lookup .bx-input{display:flex;gap:.6rem;align-items:stretch}
+#t4-lookup input{min-width:0;flex:1;padding:.75rem .85rem;background:var(--card);border:1px solid #898e84;border-radius:.45rem;font-size:1rem;color:var(--ink)}
+#t4-lookup button{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:.42rem;background:var(--card);font-weight:620;font-size:.96rem;padding:.4rem .7rem}
+#t4-lookup button:hover{border-color:var(--red);color:var(--red)}
+#t4-lookup button[aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}
+#t4-lookup .bx-quick{display:flex;flex-wrap:wrap;gap:clamp(.22rem,1vw,.5rem);margin:.62rem 0 1rem}
+#t4-lookup #bx-status:not(:empty):not(.sr){margin:0 0 1rem;color:var(--muted)}
+#t4-lookup #bx-list{border-bottom:1px solid var(--line)}
+#t4-lookup details{border:0;border-top:1px solid var(--line);margin:0;padding:0;background:transparent;border-radius:0}
+#t4-lookup summary{cursor:pointer;display:grid;grid-template-columns:3.1rem 1fr 1rem;gap:.4rem;align-items:center;font:590 1rem/1.32 var(--sans);letter-spacing:-.02em;padding:.92rem .5rem .92rem 0;list-style:none}
+#t4-lookup summary::-webkit-details-marker{display:none}
+#t4-lookup summary b{font:650 1rem/1.2 var(--mono);text-align:center}
+#t4-lookup summary:after{content:"";border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);width:.5rem;height:.5rem;justify-self:center}
+#t4-lookup summary:hover,#t4-lookup details[open] summary{color:var(--red)}
+#t4-lookup details[open] summary:after{transform:rotate(225deg)}
+#t4-lookup details[open]{background:var(--card);box-shadow:inset 3px 0 0 var(--red)}
+#t4-lookup .bx-answer{padding:0 1rem 1.15rem 3.5rem;max-width:42rem}
+#t4-lookup .bx-answer p{margin:0 0 .65rem;line-height:1.5;font-size:1rem}
+#t4-lookup ol{margin:0 0 .65rem;padding-left:1.45rem}
+#t4-lookup li{padding:.23rem 0}
+#t4-lookup li::marker{font-weight:700}
+#t4-lookup a{font-size:.92rem;font-weight:570}
+#t4-lookup .bx-end{margin:1rem 0}
+@media(max-width:540px){#t4-lookup .bx-answer{padding-left:1.05rem}#t4-lookup .bx-quick button{padding:.36rem .4rem;flex:1}}
+@media print{#t4-lookup #bx-tools{display:none}#t4-lookup details{break-inside:avoid}}

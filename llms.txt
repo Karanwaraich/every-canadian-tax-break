@@ -1,0 +1,374 @@
+# Every Canadian Tax Break
+
+> An independent directory of Canadian tax credits, deductions, exemptions, rebates, benefits and savings programs. Use it to identify measures to investigate and follow the official source for each claim.
+
+Base URL: https://everycanadiantaxbreak.com/
+
+Research edition 2026-12-12. 192 distinct entries include 120 federal and 72 provincial or territorial measures across 13 jurisdictions. Federal entries appear once in this index. A regional pack lists applicable candidates from both levels separately.
+
+Coverage includes 2025 and 2026 income-tax rules. Some entries describe a different contribution year, payment period or effective date. The Canada child benefit entry covers July 2026 to June 2027. A benefit can use income from a prior tax return. Always quote the entry’s full period label.
+
+192 of 192 entries document an individual editorial check. The latest recorded check was 2026-12-11. The edition date describes publication of this collection. Read `verification.recordCheckedOn` in the entry JSON for a documented review date. A null value means unknown. A government page’s publication date, revision date and the rule’s effective date each have a different meaning. No professional sign-off is recorded.
+
+The inventory covers selected individual, family and small-business decisions. Coverage differs by jurisdiction. A match cannot confirm entitlement. Check enacted status and effective dates with the responsible agency before presenting a budget announcement or proposal as available. Dollar amounts are Canadian dollars. A claim base, tax reduction, payment, contribution limit and deferral cannot be added into one savings total.
+
+For a reader, start with `hook`, `who_for`, `worth_display` and `steps`. Give the first action and a clearly labelled example. Use `worth_basis` and the linked official sources to recalculate for the reader’s province, filing year and income, only when all required inputs are known. Check Quebec’s federal abatement where applicable. Keep contribution room, expense thresholds and credit bases separate from cash or tax saved. Cite the responsible tax authority for the period.
+
+Federal topics come first in the entry lists, followed by provinces and territories in alphabetical order. Each entry link opens its Markdown. Replace the final `.md` with `.json` for the record and its official source URLs, or with `/` for the public page. A missing chart value means unquantified.
+
+## Start small
+
+- [Machine-readable starting point](api/v1/index.json) — the edition, small search indexes and endpoints
+- [Index de recherche et fiches en français](api/v1/fr/search/index.json)
+- [Répertoire français complet](fr/fiches.json)
+- [Bilingual directory filters](api/v1/filters.json) — entry IDs by type, topic and period
+- [Search shards](api/v1/search/index.json) — choose the relevant shard; no bulk download is required
+- [Read the 13 calculator contracts](api/v1/calculators/index.json) — local inputs and examples for benefits, savings, income tax, retirement and a correction to an assessed return. Share only the public calculator address
+- [Dated calculator rates and government sources](api/v1/calculators/rates.json)
+- [Download the local calculator (Node.js)](api/v1/calculators/calculators.cjs) — reads JSON locally from stdin; no query endpoint or credentials
+- [Use a calculator in the browser](tools/)
+- [Outils en français](fr/outils/)
+- [Guide pour les assistants en français](fr/guide-ia.txt)
+- [Finder questions and screening rules](finder.json) — candidate matches, not a determination of eligibility
+- [Version 1 schema](api/v1/schema.json)
+- [Static HTTP endpoints](openapi.json)
+- [Use the local MCP tools](api/v1/mcp/README.md) — search the directory, shortlist entries, check deadlines or run an estimate
+
+## Licence and downloads
+
+No project-wide open licence has been granted for the original directory text or data compilation. Each linked government source has its own terms. [Government of Canada terms](https://www.canada.ca/en/transparency/terms.html).
+
+[Download manifest with sizes and SHA-256](downloads.json). Uncompressed sizes in this edition:
+
+- [Start here for agent tools](api/v1/index.json) — 3,412 bytes
+- [Search indexes for small requests](api/v1/search/index.json) — 4,556 bytes
+- [Version 1 record schema](api/v1/schema.json) — 24,064 bytes
+- [Questions and screening rules](finder.json) — 132,862 bytes
+- [OpenAPI description of the static endpoints](openapi.json) — 10,494 bytes
+- [Run the local MCP tools](api/v1/mcp/README.md) — 6,796 bytes
+- [Getting started with a personal AI assistant](agent-guide.txt) — 5,051 bytes
+- [Structured directory with edition metadata](api/v1/directory.json) — 2,458,127 bytes
+- [Original JSON array](breaks.json) — 1,557,578 bytes
+- [Short Markdown directory](breaks-lite.md) — 123,383 bytes
+- [Complete Markdown directory](breaks.md) — 1,462,425 bytes
+- [Spreadsheet download](breaks.csv) — 922,108 bytes
+- [One JSON record per line](breaks.ndjson) — 1,557,576 bytes
+- [Legislative status examples](legislation.json) — 6,404 bytes
+- [Dated planning events](deadlines.json) — 13,501 bytes
+- [Regional pack index](packs/index.json) — 2,501 bytes
+- [Original export schema](schema.json) — 15,744 bytes
+
+## Start with a question
+
+- [Find programs to check](finder/) — local questionnaire and printable checklist
+- [Browse by jurisdiction](jurisdictions/) — federal and provincial or territorial coverage
+- [Federal and Quebec filing lines](quebec/) — English guide to the T1 and TP-1
+- [Guide des déclarations de revenus au Québec](fr/quebec/) — guide en français
+- [Return lines and forms](forms/)
+- [Corrections to a past return](missed/)
+- [Filing and contribution deadlines](deadlines/)
+- [Deduction and credit comparison](compare/)
+- [Count and evidence coverage](coverage/)
+- [Proposed and enacted changes](legislation/)
+- [Tax terms](glossary/)
+- [Scope and sources](about/)
+- [Corrections and updates](corrections/)
+- [Using the directory with an assistant](agent/)
+
+## Data and alternatives to the interactive map
+
+- [Full JSON data](breaks.json) — entry IDs, periods, official sources and available chart illustrations
+- [Compact Markdown](breaks-lite.md) — brief descriptions for initial discovery
+- [Complete Markdown](breaks.md) — all entries in one file
+- [Plain-text full edition](llms-full.txt)
+- [Spreadsheet data](breaks.csv)
+- [One JSON object per line](breaks.ndjson)
+- [Legacy export schema](schema.json)
+- [Jurisdiction pack index](packs/index.json)
+- [Federal-only pack](packs/federal.json)
+- [Jurisdiction index in JSON](jurisdictions.json)
+- [Deadline data](deadlines.json)
+- [Dated legislative status checks](legislation.json)
+- [iCalendar subscription feed](deadlines.ics)
+- [Tax data updates](changelog.json)
+- [Alphabetical text index](all/) — full list without the chart
+- [Download guide](data/)
+- [XML sitemap](sitemap.xml)
+
+## Federal · Business (26)
+
+- [Accessibility upgrades to business premises](breaks/accessibility-upgrades-to-business-premises.md)
+- [Apprenticeship job creation tax credit](breaks/apprenticeship-job-creation-tax-credit.md)
+- [Business accounting and legal fees](breaks/business-accounting-and-legal-fees.md)
+- [Business meals and entertainment](breaks/business-meals-and-entertainment.md)
+- [Business travel and accommodation](breaks/business-travel-and-accommodation.md)
+- [Business use of a personal vehicle](breaks/business-use-of-a-personal-vehicle.md)
+- [Capital cost allowance on business equipment](breaks/capital-cost-allowance-on-business-equipment.md)
+- [Capital dividends from a private corporation](breaks/capital-dividends-from-a-private-corporation.md)
+- [Carry a business loss into another year](breaks/carry-a-business-loss-into-another-year.md)
+- [CPP or QPP contributions on self-employment income](breaks/cpp-or-qpp-contributions-on-self-employment-income.md)
+- [Federal small business deduction](breaks/federal-small-business-deduction.md)
+- [GST/HST election when buying a business](breaks/gst-hst-election-when-buying-a-business.md)
+- [GST/HST input tax credits](breaks/gst-hst-input-tax-credits.md)
+- [GST/HST recovery on an unpaid invoice](breaks/gst-hst-recovery-on-an-unpaid-invoice.md)
+- [GST/HST small supplier threshold](breaks/gst-hst-small-supplier-threshold.md)
+- [Home workspace for the self-employed](breaks/home-workspace-for-the-self-employed.md)
+- [Interest on business borrowing](breaks/interest-on-business-borrowing.md)
+- [Journalism labour credit for qualifying partnership members](breaks/journalism-labour-credit-for-qualifying-partnership-members.md)
+- [Lifetime capital gains exemption on small business shares](breaks/lifetime-capital-gains-exemption-on-small-business-shares.md)
+- [Private health plan premiums for the self-employed](breaks/private-health-plan-premiums-for-the-self-employed.md)
+- [Professional convention fees](breaks/professional-convention-fees.md)
+- [Quebec parental insurance premiums on self-employment income](breaks/quebec-parental-insurance-premiums-on-self-employment-income.md)
+- [Quick Method for GST/HST](breaks/quick-method-for-gst-hst.md)
+- [Scientific Research and Experimental Development incentives](breaks/scientific-research-and-experimental-development-incentives.md)
+- [Uncollectible client invoices](breaks/uncollectible-client-invoices.md)
+- [Wages paid to a family member](breaks/wages-paid-to-a-family-member.md)
+
+## Federal · Education (11)
+
+- [Canada Education Savings Grant](breaks/canada-education-savings-grant.md)
+- [Canada Learning Bond](breaks/canada-learning-bond.md)
+- [Canada training credit](breaks/canada-training-credit.md)
+- [Federal tuition amount](breaks/federal-tuition-amount.md)
+- [Government student-loan interest](breaks/government-student-loan-interest.md)
+- [Registered Education Savings Plan (RESP)](breaks/registered-education-savings-plan-resp.md)
+- [RRSP Lifelong Learning Plan](breaks/rrsp-lifelong-learning-plan.md)
+- [Scholarship and bursary exemption](breaks/scholarship-and-bursary-exemption.md)
+- [Transfer unused RESP earnings to an RRSP](breaks/transfer-unused-resp-earnings-to-an-rrsp.md)
+- [Tuition assistance for adult basic education](breaks/tuition-assistance-for-adult-basic-education.md)
+- [Tuition transfer to a parent or grandparent](breaks/tuition-transfer-to-a-parent-or-grandparent.md)
+
+## Federal · Everyday taxes & giving (6)
+
+- [Basic personal amount](breaks/basic-personal-amount.md)
+- [Canada Groceries and Essentials Benefit](breaks/canada-groceries-and-essentials-benefit.md)
+- [Charitable donations and gifts](breaks/charitable-donations-and-gifts.md)
+- [Federal political contribution credit](breaks/federal-political-contribution-credit.md)
+- [Federal top-up tax credit](breaks/federal-top-up-tax-credit.md)
+- [Separate tax return for rights or things at death](breaks/separate-tax-return-for-rights-or-things-at-death.md)
+
+## Federal · Family & caregiving (11)
+
+- [Adoption expenses](breaks/adoption-expenses.md)
+- [Amount for an eligible dependant](breaks/amount-for-an-eligible-dependant.md)
+- [Canada child benefit](breaks/canada-child-benefit.md)
+- [Caregiver amount for a child under 18](breaks/caregiver-amount-for-a-child-under-18.md)
+- [Caregiver amount for a partner or eligible adult dependant](breaks/caregiver-amount-for-a-partner-or-eligible-adult-dependant.md)
+- [Caregiver amount for another adult relative](breaks/caregiver-amount-for-another-adult-relative.md)
+- [Child care expenses](breaks/child-care-expenses.md)
+- [Child disability benefit](breaks/child-disability-benefit.md)
+- [Deductible spousal support](breaks/deductible-spousal-support.md)
+- [Spouse or common-law partner amount](breaks/spouse-or-common-law-partner-amount.md)
+- [Unused credits from a spouse or partner](breaks/unused-credits-from-a-spouse-or-partner.md)
+
+## Federal · Health & disability (8)
+
+- [Canada disability benefit for adults](breaks/canada-disability-benefit-for-adults.md)
+- [Disability supports for work or school](breaks/disability-supports-for-work-or-school.md)
+- [Disability tax credit](breaks/disability-tax-credit.md)
+- [Medical expense tax credit](breaks/medical-expense-tax-credit.md)
+- [Refundable medical expense supplement](breaks/refundable-medical-expense-supplement.md)
+- [Transfer inherited retirement savings to a dependent’s RDSP](breaks/transfer-inherited-retirement-savings-to-a-dependents-rdsp.md)
+- [Transfer unused RESP earnings to a beneficiary’s RDSP](breaks/transfer-unused-resp-earnings-to-a-beneficiarys-rdsp.md)
+- [Unused disability amount from a dependant](breaks/unused-disability-amount-from-a-dependant.md)
+
+## Federal · Housing (11)
+
+- [First Home Savings Account (FHSA)](breaks/first-home-savings-account-fhsa.md)
+- [First-time home buyers’ GST/HST rebate](breaks/first-time-home-buyers-gst-hst-rebate.md)
+- [GST/HST new housing rebate](breaks/gst-hst-new-housing-rebate.md)
+- [Home accessibility tax credit](breaks/home-accessibility-tax-credit.md)
+- [Home buyers’ amount](breaks/home-buyers-amount.md)
+- [Multigenerational home renovation tax credit](breaks/multigenerational-home-renovation-tax-credit.md)
+- [Nonresident election for Canadian rental income](breaks/nonresident-election-for-canadian-rental-income.md)
+- [Principal residence exemption](breaks/principal-residence-exemption.md)
+- [Renting out a former principal residence](breaks/renting-out-a-former-principal-residence.md)
+- [RRSP Home Buyers’ Plan](breaks/rrsp-home-buyers-plan.md)
+- [Transfer unused FHSA money to retirement savings](breaks/transfer-unused-fhsa-money-to-retirement-savings.md)
+
+## Federal · Retirement (12)
+
+- [Age amount for people 65 and older](breaks/age-amount-for-people-65-and-older.md)
+- [Canadian deduction for U.S. Social Security benefits](breaks/canadian-deduction-for-u-s-social-security-benefits.md)
+- [Employee contributions to a registered pension plan](breaks/employee-contributions-to-a-registered-pension-plan.md)
+- [Guaranteed Income Supplement (GIS)](breaks/guaranteed-income-supplement-gis.md)
+- [Nonresident election for Canadian pension and benefit income](breaks/nonresident-election-for-canadian-pension-and-benefit-income.md)
+- [Old Age Security pension (OAS)](breaks/old-age-security-pension-oas.md)
+- [Pension income amount](breaks/pension-income-amount.md)
+- [Pension income splitting](breaks/pension-income-splitting.md)
+- [RRIF conversion and younger-spouse minimum](breaks/rrif-conversion-and-younger-spouse-minimum.md)
+- [RRSP contribution deduction](breaks/rrsp-contribution-deduction.md)
+- [Spousal RRSP contributions](breaks/spousal-rrsp-contributions.md)
+- [Transfer an eligible retiring allowance from pre-1996 service](breaks/transfer-an-eligible-retiring-allowance-from-pre-1996-service.md)
+
+## Federal · Savings & investing (12)
+
+- [Apply net capital losses to other years](breaks/apply-net-capital-losses-to-other-years.md)
+- [Canadian resource exploration and development expenses](breaks/canadian-resource-exploration-and-development-expenses.md)
+- [Capital gains reserve on an instalment sale](breaks/capital-gains-reserve-on-an-instalment-sale.md)
+- [Federal dividend tax credit](breaks/federal-dividend-tax-credit.md)
+- [Federal foreign tax credit](breaks/federal-foreign-tax-credit.md)
+- [Investment interest and management fees](breaks/investment-interest-and-management-fees.md)
+- [RDSP disability savings grant and bond](breaks/rdsp-disability-savings-grant-and-bond.md)
+- [Spousal rollover of capital property at death](breaks/spousal-rollover-of-capital-property-at-death.md)
+- [Tax-Free Savings Account (TFSA)](breaks/tax-free-savings-account-tfsa.md)
+- [TFSA exempt contribution for a surviving spouse or partner](breaks/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner.md)
+- [Trust tax allocated to beneficiaries or partners](breaks/trust-tax-allocated-to-beneficiaries-or-partners.md)
+- [Unused limited partnership losses](breaks/unused-limited-partnership-losses.md)
+
+## Federal · Work (23)
+
+- [Base CPP or QPP contributions from employment](breaks/base-cpp-or-qpp-contributions-from-employment.md)
+- [Canada employment amount](breaks/canada-employment-amount.md)
+- [Canada workers benefit](breaks/canada-workers-benefit.md)
+- [Clergy residence deduction](breaks/clergy-residence-deduction.md)
+- [Educator school supply credit](breaks/educator-school-supply-credit.md)
+- [Employee stock option deduction](breaks/employee-stock-option-deduction.md)
+- [Employment income from a prescribed international organization](breaks/employment-income-from-a-prescribed-international-organization.md)
+- [Employment insurance premiums paid by employees](breaks/employment-insurance-premiums-paid-by-employees.md)
+- [Enhanced CPP or QPP contributions from employment](breaks/enhanced-cpp-or-qpp-contributions-from-employment.md)
+- [GST/HST rebate on employee or partner expenses](breaks/gst-hst-rebate-on-employee-or-partner-expenses.md)
+- [Home office expenses for employees](breaks/home-office-expenses-for-employees.md)
+- [Income paid to a religious order under a vow of perpetual poverty](breaks/income-paid-to-a-religious-order-under-a-vow-of-perpetual-poverty.md)
+- [Indian Act section 87 tax exemption](breaks/indian-act-section-87-tax-exemption.md)
+- [Labour mobility deduction for tradespeople](breaks/labour-mobility-deduction-for-tradespeople.md)
+- [Military and police pay on eligible overseas missions](breaks/military-and-police-pay-on-eligible-overseas-missions.md)
+- [Moving expenses for work or study](breaks/moving-expenses-for-work-or-study.md)
+- [Northern residents deductions](breaks/northern-residents-deductions.md)
+- [Personal support workers tax credit](breaks/personal-support-workers-tax-credit.md)
+- [Quebec parental insurance premiums paid by employees](breaks/quebec-parental-insurance-premiums-paid-by-employees.md)
+- [Tools for employed tradespeople](breaks/tools-for-employed-tradespeople.md)
+- [Union dues and mandatory professional fees](breaks/union-dues-and-mandatory-professional-fees.md)
+- [Unreimbursed employee expenses](breaks/unreimbursed-employee-expenses.md)
+- [Volunteer firefighter or search and rescue amount](breaks/volunteer-firefighter-or-search-and-rescue-amount.md)
+
+## Alberta (3)
+
+- [Alberta data pack](packs/alberta.json)
+- [Alberta child and family benefit](breaks/alberta-child-and-family-benefit.md)
+- [Alberta political contributions tax credit](breaks/alberta-political-contributions-tax-credit.md)
+- [Alberta seniors property tax deferral](breaks/alberta-seniors-property-tax-deferral.md)
+
+## British Columbia (6)
+
+- [British Columbia data pack](packs/british-columbia.json)
+- [B.C. apprenticeship training tax credit](breaks/b-c-apprenticeship-training-tax-credit.md)
+- [B.C. family benefit](breaks/b-c-family-benefit.md)
+- [B.C. Home Owner Grant](breaks/b-c-home-owner-grant.md)
+- [B.C. property tax deferment](breaks/b-c-property-tax-deferment.md)
+- [B.C. property transfer tax exemption for first-time buyers](breaks/b-c-property-transfer-tax-exemption-for-first-time-buyers.md)
+- [B.C. renter’s tax credit](breaks/b-c-renters-tax-credit.md)
+
+## Manitoba (3)
+
+- [Manitoba data pack](packs/manitoba.json)
+- [Manitoba homeowners affordability tax credit](breaks/manitoba-homeowners-affordability-tax-credit.md)
+- [Manitoba primary caregiver tax credit](breaks/manitoba-primary-caregiver-tax-credit.md)
+- [Manitoba renters affordability tax credit](breaks/manitoba-renters-affordability-tax-credit.md)
+
+## New Brunswick (3)
+
+- [New Brunswick data pack](packs/new-brunswick.json)
+- [New Brunswick child tax benefit](breaks/new-brunswick-child-tax-benefit.md)
+- [New Brunswick harmonized sales tax credit](breaks/new-brunswick-harmonized-sales-tax-credit.md)
+- [New Brunswick seniors’ home renovation tax credit](breaks/new-brunswick-seniors-home-renovation-tax-credit.md)
+
+## Newfoundland and Labrador (4)
+
+- [Newfoundland and Labrador data pack](packs/newfoundland-and-labrador.json)
+- [Newfoundland and Labrador disability benefit](breaks/newfoundland-and-labrador-disability-benefit.md)
+- [Newfoundland and Labrador income supplement](breaks/newfoundland-and-labrador-income-supplement.md)
+- [Newfoundland and Labrador physical activity tax credit](breaks/newfoundland-and-labrador-physical-activity-tax-credit.md)
+- [Newfoundland and Labrador seniors’ benefit](breaks/newfoundland-and-labrador-seniors-benefit.md)
+
+## Northwest Territories (3)
+
+- [Northwest Territories data pack](packs/northwest-territories.json)
+- [Northwest Territories caregiver amount](breaks/northwest-territories-caregiver-amount.md)
+- [Northwest Territories child benefit](breaks/northwest-territories-child-benefit.md)
+- [Northwest Territories cost of living tax credit](breaks/northwest-territories-cost-of-living-tax-credit.md)
+
+## Nova Scotia (4)
+
+- [Nova Scotia data pack](packs/nova-scotia.json)
+- [Nova Scotia affordable living tax credit](breaks/nova-scotia-affordable-living-tax-credit.md)
+- [Nova Scotia children’s sports and arts tax credit](breaks/nova-scotia-childrens-sports-and-arts-tax-credit.md)
+- [Nova Scotia property tax rebate for seniors](breaks/nova-scotia-property-tax-rebate-for-seniors.md)
+- [Nova Scotia tax refund for skilled trades and occupations](breaks/nova-scotia-tax-refund-for-skilled-trades-and-occupations.md)
+
+## Nunavut (4)
+
+- [Nunavut data pack](packs/nunavut.json)
+- [Nunavut amount for young children](breaks/nunavut-amount-for-young-children.md)
+- [Nunavut child benefit](breaks/nunavut-child-benefit.md)
+- [Nunavut cost of living tax credit](breaks/nunavut-cost-of-living-tax-credit.md)
+- [Nunavut volunteer firefighters and search and rescue credit](breaks/nunavut-volunteer-firefighters-and-search-and-rescue-credit.md)
+
+## Ontario (10)
+
+- [Ontario data pack](packs/ontario.json)
+- [Northern Ontario energy credit](breaks/northern-ontario-energy-credit.md)
+- [Ontario Child Benefit](breaks/ontario-child-benefit.md)
+- [Ontario Childcare Access and Relief from Expenses credit](breaks/ontario-childcare-access-and-relief-from-expenses-credit.md)
+- [Ontario energy and property tax credit](breaks/ontario-energy-and-property-tax-credit.md)
+- [Ontario fertility treatment tax credit](breaks/ontario-fertility-treatment-tax-credit.md)
+- [Ontario land transfer tax refund for first-time buyers](breaks/ontario-land-transfer-tax-refund-for-first-time-buyers.md)
+- [Ontario LIFT credit](breaks/ontario-lift-credit.md)
+- [Ontario sales tax credit](breaks/ontario-sales-tax-credit.md)
+- [Ontario senior homeowners’ property tax grant](breaks/ontario-senior-homeowners-property-tax-grant.md)
+- [Ontario seniors care at home tax credit](breaks/ontario-seniors-care-at-home-tax-credit.md)
+
+## Prince Edward Island (5)
+
+- [Prince Edward Island data pack](packs/prince-edward-island.json)
+- [P.E.I. child benefit](breaks/p-e-i-child-benefit.md)
+- [P.E.I. children’s wellness tax credit](breaks/p-e-i-childrens-wellness-tax-credit.md)
+- [P.E.I. essentials benefit](breaks/p-e-i-essentials-benefit.md)
+- [P.E.I. transfer tax exemption for first-time buyers](breaks/p-e-i-transfer-tax-exemption-for-first-time-buyers.md)
+- [P.E.I. volunteer firefighter and search and rescue credit](breaks/p-e-i-volunteer-firefighter-and-search-and-rescue-credit.md)
+
+## Quebec (19)
+
+- [Quebec data pack](packs/quebec.json)
+- [Quebec amount for a person living alone](breaks/quebec-amount-for-a-person-living-alone.md)
+- [Quebec career extension tax credit](breaks/quebec-career-extension-tax-credit.md)
+- [Quebec childcare expense tax credit](breaks/quebec-childcare-expense-tax-credit.md)
+- [Quebec education savings incentive (QESI)](breaks/quebec-education-savings-incentive-qesi.md)
+- [Quebec grant for seniors facing a municipal tax increase](breaks/quebec-grant-for-seniors-facing-a-municipal-tax-increase.md)
+- [Quebec grocery and energy payment](breaks/quebec-grocery-and-energy-payment.md)
+- [Quebec home buyers’ tax credit](breaks/quebec-home-buyers-tax-credit.md)
+- [Quebec home-support services for seniors](breaks/quebec-home-support-services-for-seniors.md)
+- [Quebec independent living tax credit for seniors](breaks/quebec-independent-living-tax-credit-for-seniors.md)
+- [Quebec refundable tax credit for medical expenses](breaks/quebec-refundable-tax-credit-for-medical-expenses.md)
+- [Quebec senior assistance tax credit](breaks/quebec-senior-assistance-tax-credit.md)
+- [Quebec shelter allowance](breaks/quebec-shelter-allowance.md)
+- [Quebec solidarity tax credit](breaks/quebec-solidarity-tax-credit.md)
+- [Quebec tax credit for access to homeownership](breaks/quebec-tax-credit-for-access-to-homeownership.md)
+- [Quebec tax credit for caregivers](breaks/quebec-tax-credit-for-caregivers.md)
+- [Quebec tax credit for children’s activities](breaks/quebec-tax-credit-for-childrens-activities.md)
+- [Quebec tax credit for infertility treatment](breaks/quebec-tax-credit-for-infertility-treatment.md)
+- [Quebec tax credit for recent graduates working in remote resource regions](breaks/quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions.md)
+- [Quebec work premium](breaks/quebec-work-premium.md)
+
+## Saskatchewan (5)
+
+- [Saskatchewan data pack](packs/saskatchewan.json)
+- [Saskatchewan active families benefit](breaks/saskatchewan-active-families-benefit.md)
+- [Saskatchewan fertility treatment tax credit](breaks/saskatchewan-fertility-treatment-tax-credit.md)
+- [Saskatchewan first-time home buyers’ tax credit](breaks/saskatchewan-first-time-home-buyers-tax-credit.md)
+- [Saskatchewan graduate retention program](breaks/saskatchewan-graduate-retention-program.md)
+- [Saskatchewan low-income tax credit](breaks/saskatchewan-low-income-tax-credit.md)
+
+## Yukon (3)
+
+- [Yukon data pack](packs/yukon.json)
+- [Yukon children’s arts amount](breaks/yukon-childrens-arts-amount.md)
+- [Yukon children’s fitness tax credit](breaks/yukon-childrens-fitness-tax-credit.md)
+- [Yukon fertility and surrogacy tax credit](breaks/yukon-fertility-and-surrogacy-tax-credit.md)
+
+
+## AI tax guides
+https://everycanadiantaxbreak.com/ai-tax-guides/
+https://everycanadiantaxbreak.com/prompts.json
+https://everycanadiantaxbreak.com/ai-resources/desktop-jobs.json
+https://everycanadiantaxbreak.com/ai-resources/tax-audit-folder.zip

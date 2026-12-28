@@ -1,0 +1,58 @@
+{
+  "versionDuFormat": "2.0",
+  "portee": "Corrections et précisions sur les mesures fiscales canadiennes, leurs sources et leurs périodes d’application.",
+  "editions": [
+    {
+      "date": "2026-12-12",
+      "edition": "Données fiscales de décembre 2026",
+      "modifications": [
+        "Les crédits d’impôt, prestations et déductions de même nature sont regroupés. Les mois de versement se distinguent des années d’imposition.",
+        "Ajout de la pension de la Sécurité de la vieillesse.",
+        "Ajout du Supplément de revenu garanti.",
+        "Ajout de la déduction pour options d’achat de titres accordées aux employés.",
+        "Ajout de l’exonération fiscale prévue à l’article 87 de la Loi sur les Indiens.",
+        "Ajout du montant pour personne vivant seule au Québec.",
+        "Ajout du versement ponctuel du Québec pour l’épicerie et l’énergie.",
+        "Ajout de la subvention aux propriétaires de la Colombie-Britannique.",
+        "Ajout du report de l’impôt foncier en Colombie-Britannique.",
+        "Ajout du crédit d’impôt de la Saskatchewan pour l’achat d’une première habitation."
+      ],
+      "fiches": 192,
+      "ensemblesRegionaux": 13,
+      "empreinteDesDonneesSource": "sha256:5c7090daa989a1b56506b1263cc7f3190109b372ed423f0797a65fc00e5891f4"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "Données fiscales de décembre 2026",
+      "modifications": [
+        "Ajout de la Prestation ontarienne pour enfants, du crédit de taxe de vente de l’Ontario et du crédit pour les coûts d’énergie dans le Nord de l’Ontario. Ces deux crédits font partie de la prestation Trillium de l’Ontario.",
+        "Ajout du crédit d’impôt de l’Ontario pour les soins à domicile à l’intention des aînés et de la subvention aux personnes âgées propriétaires pour l’impôt foncier.",
+        "Ajout de la prestation familiale de la Colombie-Britannique, qui peut être versée avec l’Allocation canadienne pour enfants.",
+        "Ajout du crédit pour la taxe aux résidents à faible revenu de la Saskatchewan et du supplément de revenu de Terre-Neuve-et-Labrador."
+      ],
+      "fiches": 183,
+      "ensemblesRegionaux": 13,
+      "empreinteDesDonneesSource": "sha256:a2a1e3c60ea02c6d68c1ba07e54674b5ebf85b9c489ae3ed93024ed3387ad54b"
+    },
+    {
+      "date": "2026-12-06",
+      "edition": "Données fiscales de décembre 2026",
+      "modifications": [
+        "Consignation d’une vérification des sources pour chacune des 175 fiches. Parmi elles, 174 renvoient à une loi ou à un règlement précis.",
+        "Précision de l’exemple de l’Allocation canadienne pour l’épicerie et les besoins essentiels visant une personne seule sans enfant. Son total annuel comprend le montant de base et un supplément pour personne seule calculé selon le revenu.",
+        "Distinction entre la planification de fin d’année au 31 décembre et les dates limites de production et de cotisation. Certaines dates s’appliquent seulement dans des situations précises.",
+        "Précision du seuil de revenu de la prestation pour personnes handicapées de Terre-Neuve-et-Labrador pour la période de juillet 2026 à juin 2027.",
+        "Précisions sur l’exemple de REEI pour 2026, y compris la cotisation et le revenu familial nécessaires pour obtenir la subvention et le bon illustrés.",
+        "Signalement d’une divergence quant à l’âge maximal pour la prestation pour personnes handicapées de Terre-Neuve-et-Labrador. Les instructions provinciales et le règlement ne traitent pas de la même façon les personnes de 65 ans.",
+        "Correction de la règle sur le parent qui peut demander le crédit pour activités de la Saskatchewan lorsque les deux parents ont payé des frais pour le même enfant.",
+        "Distinction entre le versement de 150 $ associé à un certificat et les versements mensuels de la Prestation canadienne pour les personnes handicapées.",
+        "Ajout d’une vérification du remboursement ontarien de la TVH pour les habitations neuves et d’une explication sur le plafond lorsque des remboursements provinciaux se chevauchent.",
+        "Correction des tranches de revenu du Manitoba utilisées dans l’estimation de l’économie d’impôt liée à une cotisation REER.",
+        "Précisions sur la durée de soins exigée pour le crédit du Manitoba pour aidants naturels et sur le montant de la prestation pour personnes handicapées de Terre-Neuve-et-Labrador au seuil de revenu."
+      ],
+      "fiches": 175,
+      "ensemblesRegionaux": 13,
+      "empreinteDesDonneesSource": "sha256:f68e7bcc513cd35d09260a0d1d6740c5969644dceb5dab98b1b49ad1170d02ee"
+    }
+  ]
+}

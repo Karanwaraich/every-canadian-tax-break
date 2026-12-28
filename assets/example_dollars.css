@@ -1,0 +1,106 @@
+/* Home examples share the page background and a single rule across each card.
+   Only the estimated saving or payment uses green. */
+.home-examples{border-top:0;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;margin-top:clamp(2rem,4.8vw,4.75rem);padding-top:.3rem}
+.home-examples h2{grid-column:1;max-width:28ch;margin:0 0 1.2rem;color:var(--ink,#22251f);font:670 clamp(1.75rem,2.6vw,2.25rem)/1.08 var(--sans,Arial,sans-serif);letter-spacing:-.038em;text-wrap:balance}
+.home-examples .story-error[hidden]{display:none!important}
+.home-examples .story-error{margin:.45rem 0;color:#932b1c;font-size:.9rem;line-height:1.42}
+.home-examples>ul,.home-examples>.home-missed{grid-column:1/-1}
+.home-examples>ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem clamp(1.15rem,2.5vw,2rem);padding:0;margin:0;list-style:none}
+.home-examples>ul>.dollar-story{min-width:0;margin:0;padding:1rem 0 0;border:0;border-top:1px solid #b9bdb3}
+.home-examples .dollar-story .situation{display:block;min-block-size:0;margin:0 0 .55rem;color:var(--ink,#22251f);font:600 clamp(1rem,1.05vw + .2rem,1.13rem)/1.25 var(--sans,Arial,sans-serif);letter-spacing:-.012em;text-wrap:pretty;overflow-wrap:break-word}
+.home-examples .dollar-story .story-headline{display:block;margin:0;padding:0}
+.home-examples .story-money{display:block;width:fit-content;max-width:100%;margin:0;color:#235a40;font:740 clamp(2.15rem,3.35vw,3.05rem)/1.05 var(--sans,Arial,sans-serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.045em}
+.home-examples .dollar-story .story-qualification{margin:.24rem 0 .65rem;max-width:45ch;color:#555d53;font-size:.95rem;font-weight:450;line-height:1.35}
+.home-examples .dollar-story .basis{display:block;max-width:48ch;margin:0;color:var(--ink,#22251f);font:400 1rem/1.55 var(--sans,Arial,sans-serif);letter-spacing:normal;overflow-wrap:break-word}
+.home-examples .basis b,.home-examples .basis strong{display:inline;margin:0;color:inherit;font:inherit;letter-spacing:inherit}
+/* Definitions participate in the surrounding sentence, even on narrow screens
+   where navigation links elsewhere in the card use block padding. */
+.home-examples .dollar-story a.tax-term{display:inline;margin:0;padding:0;font:inherit;color:inherit;letter-spacing:inherit;line-height:inherit;text-decoration-line:underline;text-decoration-style:dotted;text-underline-offset:.14em}
+.home-examples .dollar-story a.tax-term:hover,.home-examples .dollar-story a.tax-term:focus-visible{text-decoration-style:solid}
+.home-examples .story-edit{display:inline-block;max-width:100%;color:var(--ink,#22251f);vertical-align:baseline;white-space:nowrap}
+.home-examples .story-edit .story-control{display:inline-flex;max-width:100%;align-items:baseline;vertical-align:baseline;gap:0}
+.home-examples .story-edit .story-fallback{font:inherit}
+.home-examples .story-edit .story-input{display:inline-block;box-sizing:border-box;min-width:2.75rem;max-width:100%;height:2rem;margin:0;padding:.1rem .12rem;border:0;border-bottom:1.5px dashed #545c50;border-radius:0;background:transparent;color:var(--ink,#22251f);font:600 1rem/1.25 var(--sans,Arial,sans-serif);font-variant-numeric:lining-nums tabular-nums;vertical-align:baseline;cursor:text}
+.home-examples .story-edit input.story-input{width:7ch;min-width:4ch}
+.home-examples .story-edit input.story-input[size="2"],.home-examples .story-edit input.story-input[size="3"]{width:4ch}
+.home-examples .story-edit input.story-input[size="4"]{width:5.4ch}
+.home-examples .story-edit input.story-input[size="5"]{width:6.25ch}
+.home-examples .story-edit input.story-input[size="6"]{width:7.25ch}
+.home-examples .story-edit input.story-input[size="7"]{width:8.25ch}
+.home-examples .story-edit input.story-input[size="8"]{width:9.25ch}
+.home-examples .story-edit input.story-input[size="9"]{width:10.25ch}
+.home-examples .story-edit input.story-input[size="10"]{width:11.25ch}
+.home-examples .story-edit input.story-input[data-key="price"]{width:10.8ch}
+.home-examples .story-edit input.story-input[data-key="rate"]{width:5.7ch;appearance:textfield;-moz-appearance:textfield}
+.home-examples .story-edit input[type="number"]::-webkit-inner-spin-button,.home-examples .story-edit input[type="number"]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+@supports(field-sizing:content){
+  .home-examples .dollar-story .story-edit input.story-input[size]{field-sizing:content;width:auto;min-width:2.2ch;max-width:15ch}
+}
+.home-examples .story-edit select.story-input{width:auto;min-width:2.75rem;padding-right:.15rem;cursor:pointer}
+.home-examples .story-edit .story-input:hover{border-bottom-style:solid}
+.home-examples .story-edit .story-input:focus-visible,.home-examples .dollar-story summary:focus-visible,.home-examples .dollar-story a:focus-visible{outline:2px solid #a13826;outline-offset:3px;border-radius:2px}
+.home-examples .story-edit .story-input:focus-visible{background:#fffefa}
+.home-examples .story-edit [hidden]{display:none!important}
+.home-examples .story-edit :is(.story-sr-only,.sr-only,.visually-hidden){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.home-examples .story-assumptions{margin:.45rem 0 0;font-size:.91rem;color:#555d53}
+.home-examples .story-assumptions summary{width:fit-content;max-width:100%;padding:.32rem 0;cursor:pointer;color:var(--ink,#22251f);font-weight:550}
+.home-examples .story-assumptions p{max-width:46ch;margin:.3rem 0 .5rem;line-height:1.5}
+.home-examples .dollar-story a.story-more{display:inline-block;width:fit-content;max-width:100%;margin:.45rem 0 0;padding:.35rem 0;color:var(--ink,#22251f);font-size:.94rem;font-weight:600;text-decoration:underline;text-underline-offset:.18em}
+.home-examples .dollar-story a.story-more:hover,.home-examples .story-assumptions summary:hover{color:#a13826}
+@media(min-width:651px){
+  .home-examples>ul>.dollar-story{display:flex;flex-direction:column;align-items:flex-start}
+  .home-examples>ul:not(:has(.story-assumptions[open])) .story-assumptions{margin-top:auto;padding-top:.45rem}
+}
+@media(min-width:901px) and (max-width:1150px){.home-examples .dollar-story .situation{min-block-size:2.5em}}
+@media(max-width:900px){.home-examples>ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+  .home-examples>ul{grid-template-columns:1fr;gap:1.1rem}
+  .home-examples{grid-template-columns:minmax(0,1fr);margin-top:2.2rem;column-gap:0}
+  .home-examples h2{margin:0 0 .6rem}
+  .home-examples .dollar-story .situation{min-block-size:0;margin-bottom:.4rem}
+  .home-examples .story-money{font-size:2.25rem}
+  .home-examples .dollar-story .story-qualification{margin-bottom:.44rem}
+}
+@media(pointer:coarse){
+  .home-examples .story-edit .story-input{height:2.75rem}
+  .home-examples .story-edit .story-control{min-width:2.75rem}
+  .home-examples .story-edit select.story-input{min-width:2.75rem}
+  .home-examples .dollar-story a.story-more,.home-examples .story-assumptions summary{padding:.67rem 0;min-height:2.75rem}
+}
+@media(forced-colors:active){.home-examples .story-edit .story-input{border-bottom:2px dashed ButtonText}.home-examples .story-money{color:CanvasText}}
+.fs-extra>summary{font-weight:700;cursor:pointer;padding:.7rem 0}.fs-extra[open]>summary{margin-bottom:.5rem}
+
+/* Give the finder priority. Search lives in the site header. */
+body[data-page=home] .home-intro-layout {grid-template-columns:minmax(0,1.52fr) minmax(15rem,.8fr);gap:clamp(1.75rem,4vw,4rem);margin-bottom:1.3rem}
+body[data-page=home] .home-intro-layout .fs-home-head h1 {font-size:clamp(2.6rem,4.85vw,4.2rem);line-height:1.025}
+body[data-page=home] .home-shortcuts {border-bottom:1px solid var(--line);padding-bottom:.85rem;margin-top:0}
+body[data-page=home] .home-shortcuts+.home-examples {margin-top:clamp(1.45rem,2.8vw,2.25rem)}
+@media(max-width:800px){
+  body[data-page=home] .home-intro-layout {grid-template-columns:minmax(0,1fr);gap:.55rem;margin-bottom:.65rem}
+  body[data-page=home] .home-intro-layout .fs-home-head h1 {font-size:clamp(2rem,9.6vw,3.1rem);margin-bottom:1rem}
+}
+.home-intro-layout .agent-invite-heading{min-height:44px;padding:.65rem 0;font:600 1rem/1.4 var(--sans)}
+/* Filing stages on the homepage */
+@media screen{
+ body[data-page=home] .home-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 1.35rem;border-block:1px solid var(--line);align-items:start;padding:0;margin:.8rem 0 0}
+ body[data-page=home] .home-shortcuts details{margin:0;padding:0;min-width:0;border:0;background:none;position:relative}
+ .home-shortcuts summary{display:flex;gap:.56rem;align-items:center;min-height:60px;cursor:pointer;padding:.64rem .22rem .64rem 0;letter-spacing:-.022em;font-weight:650;line-height:1.25;list-style:none;font-size:1rem}
+ .home-shortcuts summary::-webkit-details-marker{display:none}
+ .home-shortcuts summary svg{flex:none}
+ .home-shortcuts summary:after{content:'';border-right:1.5px solid;border-bottom:1.5px solid;width:.46rem;height:.46rem;transform:rotate(45deg);margin:0 .16rem .22rem auto;flex:none}
+ .home-shortcuts details[open]>summary:after{transform:rotate(225deg);margin-bottom:-.22rem}
+ .home-shortcuts details[open]>summary,.home-shortcuts summary:hover{color:var(--red)}
+ .home-shortcuts details>div{padding:0 0 .85rem}
+ .home-shortcuts a{display:flex;min-height:44px;padding:.38rem .12rem .38rem 0;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;font-size:.98rem;line-height:1.37}
+ @media(min-width:901px){
+   .home-shortcuts details[open]>div{position:absolute;z-index:4;left:-.8rem;right:-.8rem;padding:.2rem .9rem .8rem;border-radius:.42rem;box-shadow:0 .6rem 1.6rem #20241915;border:1px solid var(--line);background:var(--card)}
+ }
+ @media(max-width:900px){
+   body[data-page=home] .home-shortcuts{grid-template-columns:1fr;margin-top:.45rem}
+   body[data-page=home] .home-shortcuts details+details{border-top:1px solid var(--line)}
+   .home-shortcuts summary{min-height:49px;font-weight:610}
+   .home-shortcuts details>div{padding-left:1.95rem}
+ }
+}
+.home-questions .refund-links{display:grid;justify-items:start;gap:.25rem}
+.home-questions .refund-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}

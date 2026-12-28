@@ -1,0 +1,112 @@
+{
+ "id": "adoption-expenses",
+ "langue": "fr-CA",
+ "titre": "Frais d’adoption",
+ "accroche": "Vous avez payé des frais d’adoption admissibles qui ne vous ont pas été remboursés.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Le plafond fédéral pour l’ensemble des frais et dépenses admissibles est de 19 972 $ par enfant en 2026 (19 580 $ en 2025).",
+ "pourQui": "Vous avez payé des frais d’adoption admissibles qui ne vous ont pas été remboursés.",
+ "valeur": "Chaque tranche de 1 000 $ de frais admissibles peut réduire l’impôt fédéral d’environ 140 $, avant l’abattement du Québec.",
+ "demarches": [
+  "Demandez le crédit à la rubrique des frais d’adoption pour l’année où se termine la période d’adoption. Si deux parents le demandent, ils se partagent un seul plafond par enfant."
+ ],
+ "exemple": "Eva gagne 60 000 $ en Ontario. L’adoption est finalisée cette année. Eva a payé 5 000 $ de frais admissibles et n’a reçu aucun remboursement de son régime. À 14 %, le crédit réduit son impôt fédéral de 700 $.",
+ "aSurveiller": "Si les deux parents demandent le crédit, ils se partagent le même plafond de frais par enfant.",
+ "precautions": [
+  "Si les deux parents demandent le crédit, ils se partagent le même plafond de frais par enfant."
+ ],
+ "piecesAConserver": [
+  "Les reçus, les documents d’adoption et les dates des démarches."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31300-frais-adoption.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.01.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/adoption-expenses/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/adoption-expenses/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/adoption-expenses.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/adoption-expenses.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Regroupez les dépenses admissibles dans la déclaration de l’année où prend fin la période d’adoption. Retenez la plus tardive de la date où le jugement d’adoption est rendu ou reconnu au Canada et de la date où l’enfant commence à vivre avec vous de façon permanente.",
+ "precisionSurLeMontant": "Si la période d’adoption se termine en 2026, les parents se partagent un plafond de dépenses admissibles de 19 972 $ pour un enfant. Ce montant sert au calcul d’un crédit d’impôt non remboursable.",
+ "admissibiliteDetaillee": "Pour une adoption légale admissible d’un enfant de moins de 18 ans, on peut inclure les honoraires d’une agence agréée, les frais judiciaires, les traductions et les déplacements nécessaires durant la période d’adoption. Soustrayez les remboursements et l’aide reçue.",
+ "modeDeDemande": "Demandez le crédit à la ligne 31300 dans l’année de fin de la période d’adoption. Le total demandé par les parents adoptifs ne peut pas dépasser le plafond pour l’enfant.",
+ "baseDeCalcul": "Le crédit fédéral correspond à 14 % des frais admissibles. Les deux parents se partagent le plafond applicable à chaque enfant.",
+ "lignesDeDeclaration": [
+  "31300"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118.01",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "exempleChiffre": {
+  "montant": 700,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "Année d’imposition 2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Un parent de l’Ontario dont la période d’adoption prend fin en 2026 demande 5 000 $ de dépenses admissibles non remboursées. S’il a assez d’impôt fédéral à payer, le crédit au taux de base de 14 % réduit cet impôt de 700 $. Les parents admissibles se partagent le plafond de dépenses pour un même enfant.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31300-frais-adoption.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.01.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ]
+}

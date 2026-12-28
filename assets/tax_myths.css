@@ -1,0 +1,50 @@
+.inner.myths{max-width:55rem;padding-top:clamp(1.1rem,3vw,2.1rem);padding-bottom:2rem}
+.myths h1{font-size:clamp(2.15rem,5.5vw,3.8rem);line-height:1.03;max-width:25ch;margin:0;text-wrap:balance}
+.myths .lead{font-size:1.14rem;line-height:1.45;margin:.75rem 0 1rem;max-width:60ch}
+.my-nav,.my-links{display:flex;gap:0 1.6rem;align-items:baseline;flex-wrap:wrap}
+.my-nav a,.my-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.23em;text-decoration-thickness:1px;font-weight:620;line-height:1.4}
+.my-nav a{font-size:.98rem}
+.my-group,.my-group .my-item{scroll-margin-top:5.2rem}
+.my-group h2{font-size:1.06rem;margin:1.9rem 0 .5rem;padding-bottom:.65rem;border-bottom:2px solid var(--ink)}
+.my-group details.my-item{margin:0;padding:0;background:none;border:none;border-radius:0;border-bottom:1px solid var(--line)}
+.my-item>summary{display:grid;list-style:none;align-items:start;grid-template-columns:2rem auto 1.2rem;gap:.9rem;padding:1.2rem .15rem 1.1rem 0;line-height:1.3;cursor:pointer}
+.my-item>summary::-webkit-details-marker{display:none}
+.my-item>summary:after{content:'+';font-size:1.6rem;line-height:1;color:var(--red);font-weight:450}
+.my-item[open]>summary:after{content:'−'}
+.my-item>summary:hover strong{text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
+.my-id{font:600 .94rem/1.9 var(--mono);color:var(--muted)}
+.my-item strong{font-size:clamp(1.17rem,2.7vw,1.42rem);font-weight:690;letter-spacing:-.03em;text-wrap:pretty}
+.my-answer{display:block;font-size:1.03rem;line-height:1.45;margin-top:.32rem;color:var(--muted);font-weight:460;letter-spacing:0}
+.my-body{max-width:44rem;margin:0 1.25rem 1.25rem 2.9rem}
+.my-body p{line-height:1.52;margin:.1rem 0 .8rem;font-size:1.04rem}
+.my-body .my-links a:first-child{color:var(--red)}
+.my-links a+a{font-size:.93rem;font-weight:500;color:var(--muted)}
+.my-math,.my-compare{margin:.95rem 0 .35rem;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem;font-variant-numeric:tabular-nums}
+.my-math>div{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;margin:.24rem 0;line-height:1.43}
+.my-math label,.my-sum{font-weight:660}
+.my-math input{cursor:pointer;width:100%;accent-color:var(--red);min-height:40px;margin:0}
+.my-math div.my-band{display:flex;align-items:stretch;background:var(--paper);border-radius:3px;height:.7rem;gap:0;margin:.35rem 0 .8rem;overflow:hidden}
+.my-band span:first-child,.my-amounts i{background:#324654;flex:0 0 50%}
+.my-band span+span,.my-amounts+.my-amounts i{background:#a9bfca;flex:auto}
+.my-amounts i{display:inline-block;width:.65em;height:.65em;border-radius:1px;margin-right:.58em}
+.my-math div.my-sum{padding-top:.5rem;border-top:1px solid var(--line);margin-top:.6rem}
+.my-math strong{color:#1f583f;white-space:nowrap}
+.my-math p{color:var(--muted);font-size:.86rem;line-height:1.42;margin:.55rem 0 .1rem}
+table.my-compare{width:100%;border-spacing:0;border-collapse:separate;padding:0 .75rem}
+.my-compare :is(td,th){text-align:right;padding:.55rem 0;border:0;font-size:1rem}
+.my-compare :is(td,th):first-child{text-align:left}
+.my-compare tr+tr>*{border-top:1px solid var(--line)}
+.my-compare tbody tr:last-child td{font-weight:700;color:#1f583f}
+@media(max-width:600px){
+ .myths .lead{font-size:1rem}
+ .my-nav{column-gap:.9rem}
+ .my-nav a{font-size:.89rem}
+ .my-item>summary{grid-template-columns:1.32rem auto 1rem;gap:.5rem;padding-block:1.1rem}
+ .my-id{font-size:.8rem}
+ .my-body{margin:0 0 1.1rem}
+ .my-math{padding:.9rem}
+ .my-math label,.my-sum,.my-amounts,.my-body p,.my-answer{font-size:.99rem}
+ .my-math p{font-size:.85rem}
+ .my-compare :is(th,td){font-size:.91rem;padding:.5rem .15rem}
+}
+@media print{.my-nav,.my-math input{display:none}.my-item{break-inside:avoid}}

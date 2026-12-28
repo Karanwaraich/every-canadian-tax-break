@@ -1,0 +1,99 @@
+{
+ "id": "journalism-labour-credit-for-qualifying-partnership-members",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour la main-d’œuvre journalistique pour les associés admissibles",
+ "accroche": "Vous êtes associé dans une entreprise de journalisme admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Entreprise",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Un associé admissible peut demander sa part du crédit fédéral pour la main-d’œuvre journalistique attribué par une société de personnes journalistique admissible.",
+ "pourQui": "Vous êtes associé dans une entreprise de journalisme admissible. La société de personnes vous a remis un feuillet indiquant votre part du crédit.",
+ "valeur": "Vous pouvez demander le montant inscrit sur votre feuillet, même si vous n’avez pas d’impôt fédéral à payer.",
+ "demarches": [
+  "Repérez votre part sur le feuillet.",
+  "Entrez-la dans la rubrique du crédit d’impôt pour la main-d’œuvre journalistique."
+ ],
+ "exemple": "Mika gagne 45 000 $ au Manitoba. Sa société de personnes en journalisme lui attribue une part du crédit de 350 $ sur son feuillet fiscal. Mika peut demander ces 350 $ même sans impôt fédéral à payer.",
+ "aSurveiller": "Demandez une seule fois le montant inscrit sur le feuillet.",
+ "precautions": [
+  "Demandez une seule fois le montant inscrit sur le feuillet."
+ ],
+ "piecesAConserver": [
+  "Le feuillet remis par votre société de personnes en journalisme admissible."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-47555-credit-impot-pour-main-oeuvre-journalistique-canadienne.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-125.6.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/credits-dimpot-entreprises/credit-impot-main-oeuvre-journalistique-canadienne.html",
+  "https://www.budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/journalism-labour-credit-for-qualifying-partnership-members/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/journalism-labour-credit-for-qualifying-partnership-members/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/journalism-labour-credit-for-qualifying-partnership-members.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/journalism-labour-credit-for-qualifying-partnership-members.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "business",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "En vertu du paragraphe 125.6(2.1), une société de personnes peut encore attribuer un montant aux associés admissibles pour un exercice qui se termine en 2026. Le budget de 2026 propose d’étendre l’admissibilité aux nouvelles audio et audiovisuelles. Cette fiche couvre les organisations de presse écrite admissibles selon les règles en vigueur.",
+ "admissibiliteDetaillee": "Vous devez être associé à la fin de l’exercice de la société de personnes et ne pas faire partie des associés déterminés exclus, généralement ceux qui ne participent pas activement aux activités. Le fait d’être salarié d’une salle de rédaction admissible ne suffit pas.",
+ "modeDeDemande": "Pour 2025, inscrivez le montant de la case 236 du T5013 à la ligne fédérale 47555. Il s’agit de la part que la société de personnes vous attribue pour son exercice se terminant dans votre année d’imposition. Vos salaires personnels ne déterminent pas la demande.",
+ "baseDeCalcul": "L’entreprise a déjà calculé votre part. Inscrivez le montant tel qu’il figure sur votre feuillet.",
+ "lignesDeDeclaration": [
+  "47555"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 125.6(2.1)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-47555-credit-impot-pour-main-oeuvre-journalistique-canadienne.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-125.6.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/credits-dimpot-entreprises/credit-impot-main-oeuvre-journalistique-canadienne.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "scientific-research-and-experimental-development-incentives",
+   "titre": "Encouragements fiscaux pour la recherche scientifique et le développement expérimental",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives/"
+  },
+  {
+   "id": "federal-small-business-deduction",
+   "titre": "Déduction fédérale accordée aux petites entreprises",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction/"
+  }
+ ]
+}

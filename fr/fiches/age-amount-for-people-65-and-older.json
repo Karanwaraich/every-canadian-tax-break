@@ -1,0 +1,140 @@
+{
+ "id": "age-amount-for-people-65-and-older",
+ "langue": "fr-CA",
+ "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+ "accroche": "Vous aviez au moins 65 ans à la fin de 2026.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Une personne de 65 ans ou plus peut demander un crédit fédéral qui diminue selon le revenu. Il se calcule sur un maximum de 9 208 $ en 2026, comparativement à 9 028 $ en 2025.",
+ "pourQui": "Vous aviez au moins 65 ans à la fin de 2026. Le montant du crédit commence à diminuer lorsque votre revenu net dépasse 46 432 $.",
+ "valeur": "Jusqu’à environ 1 290 $ de moins en impôt fédéral en 2026. Un crédit provincial ou territorial peut s’y ajouter.",
+ "demarches": [
+  "Inscrivez votre date de naissance et votre revenu dans votre logiciel d’impôt.",
+  "Vérifiez si vous pouvez transférer à votre conjoint la partie inutilisée du crédit."
+ ],
+ "exemple": "Asha, 67 ans, vit en Ontario et a un revenu net de 40 000 $. Comme elle doit assez d’impôt pour utiliser tout le crédit, son impôt fédéral diminue de 1 289 $.",
+ "aSurveiller": "Si vous vous êtes établi au Canada cette année, des règles particulières peuvent s’appliquer.",
+ "precautions": [
+  "Si vous vous êtes établi au Canada cette année, des règles particulières peuvent s’appliquer."
+ ],
+ "piecesAConserver": [
+  "Votre déclaration de revenus indiquant votre date de naissance et votre revenu net."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30100-montant-raison.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "retirement",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Vous devez avoir au moins 65 ans le 31 décembre 2026 pour demander le montant de 2026. Inscrivez-le à la ligne 30100 de la déclaration de cette année.",
+ "precisionSurLeMontant": "Le montant de base maximal est de 9 208 $ en 2026. Au taux normal de 14 %, il réduit l’impôt fédéral d’au plus 1 289,12 $ avant l’effet des mesures provinciales.",
+ "admissibiliteDetaillee": "Vous devez avoir au moins 65 ans au 31 décembre de l’année visée. Le montant diminue quand le revenu net augmente. Les seuils changent chaque année.",
+ "modeDeDemande": "Utilisez la feuille de travail fédérale pour la ligne 30100. Vérifiez si une partie du montant que vous ne pouvez pas utiliser peut être transférée à votre époux ou conjoint de fait.",
+ "baseDeCalcul": "Le crédit fédéral correspond à 14 % d’un montant maximal de 9 208 $. Ce montant diminue de 15 ¢ par dollar de revenu net au-delà de 46 432 $. Le crédit tombe à zéro à un revenu net d’environ 107 819 $. Il faut avoir assez d’impôt fédéral à payer pour l’utiliser.",
+ "baseDeCalculParProvince": {
+  "Québec": "Au Québec, la valeur du crédit fédéral est réduite de 16,5 %. Le Québec calcule son propre crédit séparément."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, l’économie d’impôt fédéral net peut atteindre environ 1 080 $. La déclaration du Québec a ses propres règles."
+ },
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1289.12
+ },
+ "lignesDeDeclaration": [
+  "30100"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(2)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 1289.12,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, la réduction d’impôt fédéral correspond à 14 % du montant maximal de 9 208 $ accordé en raison de l’âge aux personnes d’au moins 65 ans. Le montant admissible diminue lorsque le revenu net augmente.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "exempleChiffre": {
+  "montant": 1289.12,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "En 2026, la réduction d’impôt fédéral correspond à 14 % du montant maximal de 9 208 $ accordé en raison de l’âge aux personnes d’au moins 65 ans. Le montant admissible diminue lorsque le revenu net augmente.",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-30100-montant-raison.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire",
+    "Illustration"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  },
+  {
+   "id": "pension-income-splitting",
+   "titre": "Fractionnement du revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting/"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "canada-employment-amount",
+ "langue": "fr-CA",
+ "titre": "Montant canadien pour emploi",
+ "accroche": "Vous avez gagné un revenu d’emploi.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les salariés peuvent utiliser jusqu’à 1 501 $ de revenu d’emploi pour calculer ce crédit en 2026 (1 471 $ en 2025). Aucun reçu de dépenses d’emploi n’est nécessaire.",
+ "pourQui": "Vous avez gagné un revenu d’emploi. Le seul revenu de travail autonome ne suffit pas.",
+ "valeur": "Jusqu’à environ 210 $ de moins en impôt fédéral pour 2026, avant l’abattement du Québec.",
+ "demarches": [
+  "Inscrivez votre feuillet de revenu d’emploi. Le logiciel calcule le montant canadien pour emploi."
+ ],
+ "exemple": "Béa gagne un salaire de 55 000 $ en Ontario et paie assez d’impôt pour utiliser tout le crédit. À 14 % de 1 501 $, son impôt fédéral diminue de 210,14 $.",
+ "aSurveiller": "Vous n’avez pas besoin de reçus pour des fournitures de travail pour demander ce montant. Le revenu de travail autonome, à lui seul, ne donne pas droit à ce montant.",
+ "precautions": [
+  "Vous n’avez pas besoin de reçus pour des fournitures de travail pour demander ce montant.",
+  "Le revenu de travail autonome, à lui seul, ne donne pas droit à ce montant."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets de revenus d’emploi et la déclaration où figure le crédit."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31260-montant-canadien-emploi.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+  "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Utilisez le revenu d’emploi admissible déclaré pour l’année civile. Si vous exploitez aussi une entreprise, excluez le revenu de cette entreprise du calcul du crédit.",
+ "precisionSurLeMontant": "En 2026, un salarié qui gagne au moins 1 501 $ de revenu d’emploi admissible peut réduire son impôt fédéral d’au plus 210,14 $ avant l’abattement du Québec. Le taux normal est de 14 %. Le crédit ne peut dépasser l’impôt fédéral à payer.",
+ "admissibiliteDetaillee": "Utilisez le revenu d’emploi admissible. Les bénéfices d’entreprise et les revenus de pension ne donnent pas droit à ce montant.",
+ "modeDeDemande": "Inscrivez à la ligne 31260 le moins élevé du revenu d’emploi admissible et du maximum annuel.",
+ "baseDeCalcul": "Prenez le moins élevé de votre revenu d’emploi et de 1 501 $. Multipliez ce montant par le taux fédéral de base des crédits, soit 14 %.",
+ "baseDeCalculParProvince": {
+  "Québec": "Au Québec, la valeur du crédit fédéral est réduite de 16,5 %. Le Québec calcule son propre crédit séparément."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, l’économie d’impôt fédéral peut atteindre environ 175 $, avant toute mesure québécoise distincte."
+ },
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 210.14
+ },
+ "lignesDeDeclaration": [
+  "31260"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(10)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 210.14,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, le taux fédéral ordinaire de 14 % s’applique à 1 501 $ de revenu d’emploi admissible. La réduction ne peut dépasser l’impôt fédéral à payer.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "exempleChiffre": {
+  "montant": 210.14,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "En 2026, le taux fédéral ordinaire de 14 % s’applique à 1 501 $ de revenu d’emploi admissible. La réduction ne peut dépasser l’impôt fédéral à payer.",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31260-montant-canadien-emploi.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Documentation complémentaire",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "union-dues-and-mandatory-professional-fees",
+   "titre": "Cotisations syndicales et professionnelles obligatoires",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/union-dues-and-mandatory-professional-fees/"
+  },
+  {
+   "id": "home-office-expenses-for-employees",
+   "titre": "Frais de bureau à domicile pour les employés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-office-expenses-for-employees/"
+  }
+ ]
+}

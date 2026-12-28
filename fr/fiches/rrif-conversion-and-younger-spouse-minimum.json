@@ -1,0 +1,111 @@
+{
+ "id": "rrif-conversion-and-younger-spouse-minimum",
+ "langue": "fr-CA",
+ "titre": "Conversion en FERR et calcul du retrait minimum selon l’âge du conjoint",
+ "accroche": "Vous détenez un REER et voulez le convertir en fonds enregistré de revenu de retraite (FERR).",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Le transfert direct d’un REER à un FERR reporte l’impôt jusqu’aux retraits. Utiliser l’âge d’un conjoint plus jeune peut réduire le retrait minimal annuel obligatoire.",
+ "pourQui": "Vous détenez un REER et voulez le convertir en fonds enregistré de revenu de retraite (FERR). Vous avez jusqu’à la fin de l’année de vos 71 ans pour prendre une décision sur votre REER.",
+ "valeur": "Un transfert direct reporte l’impôt. Choisir l’âge d’un conjoint plus jeune peut réduire le retrait minimal obligatoire.",
+ "demarches": [
+  "Demandez à votre institution financière de transférer les fonds directement dans un FERR.",
+  "Si votre conjoint est plus jeune, discutez de la possibilité d’utiliser son âge pour le minimum à retirer avant le premier versement."
+ ],
+ "exemple": "Eli gagne 45 000 $ en Alberta et transfère 50 000 $ directement de son REER à un FERR. Le transfert n’ajoute rien à son revenu imposable cette année. Les retraits ultérieurs seront imposables.",
+ "aSurveiller": "Le premier retrait minimum est exigé l’année suivant l’ouverture du FERR.",
+ "precautions": [
+  "Le premier retrait minimum est exigé l’année suivant l’ouverture du FERR."
+ ],
+ "piecesAConserver": [
+  "Les documents de transfert et l’âge choisi pour calculer les retraits minimums."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/recevoir-revenu-vos-reer.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-146.3.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fonds-enregistre-revenu-retraite-ferr/recevoir-revenu-ferr.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/options-vos-reer-lorsque-vous-atteignez-71-ans/options-vos-propres-reer.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/rrif-conversion-and-younger-spouse-minimum/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/rrif-conversion-and-younger-spouse-minimum/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/rrif-conversion-and-younger-spouse-minimum.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/rrif-conversion-and-younger-spouse-minimum.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "retirement",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Si vous avez 71 ans en 2026, retirez les fonds du REER, transférez-les à un FERR ou achetez une rente admissible d’ici la fin de l’année. À l’ouverture du FERR, vous pouvez choisir d’utiliser l’âge d’un conjoint plus jeune pour calculer le retrait minimal. Les retraits minimaux commencent l’année suivant l’ouverture.",
+ "admissibiliteDetaillee": "Les retraits minimums commencent l’année suivant l’établissement du FERR. Avant le premier versement, vous pouvez choisir de fonder le minimum sur l’âge de votre époux ou conjoint de fait. Une fois les versements commencés, l’âge retenu pour ce FERR ne peut être changé.",
+ "modeDeDemande": "Organisez le transfert direct avec l’émetteur. Si l’âge de votre époux ou conjoint de fait plus jeune convient à votre plan de retraits, faites ce choix à l’ouverture du FERR.",
+ "baseDeCalcul": "Un transfert direct n’entraîne pas d’impôt immédiat. Les retraits ultérieurs sont imposables. Le retrait annuel minimal dépend de la valeur du fonds et de l’âge retenu pour le calcul.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 146.3(1)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/recevoir-revenu-vos-reer.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-146.3.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fonds-enregistre-revenu-retraite-ferr/recevoir-revenu-ferr.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/options-vos-reer-lorsque-vous-atteignez-71-ans/options-vos-propres-reer.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "echeances": [
+  {
+   "date": "2026-12-31",
+   "nature": "Date limite conditionnelle",
+   "page": "https://everycanadiantaxbreak.com/fr/echeances/31-decembre/",
+   "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/options-vos-reer-lorsque-vous-atteignez-71-ans/options-vos-propres-reer.html"
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "rrsp-contribution-deduction",
+   "titre": "Déduction pour régime enregistré d’épargne-retraite (REER)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/rrsp-contribution-deduction/"
+  },
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Essayer le fractionnement et vérifier le remboursement de la pension de la Sécurité de la vieillesse",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/pension-et-sv/"
+  }
+ ]
+}

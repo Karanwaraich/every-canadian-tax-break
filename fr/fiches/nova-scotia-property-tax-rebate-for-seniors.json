@@ -1,0 +1,84 @@
+{
+ "id": "nova-scotia-property-tax-rebate-for-seniors",
+ "langue": "fr-CA",
+ "titre": "Remboursement de l’impôt foncier de la Nouvelle-Écosse pour les aînés",
+ "accroche": "En 2025, vous étiez propriétaire de votre résidence principale, vous y habitiez et vous avez payé la totalité des taxes municipales résidentielles.",
+ "provinceOuTerritoire": "Nouvelle-Écosse",
+ "periode": "Prestations de 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Remboursement",
+ "resume": "En 2026, le programme rembourse la moitié des taxes foncières municipales résidentielles admissibles payées pour 2025, jusqu’à 800 $. La demande doit être déposée au plus tard le 31 décembre 2026.",
+ "pourQui": "En 2025, vous étiez propriétaire de votre résidence principale, vous y habitiez et vous avez payé la totalité des taxes municipales résidentielles. En 2026, vous recevez le Supplément de revenu garanti ou l’Allocation, ou vous y êtes admissible.",
+ "valeur": "Pour le programme de 2026, la moitié de l’impôt foncier admissible payé pour 2025, jusqu’à 800 $.",
+ "demarches": [
+  "Présentez votre demande à Service Nouvelle-Écosse au plus tard le 31 décembre 2026.",
+  "Joignez les documents exigés dans le formulaire, notamment votre compte de taxes et la preuve de paiement."
+ ],
+ "exemple": "Joan a 72 ans et touche un revenu de 18 000 $ en Nouvelle-Écosse. Elle a droit au supplément. Elle a payé 1 200 $ d’impôt foncier admissible sur sa résidence. Son remboursement est de 600 $.",
+ "aSurveiller": "Vous devez présenter une demande de remboursement en plus de produire votre déclaration de revenus.",
+ "precautions": [
+  "Vous devez présenter une demande de remboursement en plus de produire votre déclaration de revenus."
+ ],
+ "piecesAConserver": [
+  "La preuve de propriété, le compte de taxes municipales et la preuve du paiement intégral."
+ ],
+ "sources": [
+  "https://www.novascotia.ca/apply-property-tax-rebate-property-tax-rebate-seniors",
+  "https://novascotia.ca/Just/regulations/regs/scproptaxrebate.htm"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-property-tax-rebate-for-seniors/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-property-tax-rebate-for-seniors/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-property-tax-rebate-for-seniors.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nova-scotia-property-tax-rebate-for-seniors.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "rebate"
+ ],
+ "topicId": "housing",
+ "periodId": "benefit-year-2026",
+ "admissibiliteDetaillee": "Votre nom doit figurer sur le titre de propriété. Le bien devait être votre résidence principale en 2025 et l’impôt foncier de 2025 doit être entièrement payé. Vous devez recevoir le Supplément de revenu garanti ou l’Allocation du gouvernement fédéral en 2026, ou y être admissible.",
+ "modeDeDemande": "Faites la demande auprès de Service Nouvelle-Écosse. Rassemblez le compte d’impôt foncier et la preuve de paiement, sauf si la municipalité transmet directement ces renseignements. La liste provinciale précise les autres documents nécessaires.",
+ "baseDeCalcul": "Prenez l’impôt foncier résidentiel. Excluez les montants liés aux biens commerciaux ou aux ressources et déduisez les exonérations ou remboursements accordés par la municipalité.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 800
+ },
+ "dispositionApplicable": "Nova Scotia Senior Citizens’ Property Tax Rebate Regulations, art. 3, 4 et 7. Ces articles précisent les conditions d’admissibilité, les modalités de demande et les montants minimal (15 $) et maximal (800 $).",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.novascotia.ca/apply-property-tax-rebate-property-tax-rebate-seniors",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://novascotia.ca/Just/regulations/regs/scproptaxrebate.htm",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "age-amount-for-people-65-and-older",
+   "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/"
+  },
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  }
+ ]
+}

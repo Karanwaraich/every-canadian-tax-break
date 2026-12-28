@@ -1,0 +1,96 @@
+{
+ "id": "nunavut-cost-of-living-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt du Nunavut pour le coût de la vie",
+ "accroche": "Vous résidiez au Nunavut à la fin de l’année.",
+ "provinceOuTerritoire": "Nunavut",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Au Nunavut, vous pouvez recevoir jusqu’à 1 500 $, même si vous ne devez pas d’impôt. Certains parents seuls peuvent obtenir jusqu’à 300 $ de plus.",
+ "pourQui": "Vous résidiez au Nunavut à la fin de l’année. Une personne monoparentale dont le revenu inscrit au formulaire territorial dépasse 60 000 $ pourrait avoir droit à un supplément.",
+ "valeur": "Le crédit de base peut atteindre 1 500 $. Certains parents seuls ont droit à un montant supplémentaire pouvant atteindre 300 $.",
+ "demarches": [
+  "Remplissez la section sur le coût de la vie dans les crédits du Nunavut et vérifiez les conditions du supplément."
+ ],
+ "exemple": "Léa vit au Nunavut et n’a pas d’enfants. Le revenu retenu sur le formulaire territorial est de 70 000 $. Elle obtient le crédit de base de 1 500 $.",
+ "aSurveiller": "Le supplément pour famille monoparentale a d’autres conditions que le crédit de base.",
+ "precautions": [
+  "Le supplément pour famille monoparentale a d’autres conditions que le crédit de base."
+ ],
+ "piecesAConserver": [
+  "Le revenu retenu au Nunavut, la preuve de résidence et, pour un parent seul, les documents relatifs à la garde."
+ ],
+ "sources": [
+  "https://www.gov.nu.ca/en/taxation-and-insurance/income-tax",
+  "https://www.gov.nu.ca/sites/default/files/documents/2021-10/income_tax_act-eng.pdf#page=54",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/5014-tc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-cost-of-living-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-cost-of-living-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-cost-of-living-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-cost-of-living-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "Le gouvernement territorial indique un crédit de base maximal de 1 500 $. Un parent seul admissible peut obtenir jusqu’à 300 $ de plus si son revenu net rajusté dépasse 60 000 $.",
+ "admissibiliteDetaillee": "Vous devez résider au Nunavut à la fin de l’année. Pour le supplément, il faut être un parent seul, satisfaire aux conditions de garde et avoir un revenu net admissible supérieur à 60 000 $.",
+ "modeDeDemande": "Inscrivez votre revenu dans votre logiciel d’impôt et ouvrez la section des crédits du Nunavut. Vérifiez le supplément pour parent seul, si votre situation le permet. Sur papier, utilisez le NU479. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "precisionLegislative": "La version de la loi fournie par le territoire intègre les modifications jusqu’en 2011. Elle indique l’article 4.1, mais précède la hausse du crédit de base. Les montants en vigueur proviennent du ministère des Finances du territoire.",
+ "exceptionADistinguer": "Si votre entreprise exerce ses activités à l’extérieur du Nunavut, une répartition du revenu peut être nécessaire. Le salaire brut sur votre talon de paie ne correspond pas forcément au revenu à utiliser.",
+ "baseDeCalcul": "Le Nunavut part du revenu net de votre déclaration et applique les ajustements indiqués dans son formulaire. Le supplément pour famille monoparentale a sa propre limite.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1800
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Nunavut), art. 4.1 (crédit pour résidents et supplément pour familles monoparentales)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.gov.nu.ca/en/taxation-and-insurance/income-tax",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.gov.nu.ca/sites/default/files/documents/2021-10/income_tax_act-eng.pdf#page=54",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/5014-tc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "northern-residents-deductions",
+   "titre": "Déductions pour les habitants de régions éloignées",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/northern-residents-deductions/"
+  },
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  }
+ ]
+}

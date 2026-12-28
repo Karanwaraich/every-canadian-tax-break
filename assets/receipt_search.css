@@ -1,0 +1,28 @@
+#receipt-search{max-width:41rem;margin:0 auto 2rem;line-height:1.5}
+#receipt-search [hidden]{display:none!important}
+#receipt-search .rs-lead{font-size:1.08rem;line-height:1.5;margin:.5rem 0 1.25rem}
+#receipt-search .rs-pair{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(9rem,1fr);gap:1rem}
+#receipt-search label{display:block;font-weight:650;min-width:0}
+#receipt-search label span{font-weight:400;color:var(--muted)}
+#receipt-search :is(select,input[type=text],textarea){display:block;box-sizing:border-box;width:100%;min-height:46px;min-width:0;margin:.25rem 0 .92rem;padding:.65rem .6rem;color:var(--ink);background:var(--card);border:1px solid #8a9088;border-radius:.45rem;font:450 1rem/1.4 var(--sans)}
+#receipt-search select{cursor:pointer}
+#receipt-search .rs-check{display:flex;align-items:center;gap:.65rem;min-height:44px;margin:-.4rem 0 .8rem;font-size:.98rem;cursor:pointer;font-weight:480}
+#receipt-search .rs-check input{width:1.14rem;height:1.14rem;accent-color:var(--red);flex:none;margin:0}
+#receipt-search :is(input,textarea,button,summary,select):focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#receipt-search .rs-result{border-top:2px solid var(--ink);padding:1rem 0 .35rem}
+#receipt-search .rs-top{display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap;margin:0 0 .7rem}
+#receipt-search .rs-top label{font-size:1.14rem;letter-spacing:-.02em}
+#receipt-search button{cursor:pointer;min-height:44px;font:650 1rem/1.25 var(--sans);background:var(--red);border:1px solid var(--red);border-radius:.45rem;color:#fff;padding:.6rem .95rem}
+#receipt-search button:hover{background:#912b1c}
+#receipt-search #rs-query{overflow-wrap:anywhere;font:450 1rem/1.48 var(--mono);border-color:var(--line);resize:vertical;padding:.7rem;margin-bottom:.6rem}
+#receipt-search .rs-result p{margin:.7rem 0}
+#receipt-search #rs-status{font-weight:650}
+#rs-status:empty{display:none}
+#rs-dates{font-size:.94rem;color:var(--muted)}
+#receipt-search details{border-block:1px solid var(--line);padding:0;margin-top:.3rem}
+#receipt-search summary{cursor:pointer;padding:.8rem 0;font-weight:650}
+#receipt-search details p{margin:.12rem 0 .95rem}
+#receipt-search a{text-underline-offset:3px}
+#receipt-search .rs-next{margin:1.2rem 0;font-weight:650}
+@media(max-width:33rem){#receipt-search .rs-pair{grid-template-columns:minmax(0,1fr);gap:0}#receipt-search .rs-top label{font-size:1.05rem}#receipt-search button{padding-inline:.64rem;font-size:.95rem}}
+@media print{#rs-controls>:not(.rs-result),#rs-copy,#rs-status{display:none}}

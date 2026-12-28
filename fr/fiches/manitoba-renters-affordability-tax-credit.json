@@ -1,0 +1,117 @@
+{
+ "id": "manitoba-renters-affordability-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt du Manitoba pour l’abordabilité des loyers",
+ "accroche": "Vous avez loué votre résidence principale au Manitoba et respectez les conditions d’âge et de résidence.",
+ "provinceOuTerritoire": "Manitoba",
+ "periode": "Année d’imposition 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "En 2026, les locataires peuvent demander jusqu’à 625 $, plus un supplément pour aînés pouvant atteindre 357 $ selon le revenu. Le montant de base dépend du nombre de mois de location.",
+ "pourQui": "Vous avez loué votre résidence principale au Manitoba et respectez les conditions d’âge et de résidence. Votre ménage ne peut pas demander le crédit pour propriétaires pour les mêmes mois.",
+ "valeur": "Jusqu’à 625 $ pour 2026. Un supplément en fonction du revenu peut s’ajouter pour les personnes âgées.",
+ "demarches": [
+  "Dans la section du Manitoba de votre logiciel d’impôt, indiquez le loyer payé et le nombre de mois d’occupation.",
+  "Gardez vos reçus de loyer ou une autre preuve de paiement pour chaque adresse."
+ ],
+ "exemple": "Iris a 32 ans et gagne 43 000 $ au Manitoba. Elle a payé 12 000 $ de loyer pour son appartement admissible pendant les 12 mois de 2026. Son crédit de base pour le loyer est de 625 $.",
+ "aSurveiller": "Si vous habitez en couple, convenez de la personne qui demandera le crédit. Ne demandez pas deux fois la même période de location.",
+ "precautions": [
+  "Si vous habitez en couple, convenez de la personne qui demandera le crédit. Ne demandez pas deux fois la même période de location."
+ ],
+ "piecesAConserver": [
+  "Les reçus de loyer ou les relevés bancaires, le bail et les dates d’occupation pour chaque adresse."
+ ],
+ "sources": [
+  "https://www.gov.mb.ca/finance/personal/pcredits.html",
+  "https://web2.gov.mb.ca/laws/statutes/ccsm/i010.php",
+  "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/2026budget.pdf",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/manitoba/5007-pc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-renters-affordability-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-renters-affordability-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-renters-affordability-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/manitoba-renters-affordability-tax-credit.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "tax-year-2026",
+ "quandAgir": "Demandez le crédit pour les mois admissibles pendant lesquels vous avez loué votre résidence principale au Manitoba en 2026. Gardez les adresses, les dates et les preuves de loyer pour votre déclaration de 2026. Le maximum de 625 $ et le supplément maximal de 357 $ pour les aînés sont des montants annuels.",
+ "admissibiliteDetaillee": "Vous êtes locataire de votre résidence principale au Manitoba et respectez les conditions d’âge et de résidence. Un même ménage ne peut demander le crédit pour propriétaires pour les mêmes mois.",
+ "modeDeDemande": "Inscrivez vos périodes de location sur le formulaire des crédits du Manitoba. Conservez les reçus de chaque logement que vous avez occupé.",
+ "baseDeCalcul": "Le crédit de base dépend du nombre de mois de location et du loyer admissible. Une personne âgée admissible peut aussi recevoir jusqu’à 357 $, avant la réduction selon le revenu.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Manitoba), art. 5.6.1",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 625,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Crédit de base remboursable en 2026 pour un locataire admissible qui n’est pas un aîné, a loué sa résidence principale au Manitoba pendant 12 mois et a payé au moins 625 $ de loyer admissible. Le supplément pour aînés lié au revenu est exclu.",
+  "periode": "2026",
+  "source": "https://www.gov.mb.ca/finance/personal/pcredits.html"
+ },
+ "exempleChiffre": {
+  "montant": 625,
+  "unite": "Crédit d’impôt remboursable",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Crédit de base remboursable en 2026 pour un locataire admissible qui n’est pas un aîné, a loué sa résidence principale au Manitoba pendant 12 mois et a payé au moins 625 $ de loyer admissible. Le supplément pour aînés lié au revenu est exclu.",
+  "source": "https://www.gov.mb.ca/finance/personal/pcredits.html"
+ },
+ "references": [
+  {
+   "url": "https://www.gov.mb.ca/finance/personal/pcredits.html",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/i010.php",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/2026budget.pdf",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/manitoba/5007-pc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "canada-workers-benefit",
+   "titre": "Allocation canadienne pour les travailleurs (ACT)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-workers-benefit/"
+  }
+ ]
+}

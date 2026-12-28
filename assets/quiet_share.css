@@ -1,0 +1,40 @@
+.quiet-share{box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .9rem;width:100%;max-width:100%;margin:1.25rem 0 .35rem;padding:.9rem 0 0;border:0;border-top:1px solid var(--line,#d3d4cd);background:transparent;color:var(--muted,#555b56);font-size:.9rem;line-height:1.4;text-align:start}
+.quiet-share .qs-prompt{font-weight:500;max-width:100%;margin:0;padding:0}
+.quiet-share .qs-desktop,.qs-tray{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+:is(.quiet-share,.qs-tray) :is(a,button){box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;min-width:30px;min-height:30px;margin:0;padding:0;border:1px solid var(--line,#d3d4cd);border-radius:.4rem;background:transparent;color:var(--muted,#555b56);box-shadow:none;text-decoration:none;font:inherit;cursor:pointer}
+:is(.quiet-share,.qs-tray) :is(a,button):is(:hover,:focus-visible),:is(.qs-trigger,.qs-item):is(:hover,:focus-visible){color:var(--ink,#222);border-color:currentColor}
+:is(.quiet-share,.qs-top,.qs-tray) :is(a,button,input):focus-visible,.qs-item:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+:is(.quiet-share,.qs-tray,.qs-top,.qs-item) svg{display:block;flex:none;width:1.05rem;height:1.05rem}
+/* Tint only the glyphs. Borders, button labels and focus rings keep the site colours. */
+:where(.quiet-share,.qs-tray) [data-share-service="whatsapp"]{--qs-tint:#46705b}
+:where(.quiet-share,.qs-tray) [data-share-service="facebook"]{--qs-tint:#526d8a}
+:where(.quiet-share,.qs-tray) [data-share-service="x"]{--qs-tint:#515764}
+:where(.quiet-share,.qs-tray) [data-share-service="email"]{--qs-tint:#885e50}
+:where(.quiet-share,.qs-tray) [data-share-copy],.qs-mobile,.qs-trigger,.qs-item{--qs-tint:#526d70}
+:is(.quiet-share,.qs-tray,.qs-top,.qs-item) svg{color:var(--qs-tint,inherit)}
+:is(.quiet-share,.qs-tray,.qs-top) :is(a,button):is(:hover,:focus-visible) svg,.qs-item:is(:hover,:focus-visible) svg{color:inherit}
+@media(forced-colors:active){:is(.quiet-share,.qs-tray,.qs-top,.qs-item) svg{color:inherit}}
+.quiet-share .qs-mobile,.quiet-share [hidden]{display:none}.qs-status{flex-basis:100%;font-size:.84rem}.qs-status:empty{display:none}
+.qs-address{flex-basis:100%;max-width:100%;min-width:0;font:inherit}
+.qs-heading-row{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:1rem;row-gap:.15rem}
+.qs-heading-row>h1{max-width:100%;min-width:0}
+.qs-top{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .65rem;max-width:100%;margin:0 .1rem .35rem 0}
+.plain-entry>.qs-top{margin:.2rem 0 .45rem}
+a.qs-trigger,a.qs-item{display:inline-flex;align-items:center;gap:.32rem;width:auto;min-height:32px;background:transparent;color:var(--muted,#555b56);font:inherit;font-size:.85rem;font-weight:500;line-height:1.2;text-decoration:none;white-space:nowrap}
+.qs-trigger:hover,.qs-item:hover{text-decoration:underline;text-underline-offset:3px}
+.qs-tray{vertical-align:middle;max-width:100%;padding:.25rem 0}
+.tool-output .quiet-share,.plan-results .quiet-share,.benefit-results .quiet-share{margin:.7rem 0}
+@media(max-width:700px),(pointer:coarse) and (max-width:900px){
+ .quiet-share{justify-content:space-between;gap:.4rem .7rem}.quiet-share .qs-desktop{display:none}
+ .quiet-share .qs-mobile:not([hidden]){display:inline-flex;gap:.42rem;width:auto;height:auto;min-height:44px;padding:.35rem .75rem;font-weight:600}
+ .quiet-share .qs-prompt{flex:1 1 8rem}
+ a.qs-trigger,a.qs-item{min-height:44px}
+}
+@media print{.quiet-share,.qs-top,.qs-item,.qs-tray{display:none!important}.qs-heading-row{display:block}}
+/* Keep the page title and first question together. The full share control follows the tool. */
+.filing-tool .qs-top{display:none}
+.filing-tool .qs-heading-row{display:block}
+.filing-tool .qs-heading-row h1{margin-bottom:1rem}
+/* Keep narrow screens focused on the first question. */
+.tool-hub .qs-top{display:none}
+@media(max-width:700px){.qs-top{display:none!important}.qs-heading-row{display:block}}

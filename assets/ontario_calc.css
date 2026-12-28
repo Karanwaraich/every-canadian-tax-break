@@ -1,0 +1,24 @@
+#ontario-estimate{max-width:45rem;margin:1.3rem 0 2rem;line-height:1.48;scroll-margin-top:6rem}
+#ontario-estimate h2{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.15;letter-spacing:-.035em}
+#ontario-estimate p{margin:.6rem 0}
+#ontario-estimate form{padding:clamp(.8rem,3vw,1.25rem);border:1px solid var(--line);background:var(--card);border-radius:.7rem;margin-top:.8rem}
+#ontario-estimate :is(small,.oe-note,#oe-method){display:block;color:var(--muted);font-size:.9rem;font-weight:420}
+#ontario-estimate small{margin:.2rem 0 .65rem}
+.oe-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:.8rem}
+#ontario-estimate label{display:block;min-width:0;font-size:.95rem;font-weight:620}
+#ontario-estimate :is(select,input){display:block;width:100%;max-width:100%;min-width:0;min-height:44px;margin:.3rem 0;background:white;border:1px solid #777b73;border-radius:.3rem;font:420 1rem var(--sans);color:inherit;padding:.56rem}
+#ontario-estimate :is(summary,button){cursor:pointer;font:600 .94rem/1.3 var(--sans);min-height:44px;padding:.71rem 0}
+#ontario-estimate button:not(.btn){background:none;border:none;text-decoration:underline;text-underline-offset:.2rem}
+#ontario-estimate .btn{background:var(--red);border-color:var(--red);color:#fff;padding:.65rem 1rem}
+#ontario-estimate :is(button,summary,input,select):focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#ontario-estimate [aria-invalid=true]{border:2px solid var(--red)}
+#oe-error{font-weight:610;color:var(--red)}
+.oe-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:0 1rem;margin-top:.5rem}
+#oe-result{border-top:2px solid var(--ink);margin-top:.8rem;padding-top:.8rem}
+#oe-result h3{font-size:1.07rem;line-height:1.3;margin:0;scroll-margin-top:6rem}
+#oe-result #oe-value{font-size:clamp(1.7rem,5vw,2.35rem);letter-spacing:-.035em;font-weight:730;color:#126243;line-height:1.1}
+#oe-lines{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:.94rem;margin:0}
+#oe-lines :is(dt,dd){padding:.42rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#oe-lines dd{margin:0 0 0 .75rem;text-align:right;font-weight:630;font-variant-numeric:tabular-nums}
+@media(max-width:660px){.oe-grid{grid-template-columns:minmax(0,1fr);gap:.45rem}#ontario-estimate small{margin-bottom:.35rem}}
+@media print{.oe-buttons{display:none}}

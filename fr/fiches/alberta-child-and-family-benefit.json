@@ -1,0 +1,135 @@
+{
+ "id": "alberta-child-and-family-benefit",
+ "langue": "fr-CA",
+ "titre": "Prestation pour enfants et familles de l’Alberta",
+ "accroche": "Vous êtes responsable d’un enfant de moins de 18 ans en Alberta.",
+ "provinceOuTerritoire": "Alberta",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Des versements trimestriels non imposables aident les familles à revenu faible ou moyen. La composante de base n’exige aucun revenu d’emploi.",
+ "pourQui": "Vous êtes responsable d’un enfant de moins de 18 ans en Alberta. L’ARC utilise votre revenu familial pour calculer la prestation de base. Un revenu de travail peut donner droit à un supplément.",
+ "valeur": "La prestation de base peut atteindre 1 529 $ par année pour un enfant. Un revenu de travail peut donner droit à un montant supplémentaire.",
+ "demarches": [
+  "Demandez l’Allocation canadienne pour enfants et produisez votre déclaration chaque année. L’admissibilité au versement albertain est alors établie sans demande distincte."
+ ],
+ "exemple": "Noor vit en Alberta avec un enfant de moins de 18 ans toute l’année. L’ARC retient un revenu familial de 25 000 $ d’après les déclarations de 2025. Aucune somme ne provient d’un travail. Noor reçoit la prestation de base de 1 529 $ pour juillet 2026 à juin 2027.",
+ "aSurveiller": "La prestation de base pour enfants et le supplément lié au revenu de travail ont des conditions distinctes.",
+ "precautions": [
+  "La prestation de base pour enfants et le supplément lié au revenu de travail ont des conditions distinctes."
+ ],
+ "piecesAConserver": [
+  "Les avis de prestations pour enfants, les dates des périodes de garde et les déclarations annuelles des deux conjoints."
+ ],
+ "sources": [
+  "https://www.alberta.ca/alberta-child-and-family-benefit",
+  "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_30/session_1/20190521_bill-020.pdf#page=70",
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-alberta.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+  "https://www.alberta.ca/external/news/platform-commitments-spring-summer-session-2020.pdf#page=12"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/alberta-child-and-family-benefit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/alberta-child-and-family-benefit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/alberta-child-and-family-benefit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/alberta-child-and-family-benefit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "quandAgir": "La prestation de juillet 2026 à juin 2027 est calculée d’après la déclaration de 2025. Les versements, distincts de l’allocation canadienne pour enfants, ont lieu en août, en novembre, en février et en mai.",
+ "precisionSurLeMontant": "Pour le premier enfant admissible, le volet de base maximal est de 1 529 $ en 2026-2027. Il commence à diminuer lorsque le revenu familial net rajusté dépasse 28 116 $. Le volet lié au travail a ses propres critères de rémunération et de revenu.",
+ "admissibiliteDetaillee": "Vous devez résider en Alberta, être le parent d’au moins un enfant de moins de 18 ans et respecter les conditions de revenu et celles de l’allocation canadienne pour enfants.",
+ "modeDeDemande": "Demandez l’allocation canadienne pour enfants et produisez vos déclarations chaque année. L’ARC utilise la déclaration de 2025 pour la période de juillet 2026 à juin 2027. Elle calcule automatiquement la prestation albertaine et la verse séparément.",
+ "baseDeCalcul": "Le montant de base diminue si le revenu que l’ARC retient d’après les déclarations des adultes dépasse 28 116 $. Le supplément lié au travail commence à s’accumuler au-delà de 2 760 $ de revenu de travail.",
+ "dispositionApplicable": "Alberta Personal Income Tax Act, par. 30.2(1) et (2). Ces dispositions établissent les conditions et le calcul des deux composantes. Le lien mène au texte d’origine et aux montants de l’époque.",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "L’administration responsable applique cette mesure. Son adoption législative n’a pas été vérifiée de manière indépendante.",
+ "statut": "Règles publiées par l’administration responsable",
+ "illustration": {
+  "montant": 1529,
+  "frequence": "annuelle",
+  "annees": [
+   2026,
+   2027
+  ],
+  "legende": "Prestation de base de 2026-2027 pour un enfant admissible de moins de 18 ans pendant toute l’année de prestations. La famille n’a aucun revenu d’emploi et son revenu net est inférieur à 28 116 $. La composante distincte pour le travail est exclue.",
+  "periode": "Période de prestations 2026–2027",
+  "source": "https://www.alberta.ca/alberta-child-and-family-benefit"
+ },
+ "exempleChiffre": {
+  "montant": 1529,
+  "unite": "Versement de prestation",
+  "periode": "Période de prestations 2026–2027",
+  "annees": [
+   2026,
+   2027
+  ],
+  "situation": "Prestation de base de 2026-2027 pour un enfant admissible de moins de 18 ans pendant toute l’année de prestations. La famille n’a aucun revenu d’emploi et son revenu net est inférieur à 28 116 $. La composante distincte pour le travail est exclue.",
+  "source": "https://www.alberta.ca/alberta-child-and-family-benefit"
+ },
+ "references": [
+  {
+   "url": "https://www.alberta.ca/alberta-child-and-family-benefit",
+   "usage": [
+    "Règles du programme",
+    "Illustration",
+    "Statut législatif",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_30/session_1/20190521_bill-020.pdf#page=70",
+   "usage": [
+    "Texte législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-alberta.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4114/allocation-canadienne-enfants.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.alberta.ca/external/news/platform-commitments-spring-summer-session-2020.pdf#page=12",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Estimer votre prestation provinciale pour enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/prestations-provinciales-pour-enfants/#region=AB"
+  }
+ ]
+}

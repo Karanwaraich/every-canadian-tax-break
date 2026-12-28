@@ -1,0 +1,32 @@
+{
+  "year": 2024,
+  "language": "fr-CA",
+  "scope": "Références choisies. Vérifiez les formulaires originaux.",
+  "note": "Distinguez l’ouverture du CELIAPP en 2023 des cotisations et transferts de 2024. La méthode temporaire à taux fixe n’est pas offerte pour 2024. Vérifiez la méthode détaillée pour les dépenses admissibles.",
+  "sources": [
+    {
+      "label": "Déclaration et formulaires de votre province ou territoire",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/archivee-trousse-generale-impot-prestations-2024.html"
+    },
+    {
+      "label": "Annexe 9 pour les dons",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/5000-s9.html"
+    },
+    {
+      "label": "Annexe 11 pour les frais de scolarité (sauf Québec et non-résidents)",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/5000-s11.html"
+    },
+    {
+      "label": "Annexe 15 pour le CELIAPP",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/5000-s15.html"
+    },
+    {
+      "label": "Méthodes de l’ARC pour le travail à domicile par année",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-22900-autres-depenses-emploi/espace-travail-domicile-depenses/comment-demander.html"
+    },
+    {
+      "label": "Consignes de l’ARC sur l’ouverture d’un CELIAPP en 2023",
+      "url": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2024/compte-epargne-libre-impot-achat-premiere-propriete-2023-dix-conseils-vous-aider.html"
+    }
+  ]
+}

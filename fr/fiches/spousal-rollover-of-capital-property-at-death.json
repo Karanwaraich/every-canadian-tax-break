@@ -1,0 +1,83 @@
+{
+ "id": "spousal-rollover-of-capital-property-at-death",
+ "langue": "fr-CA",
+ "titre": "Transfert de biens en immobilisation à un conjoint au décès",
+ "accroche": "Votre époux ou conjoint de fait est décédé et vous a légué un bien admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Certains biens légués au conjoint survivant peuvent lui être transférés à leur coût fiscal. L’impôt sur le gain accumulé, qui aurait autrement été constaté dans la déclaration finale, est ainsi reporté.",
+ "pourQui": "Votre époux ou conjoint de fait est décédé et vous a légué un bien admissible. La résidence au Canada et les délais de transfert comptent.",
+ "valeur": "L’impôt sur le gain peut être reporté jusqu’à une vente ultérieure. En général, c’est alors le conjoint survivant qui déclare le gain.",
+ "demarches": [
+  "Demandez au liquidateur de la succession de vérifier le transfert et le coût d’origine du bien.",
+  "Conservez ces documents en prévision d’une revente."
+ ],
+ "exemple": "Mae gagne 57 000 $ en Ontario. Les actions de son conjoint décédé, achetées 20 000 $, valent maintenant 30 000 $. Un transfert admissible reporte l’impôt sur le gain de 10 000 $.",
+ "aSurveiller": "La personne qui administre la succession peut parfois choisir de déclarer le gain immédiatement.",
+ "precautions": [
+  "La personne qui administre la succession peut parfois choisir de déclarer le gain immédiatement."
+ ],
+ "piecesAConserver": [
+  "Le testament, la date du transfert et la preuve du coût d’origine aux fins de l’impôt."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/gains-capital.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-70.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/spousal-rollover-of-capital-property-at-death.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Les biens doivent normalement être dévolus irrévocablement au conjoint, au conjoint de fait ou à la fiducie admissible dans les 36 mois suivant le décès. Le représentant qui souhaite un délai supplémentaire doit en faire la demande par écrit au cours de ces 36 mois.",
+ "admissibiliteDetaillee": "Des conditions de résidence canadienne et de transfert s’appliquent. Le bien doit généralement être dévolu irrévocablement au conjoint survivant dans les 36 mois. Certaines fiducies au profit du conjoint sont aussi admissibles.",
+ "modeDeDemande": "Le liquidateur ou l’exécuteur testamentaire doit vérifier que le transfert respecte les conditions et conserver les pièces indiquant le coût fiscal. Il est possible de choisir de ne pas appliquer le transfert avec report d’impôt à un bien en particulier.",
+ "baseDeCalcul": "Pour le transfert, la succession utilise le coût fiscal antérieur. En général, aucun gain n’est imposé immédiatement et vous conservez le même coût fiscal.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 70(6)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/gains-capital.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-70.html",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "separate-tax-return-for-rights-or-things-at-death",
+   "titre": "Déclaration distincte de droits ou de biens au décès",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/separate-tax-return-for-rights-or-things-at-death/"
+  },
+  {
+   "id": "tfsa-exempt-contribution-for-a-surviving-spouse-or-partner",
+   "titre": "Cotisation exclue au CELI d’un époux ou conjoint de fait survivant",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/tfsa-exempt-contribution-for-a-surviving-spouse-or-partner/"
+  }
+ ]
+}

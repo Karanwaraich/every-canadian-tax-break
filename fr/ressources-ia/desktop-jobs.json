@@ -1,0 +1,252 @@
+{
+  "language": "fr-CA",
+  "starter": "Je produis ma déclaration de [année] dans [province]. Voici ce qui a changé dans ma famille ou mon travail : [détails].\nPars de https://everycanadiantaxbreak.com/fr/llms.txt pour trouver les crédits ou déductions que j’ai pu oublier.\nClasse les pistes par pertinence. Pour chacune, indique le fait qui permet de trancher et le reçu ou la ligne à ouvrir.",
+  "kit": "https://everycanadiantaxbreak.com/fr/ressources-ia/dossier-verification.zip",
+  "jobs": [
+    {
+      "id": "A1",
+      "title": "Installez ChatGPT et branchez votre dossier d’impôt",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/dossier-impots-confidentiel/",
+      "file": "document-register.csv",
+      "prompt": "Parcours records/ et ses sous-dossiers. Classe les fichiers par chemin relatif, année, émetteur et type. Repère les feuillets modifiés, les pages illisibles et les années sans déclaration transmise.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/document-register.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "A2",
+      "title": "Rassembler ses feuillets et ses avis de cotisation",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/reunir-documents-fiscaux/",
+      "file": "missing-documents.csv",
+      "prompt": "Dresse un inventaire par année et par émetteur. Associe employeurs, banques et écoles aux feuillets reçus. Distingue les pièces manquantes des versions remplacées. Rédige une demande par pièce manquante.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/missing-documents.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "A3",
+      "title": "Produire gratuitement après avoir vérifié ses feuillets",
+      "guide": "https://everycanadiantaxbreak.com/fr/impots-gratuits/#avec-ia",
+      "file": "import-review.csv",
+      "prompt": "Rapproche la liste du logiciel de l’émetteur, de l’année et des cases de chaque feuillet. Relève les saisies manuelles, les importations, les oublis et les versions remplacées.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/import-review.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "B1",
+      "title": "Vérifiez une ancienne déclaration à partir de votre dossier fiscal",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-anciennes-declarations/",
+      "file": "differences.csv",
+      "prompt": "Reconstitue les montants comparables dans ledger.csv avec l’en-tête et les étapes de la trousse. Sépare les années, les personnes et les lignes fédérales et québécoises. Additionne seulement les composantes de même nature. Lance la comparaison, puis consigne dans decisions.md la pièce, la page, la cause, la preuve manquante et la suite de chaque écart.\nPour un montant possiblement oublié, utilise shortlist puis get_entry. Si le répertoire ne couvre pas l’année, utilise les formulaires gouvernementaux archivés. Sans MCP, pars de https://everycanadiantaxbreak.com/fr/llms.txt.\nLance python3 audit.py compare depuis le dossier de la trousse pour produire output/differences.csv. Ne remplace pas les montants calculés à la main."
+    },
+    {
+      "id": "B2",
+      "title": "Repérez les erreurs avant de transmettre",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/avant-de-transmettre/",
+      "file": "before-filing.csv",
+      "prompt": "Compare le brouillon aux feuillets de l’année et à la déclaration transmise l’an dernier. Pour chaque ligne qui a changé, indique les deux montants, la pièce, la cause probable et l’écran ou le formulaire à ouvrir. Isole les variations déjà expliquées.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/before-filing.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "B3",
+      "title": "Qu’est-ce qui a changé sur votre avis de cotisation?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/lire-avis-de-cotisation/",
+      "file": "assessment-changes.csv",
+      "prompt": "Compare la déclaration au dernier avis pour les lignes où les deux donnent un montant. Cite la page de chaque explication. Distingue l’impôt établi d’un paiement ou d’un crédit au compte.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/assessment-changes.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "B4",
+      "title": "Préparez une réponse à une lettre d’examen de l’ARC",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/lettre-examen-arc/",
+      "file": "reply-draft.md",
+      "prompt": "Relève l’échéance, l’année, le montant examiné et les pièces exigées. Associe chaque demande à un fichier et à une page. Rédige une courte lettre avec un bordereau des pièces. Liste à part ce qui manque.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/reply-draft.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C1",
+      "title": "Classez transactions et reçus par dépense fiscale",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/classer-recus-et-depenses/",
+      "file": "receipt-register.csv",
+      "prompt": "Rapproche reçus et transactions par date, commerçant et montant. Sépare remboursements et part personnelle. Relève les paiements fractionnés, les débits sans reçu et les correspondances ambiguës.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/receipt-register.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C2",
+      "title": "Quel conjoint peut demander la dépense?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/repartir-depenses-familiales/",
+      "file": "household-claims.csv",
+      "prompt": "Répartis les reçus selon le payeur, le bénéficiaire, l’année, la personne admissible et le plafond commun. Compare les répartitions permises dans des brouillons distincts et inscris le solde total du ménage pour chacune.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/household-claims.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C3",
+      "title": "Vérifier le coût inscrit sur un T5008",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-cout-placements/",
+      "file": "investment-cost.csv",
+      "prompt": "Reconstitue le prix de base rajusté par bien identique pour les comptes imposables visés. Inscris unités, achats en dollars canadiens, produit, frais, rajustements et coût restant. Isole transferts, taux de change et transactions manquantes.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/investment-cost.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C4",
+      "title": "Préparez votre T2125 avec vos factures et dépôts",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/tableau-travail-autonome/",
+      "file": "business-income.csv",
+      "prompt": "Rapproche chaque facture des paiements et des relevés de plateforme. Sépare ventes brutes, taxes perçues, frais, remboursements et dépôts nets. Rapproche les dépôts du relevé bancaire. Distingue dépenses courantes et achats pouvant être des immobilisations.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/business-income.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C5",
+      "title": "Préparer les pièces d’un immeuble locatif",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/preparer-revenus-location/",
+      "file": "rental-income.csv",
+      "prompt": "Dresse un registre par immeuble. Associe les loyers aux mois, sépare capital et intérêts d’après les relevés du prêteur et réserve les améliorations pour examiner leur traitement fiscal.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/rental-income.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "C6",
+      "title": "Combien pouvez-vous encore verser dans un CELI, un REER ou un CELIAPP?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-droits-cotisation/",
+      "file": "account-room.csv",
+      "prompt": "Pars d’un solde initial daté pour chaque régime. Classe cotisations, transferts directs et retraits. Indique l’année d’effet, les droits restants et la source de chaque rajustement.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/account-room.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D1",
+      "title": "Une liste fiscale pour les nouveaux parents",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/naissance/#avec-ia",
+      "file": "family-benefits.md",
+      "prompt": "Lis les confirmations d’inscription et les pièces de frais de garde. Dresse deux listes : demandes de prestations et dates de confirmation, puis paiements avec payeur, fournisseur, période et état du reçu.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/family-benefits.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D2",
+      "title": "Quoi garder après l’achat d’une première propriété",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/premiere-propriete/#avec-ia",
+      "file": "home-purchase.csv",
+      "prompt": "Relève les dates d’achat et d’occupation, les parts, les opérations du CELIAPP et les retraits du RAP. Sépare les conditions de chaque programme et les plafonds à partager.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/home-purchase.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D3",
+      "title": "Que noter après son premier contrat à la pige?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/travail-autonome/#avec-ia",
+      "file": "invoice-payments.csv",
+      "prompt": "Associe les dépôts aux factures. Isole virements personnels, taxes de vente, frais de plateforme et comptes clients. Pour chaque dépôt non classé, précise la pièce à retrouver.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/invoice-payments.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D4",
+      "title": "Vérifier sa première année de revenus de retraite",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/65-ans/#avec-ia",
+      "file": "pension-income.csv",
+      "prompt": "Classe les paiements par régime, feuillet, case, bénéficiaire et retenue. Sépare prestations publiques et régimes d’employeur. Pour tout fractionnement proposé, indique la pièce et la règle de l’année.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/pension-income.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D5",
+      "title": "Préparer sa première déclaration au Canada",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/premiere-declaration/#avec-ia",
+      "file": "residency-timeline.csv",
+      "prompt": "Dresse une chronologie à partir des baux, des déménagements familiaux et des revenus. Ventile les revenus par période, pays et devise. Relève les chevauchements de résidence et les taux de change manquants.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/residency-timeline.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D6",
+      "title": "Où est passé votre montant inutilisé pour frais de scolarité?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/etudes/#avec-ia",
+      "file": "tuition-continuity.csv",
+      "prompt": "Rapproche solde reporté, frais de l’année, montant utilisé, transferts désignés et solde final. Sépare anciens montants et nouveaux frais, ainsi que les dossiers fédéral et provincial.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/tuition-continuity.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D7",
+      "title": "Rassemblez les pièces pour votre demande de CIPH avec le T2201",
+      "guide": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/#avec-ia",
+      "file": "disability-years.csv",
+      "prompt": "Lis la période approuvée et chaque avis. Dresse un tableau annuel avec bénéficiaire, montant déjà accordé, transfert et demande en cours. Repère la première année sans pièce justificative.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/disability-years.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "D8",
+      "title": "Quelles pièces conserver comme proche aidant?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides/changements-de-vie/proche-aidant/#avec-ia",
+      "file": "caregiver-support.csv",
+      "prompt": "Classe l’aide selon le proche, le bénéficiaire, l’année et le type de soutien. Consigne la résidence et les contributions partagées. Associe chaque condition fédérale ou provinciale à sa pièce justificative.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/caregiver-support.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "E1",
+      "title": "Vérifier les deux déclarations quand on habite au Québec",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/deux-declarations-quebec/",
+      "file": "quebec-crosswalk.csv",
+      "prompt": "Jumelle les feuillets par employeur et année. Sépare salaires, avantages et retenues fédéraux et québécois. Garde la case et la ligne pour chacun. Explique les écarts sans additionner les deux feuillets.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/quebec-crosswalk.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "F2",
+      "title": "Branchez ChatGPT ou Claude au répertoire fiscal canadien",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/consignes-dossier-impots/",
+      "file": "catalogue-sources.csv",
+      "prompt": "Appelle shortlist pour ma province, mon année et ma situation. Appelle get_entry pour chaque fiche pertinente et relève la source officielle, la période et la pièce à retrouver. Écris output/catalogue-sources.csv. Sans MCP local, pars de https://everycanadiantaxbreak.com/fr/llms.txt et des fichiers JSON publics."
+    },
+    {
+      "id": "F3",
+      "title": "Puis-je envoyer mon T4 ou mon avis de cotisation à ChatGPT ou à Claude?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/partager-t4-avec-chatgpt/",
+      "file": "sharing-plan.md",
+      "prompt": "Pars de ma description du travail. Liste les pièces ou champs nécessaires, les réglages applicables et les documents qui peuvent rester hors du dossier partagé.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/sharing-plan.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "F4",
+      "title": "Retrouvez la règle fiscale de l’année visée",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/erreurs-ia-impots/",
+      "file": "rule-sources.csv",
+      "prompt": "Pour chaque point en litige, ouvre la fiche du répertoire et le guide ou formulaire officiel de l’année. Note le passage, sa date d’effet, les pièces utiles et les questions d’interprétation.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/rule-sources.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "F5",
+      "title": "Faire ses impôts soi-même, au comptoir gratuit ou avec un pro?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/choisir-aide-impots/",
+      "file": "preparer-brief.md",
+      "prompt": "Prépare un mandat d’une page avec les années, questions en suspens, pièces prêtes, travaux demandés, honoraires à préciser et personne responsable du redressement.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/preparer-brief.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "F6",
+      "title": "Ce texto sur un remboursement vient-il de l’ARC?",
+      "guide": "https://everycanadiantaxbreak.com/fr/fraudes/#avec-ia",
+      "file": "message-check.md",
+      "prompt": "À partir du texte du message, relève l’expéditeur présumé, la demande, la date et le mode de paiement. N’ouvre pas ses liens. Distingue ce qui se vérifie dans le compte officiel ou au numéro publié.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/message-check.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "G1",
+      "title": "Tranches d’imposition de 2026 par province et territoire",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/tranches-imposition-canada/",
+      "file": "rate-bands.csv",
+      "prompt": "Répartis le revenu imposable entre les tranches fédérales et provinciales de 2026. Indique pour chaque tranche le revenu, le taux et le produit. Distingue l’impôt par tranche du solde final après crédits et retenues.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/rate-bands.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q1",
+      "title": "Avez-vous déjà déclaré ce reçu?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verification-dix-minutes/",
+      "file": "receipt-trace.csv",
+      "prompt": "Suis ce reçu depuis son fichier et sa page jusqu’à la feuille détaillée, au total de l’annexe et à la ligne déclarée. Si seul le total est disponible, indique la feuille à retrouver pour confirmer la correspondance.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/receipt-trace.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q2",
+      "title": "Remboursements fédéraux pour 2016 : échéance le 31 décembre 2026",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/date-limite-redressement-2016/",
+      "file": "refund-request.md",
+      "prompt": "À partir des formulaires archivés de 2016, relève la ligne, le montant corrigé, le motif et les pièces. Vérifie le délai fédéral et le mode de transmission. Rédige la demande et indique les démarches distinctes au Québec.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/refund-request.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q3",
+      "title": "Vérifier la déclaration produite par votre préparateur",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-declaration-preparateur/",
+      "file": "preparer-questions.md",
+      "prompt": "Rapproche les pièces remises des annexes transmises. Pour chaque point ouvert, rédige une question précise avec le montant, la pièce et la feuille ou l’explication manquante.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/preparer-questions.md. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q4",
+      "title": "Que peut-il manquer dans une déclaration préremplie de l’ARC?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/verifier-declaration-preremplie/",
+      "file": "prefill-gaps.csv",
+      "prompt": "Recense les champs remplis et rapproche reçus et changements familiaux du brouillon. Sépare données déjà importées, omissions documentées et points à confirmer.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/prefill-gaps.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q5",
+      "title": "Frais médicaux pour lunettes, soins dentaires et médicaments",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/recus-medicaux-lunettes-dentiste-pharmacie/",
+      "file": "medical-net.csv",
+      "prompt": "Associe chaque reçu au relevé d’assurance selon la date du service et la personne. Sépare montant payé, remboursement et solde net. Garde date du paiement, ordonnance requise et demandes antérieures pour comparer les périodes.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/medical-net.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q6",
+      "title": "Quels montants inutilisés puis-je encore demander?",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/montants-inutilises-a-reporter/",
+      "file": "carryforwards.csv",
+      "prompt": "Reconstitue le mouvement des soldes par type et année d’origine : ouverture, ajout, utilisation, échéance applicable et clôture. Rattache chaque chiffre à une pièce et signale les écarts fédéral-provincial.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/carryforwards.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    },
+    {
+      "id": "Q7",
+      "title": "Crédit d’impôt pour personnes handicapées approuvé? Vérifiez vos anciennes déclarations",
+      "guide": "https://everycanadiantaxbreak.com/fr/guides-impots-ia/credit-handicap-annees-passees/",
+      "file": "reassessment-status.csv",
+      "prompt": "Compare les années approuvées aux derniers avis du bénéficiaire et de toute personne admissible au transfert. Pour chacune, indique état, date de l’avis et prochaine démarche. Sépare demandes en cours et années sans demande.\n\nUtilise les pièces que j’ai rendues accessibles pour ce travail. Écris le résultat dans output/reassessment-status.csv. Pour chaque constat, indique le fichier et la page, la case ou la ligne qui le justifie. Laisse vides les montants inconnus."
+    }
+  ]
+}

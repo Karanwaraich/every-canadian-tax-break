@@ -1,0 +1,15 @@
+.on-costs { margin: 1.4rem 0; max-width: 70ch; scroll-margin-top: 6rem }
+.on-costs h2 { font-size: 1.3rem; line-height: 1.24; margin: 0 0 .55rem }
+.on-costs p { line-height: 1.5; margin: .6rem 0; overflow-wrap: anywhere }
+.on-cost-options { margin: 1rem 0; border-top: 2px solid var(--ink) }
+.on-cost-options details { border-bottom: 1px solid var(--line); margin: 0; padding: 0 }
+.on-cost-options summary { display: flex; align-items: center; gap: .65rem; padding: .7rem .2rem; min-height: 48px; list-style: none; cursor: pointer; font-weight: 650; line-height: 1.32 }
+.on-cost-options summary span { flex: 1; min-width: 0; overflow-wrap: anywhere }
+.on-cost-options summary b { font: 600 .95rem var(--mono); font-variant-numeric: tabular-nums }
+.on-cost-options summary::-webkit-details-marker { display: none }
+.on-cost-options summary::after { content: ''; width: .45rem; height: .45rem; margin: 0 .25rem .15rem; border-right: 2px solid var(--red); border-bottom: 2px solid var(--red); transform: rotate(45deg); flex: none }
+.on-cost-options details[open] summary::after { transform: rotate(225deg); margin-bottom: -.2rem }
+.on-cost-options summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px }
+.on-cost-options details p { margin: 0 .2rem .8rem }
+.on-cost-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem }
+.on-cost-links a { min-height: 44px; align-content: center; padding: .45rem 0; overflow-wrap: anywhere }

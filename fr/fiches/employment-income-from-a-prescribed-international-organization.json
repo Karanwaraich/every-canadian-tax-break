@@ -1,0 +1,92 @@
+{
+ "id": "employment-income-from-a-prescribed-international-organization",
+ "langue": "fr-CA",
+ "titre": "Revenu d’emploi auprès d’une organisation internationale visée par règlement",
+ "accroche": "Vous travaillez pour une organisation internationale désignée par les règles fiscales canadiennes.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Déduction",
+ "resume": "Les employés de certaines organisations internationales peuvent déduire le revenu net d’emploi admissible qu’ils ont déclaré au Canada.",
+ "pourQui": "Vous travaillez pour une organisation internationale désignée par les règles fiscales canadiennes. Le service de la paie peut confirmer si votre emploi est admissible.",
+ "valeur": "Vous pouvez déduire la rémunération admissible de votre revenu imposable au Canada. L’économie dépend de votre taux d’imposition.",
+ "demarches": [
+  "Demandez au service de la paie quelle partie de votre rémunération est admissible. Inscrivez tout votre revenu d’emploi dans le logiciel avant de demander la déduction.",
+  "Utilisez la section des organisations internationales désignées pour déduire la rémunération admissible."
+ ],
+ "exemple": "Nina vit en Ontario et gagne 80 000 $, dont 2 000 $ proviennent d’une organisation visée, après déduction des frais d’emploi. Son revenu imposable au Canada diminue de 2 000 $. À un taux de 30 %, elle économise 600 $.",
+ "aSurveiller": "Le seul fait de travailler pour un employeur étranger ou un organisme sans but lucratif ne suffit pas.",
+ "precautions": [
+  "Le seul fait de travailler pour un employeur étranger ou un organisme sans but lucratif ne suffit pas."
+ ],
+ "piecesAConserver": [
+  "Vos documents d’emploi et la preuve fournie par l’employeur concernant son statut."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-25600-deductions-supplementaires.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-110.html",
+  "https://lois-laws.justice.gc.ca/fra/reglements/C.R.C.%2C_ch._945/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/employment-income-from-a-prescribed-international-organization/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/employment-income-from-a-prescribed-international-organization/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/employment-income-from-a-prescribed-international-organization.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/employment-income-from-a-prescribed-international-organization.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deduction"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Pour 2026, le sous-alinéa 110(1)f)(iii) et le paragraphe 8900(1) du Règlement de l’impôt sur le revenu visent l’ONU et certains de ses organismes spécialisés. Vérifiez si votre employeur figure sur cette liste prévue par la loi.",
+ "admissibiliteDetaillee": "Votre employeur doit être une organisation visée par règlement, comme l’Organisation des Nations Unies. Demandez-lui de confirmer son statut. Travailler à l’étranger ou pour un organisme international sans but lucratif ne suffit pas.",
+ "modeDeDemande": "Pour 2025, déclarez le revenu d’emploi, soustrayez les dépenses d’emploi connexes déjà demandées et indiquez le montant net à la ligne 25600. Si vous inscrivez plusieurs déductions à cette ligne dans une déclaration papier, joignez une explication.",
+ "baseDeCalcul": "Prenez le salaire de cet emploi et soustrayez-en les dépenses liées à cet emploi que vous avez déjà déduites.",
+ "lignesDeDeclaration": [
+  "25600"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, sous-al. 110(1)(f)(iii)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-25600-deductions-supplementaires.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-110.html",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://lois-laws.justice.gc.ca/fra/reglements/C.R.C.%2C_ch._945/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-employment-amount",
+   "titre": "Montant canadien pour emploi",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-employment-amount/"
+  },
+  {
+   "id": "federal-foreign-tax-credit",
+   "titre": "Crédit fédéral pour impôt étranger",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit/"
+  }
+ ]
+}

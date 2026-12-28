@@ -1,0 +1,96 @@
+{
+ "id": "apprenticeship-job-creation-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour la création d’emplois d’apprentis",
+ "accroche": "Vous avez embauché un apprenti dans un métier désigné Sceau rouge.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Entreprise",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "L’employeur peut demander 10 % du salaire admissible, jusqu’à concurrence de 2 000 $ par apprenti admissible par année.",
+ "pourQui": "Vous avez embauché un apprenti dans un métier désigné Sceau rouge. Le crédit vise les deux premières années d’un contrat d’apprentissage enregistré admissible.",
+ "valeur": "Le crédit peut réduire votre impôt de 10 % du salaire de chaque apprenti admissible, jusqu’à 2 000 $ par apprenti par année.",
+ "demarches": [
+  "Vérifiez le métier et la date de début du contrat.",
+  "Entrez la rémunération de l’apprenti à la rubrique du crédit pour la création d’emplois d’apprentis."
+ ],
+ "exemple": "Lena exploite une entreprise en Alberta et a un revenu imposable de 85 000 $. Elle verse 15 000 $ à un apprenti inscrit en première année. Le contrat est admissible et Lena doit assez d’impôt fédéral pour utiliser tout le crédit de 1 500 $.",
+ "aSurveiller": "Vérifiez la date de début de l’apprentissage. Le crédit vise seulement les deux premières années du contrat.",
+ "precautions": [
+  "Vérifiez la date de début de l’apprentissage. Le crédit vise seulement les deux premières années du contrat."
+ ],
+ "piecesAConserver": [
+  "La preuve d’inscription de l’apprenti et le registre des salaires versés."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-41200-credit-impot-a-investissement/credit-impot-creation-emplois-apprentis.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-127.html",
+  "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=77"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/apprenticeship-job-creation-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/apprenticeship-job-creation-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/apprenticeship-job-creation-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/apprenticeship-job-creation-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "business",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Calculez les deux premières années d’apprentissage à partir du contrat enregistré. Retenez le salaire payable pour un emploi admissible au cours de l’année d’imposition de l’employeur. Un crédit ordinaire inutilisé peut généralement être reporté aux trois années précédentes ou aux vingt années suivantes. Conservez la preuve d’inscription signée et distinguez le salaire admissible du salaire versé après cette période.",
+ "admissibiliteDetaillee": "L’employé doit être dans les deux premières années d’un contrat d’apprentissage enregistré dans un métier visé par règlement, notamment un métier désigné Sceau rouge. Les employeurs liés se partagent le plafond.",
+ "modeDeDemande": "Les particuliers utilisent le formulaire T2038(IND) et la ligne 41200. Les sociétés utilisent l’annexe 31 de la T2. Conservez les preuves d’inscription et les registres de paie.",
+ "baseDeCalcul": "Multipliez les salaires admissibles par 10 %. Le plafond annuel est de 2 000 $ par apprenti.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 2000
+ },
+ "lignesDeDeclaration": [
+  "41200"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 127 (crédit d’impôt à l’investissement)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-41200-credit-impot-a-investissement/credit-impot-creation-emplois-apprentis.html",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-127.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf#page=77",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "wages-paid-to-a-family-member",
+   "titre": "Salaire versé à un membre de la famille",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/wages-paid-to-a-family-member/"
+  },
+  {
+   "id": "scientific-research-and-experimental-development-incentives",
+   "titre": "Encouragements fiscaux pour la recherche scientifique et le développement expérimental",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives/"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "p-e-i-transfer-tax-exemption-for-first-time-buyers",
+ "langue": "fr-CA",
+ "titre": "Exemption des droits de mutation immobilière de l’Île-du-Prince-Édouard pour une première habitation",
+ "accroche": "Vous avez au moins 18 ans, êtes citoyen canadien ou résident permanent et achetez votre première résidence principale.",
+ "provinceOuTerritoire": "Île-du-Prince-Édouard",
+ "periode": "Transferts de propriété en 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Exonération",
+ "resume": "Un acheteur admissible d’une première habitation peut être exonéré des droits provinciaux de cession immobilière lors de l’enregistrement de l’acte. Certains nouveaux résidents peuvent demander un remboursement plus tard.",
+ "pourQui": "Vous avez au moins 18 ans, êtes citoyen canadien ou résident permanent et achetez votre première résidence principale. Votre parcours de propriétaire compte. Vous devez aussi satisfaire au critère de l’Île-du-Prince-Édouard relatif à la résidence ou à la production de déclarations.",
+ "valeur": "Vous pouvez économiser les droits de mutation habituels de 1 % sur un achat admissible.",
+ "demarches": [
+  "Remplissez la déclaration sous serment pour premier acheteur lors de l’enregistrement de l’acte.",
+  "Occupez la propriété comme résidence principale pendant au moins 183 jours consécutifs après l’enregistrement."
+ ],
+ "exemple": "Ben gagne 50 000 $ à l’Île-du-Prince-Édouard. Sa première maison coûte 300 000 $ et a la même valeur au rôle d’évaluation. Une exemption complète lui fait économiser 3 000 $.",
+ "aSurveiller": "Si seul le critère de résidence antérieure vous prive de l’exemption, vérifiez si vous pouvez demander un remboursement plus tard.",
+ "precautions": [
+  "Si seul le critère de résidence antérieure vous prive de l’exemption, vérifiez si vous pouvez demander un remboursement plus tard."
+ ],
+ "piecesAConserver": [
+  "Votre déclaration sous serment à titre d’acheteur, l’enregistrement de l’acte et la preuve d’occupation."
+ ],
+ "sources": [
+  "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption",
+  "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+  "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-rate"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-transfer-tax-exemption-for-first-time-buyers/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-transfer-tax-exemption-for-first-time-buyers/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-transfer-tax-exemption-for-first-time-buyers.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/p-e-i-transfer-tax-exemption-for-first-time-buyers.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "tax-free"
+ ],
+ "topicId": "housing",
+ "periodId": "transaction-year-2026",
+ "quandAgir": "Demandez l’exemption à l’enregistrement de l’acte. Pour la conserver, occupez la propriété comme résidence principale pendant au moins 183 jours consécutifs après l’enregistrement. Si la seule condition non remplie concernait la résidence antérieure à l’Île-du-Prince-Édouard ou la production de déclarations dans la province, payez les droits à l’enregistrement et demandez leur remboursement après la période d’occupation requise.",
+ "admissibiliteDetaillee": "En général, vous devez avoir au moins 18 ans, être citoyen canadien ou résident permanent, n’avoir jamais détenu de droit enregistré sur une propriété qui était votre résidence principale et n’avoir jamais utilisé l’exemption. La province exige six mois de résidence ou la production de déclarations fiscales pour deux des six années visées.",
+ "modeDeDemande": "Déposez avec l’acte une déclaration sous serment d’acheteur d’une première habitation. Après l’enregistrement, occupez-la comme résidence principale au moins 183 jours consécutifs. Si votre résidence antérieure était la seule condition manquante, un remboursement peut devenir possible après la période d’occupation requise.",
+ "baseDeCalcul": "Les droits ordinaires sont calculés sur le plus élevé du prix payé et de la valeur d’évaluation. Retenez uniquement la part visée par votre exonération.",
+ "dispositionApplicable": "Prince Edward Island Real Property Transfer Tax Act, art. 5",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 3000,
+  "frequence": "unique",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, un acheteur admissible d’une première habitation épargne 3 000 $ sur une habitation dont le prix d’achat et la valeur évaluée sont de 300 000 $. L’exemple suppose que la totalité du transfert est admissible. Le taux ordinaire est de 1 % du montant le plus élevé entre ces deux valeurs.",
+  "periode": "2026",
+  "source": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-rate"
+ },
+ "exempleChiffre": {
+  "montant": 3000,
+  "unite": "Réduction des droits de mutation",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "En 2026, un acheteur admissible d’une première habitation épargne 3 000 $ sur une habitation dont le prix d’achat et la valeur évaluée sont de 300 000 $. L’exemple suppose que la totalité du transfert est admissible. Le taux ordinaire est de 1 % du montant le plus élevé entre ces deux valeurs.",
+  "source": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-rate"
+ },
+ "references": [
+  {
+   "url": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-rate",
+   "usage": [
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "first-home-savings-account-fhsa",
+   "titre": "Compte d’épargne libre d’impôt pour l’achat d’une première propriété (CELIAPP)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa/"
+  }
+ ]
+}

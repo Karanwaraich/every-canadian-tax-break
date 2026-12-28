@@ -1,0 +1,235 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-07",
+  "language": "en-CA",
+  "prompts": [
+    {
+      "id": "A1",
+      "title": "Install ChatGPT Desktop and connect your tax folder",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/private-tax-workspace/",
+      "prompt": "Return my sample as a table with year, province, slip, box and value. Leave missing fields blank. Ask which box I want to check next.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "A2",
+      "title": "Get the slips and notices you’ll need",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/collect-tax-records/",
+      "prompt": "Turn this list into a document index. Use one row per issuer, year and document type. Flag amendments and missing items. Do not add the original and its replacement.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "A3",
+      "title": "File for free after checking your slips",
+      "guide": "https://everycanadiantaxbreak.com/file-for-free/#with-ai",
+      "prompt": "Compare my list of expected slips with the imported list. Match by issuer, year and slip type. Return missing, duplicated and amended items. I will make any changes in my software.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "B1",
+      "title": "Audit a past Canadian tax return from your desktop",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-past-tax-returns/",
+      "prompt": "Make a review worksheet for [year] in [province]. For each candidate show what was filed, what was assessed, the receipt or slip, the exact rule for that year, why it could fail, and what I must check. Separate already claimed, missing proof and ready for my review. Never add a claim just because a return line is blank.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "B2",
+      "title": "Catch errors before you file",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/before-you-file/",
+      "prompt": "Compare these redacted draft totals to my slip list and last year’s totals. Show each unexplained difference and which document I should open. Flag a missing slip even if the dollar difference is small.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "B3",
+      "title": "What changed on your notice of assessment?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/read-notice-of-assessment/",
+      "prompt": "Explain this anonymous excerpt in everyday language. Separate what the agency changed, the reason actually stated, and what the notice does not explain. List records to check. Do not guess my deadline.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "B4",
+      "title": "Draft a reply to a CRA review letter",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/cra-review-letter/",
+      "prompt": "From this summary of a verified letter, draft a short cover note listing the requested documents and the attachments I actually have. Use placeholders for the file number and date. Never say a document is enclosed if it is missing.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C1",
+      "title": "Sort bank transactions and receipts into tax expenses",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/receipts-to-expense-ledger/",
+      "prompt": "Build a receipt index with date, category, person, gross paid, reimbursement, net amount and evidence ID. Give unmatched rows their own list. Flag likely duplicates without deleting them.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C2",
+      "title": "Which partner can claim the expense?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/who-claims-family-expenses/",
+      "prompt": "Make a table by expense with who paid, eligible claimant, whether we have a choice, duplicate risk and the official rule to check. Do not recommend moving an amount unless the rule permits it.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C3",
+      "title": "Check the cost behind a T5008 slip",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-investment-costs/",
+      "prompt": "Reconcile units and proceeds to each slip. Show the source of every cost. Flag blank box 20, currency, transfers, missing purchases and possible superficial losses. Never infer cost from proceeds.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C4",
+      "title": "Build your T2125 from invoices and bank deposits",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/self-employed-tax-workbook/",
+      "prompt": "Produce an invoice-to-deposit reconciliation and a separate expense list. Flag mixed use, capital items, missing receipts and possible sales-tax registration. Show the quarter totals used. Do not decide registration dates without the applicable official rule.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C5",
+      "title": "Prepare the records for a rental property",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/rental-property-records/",
+      "prompt": "Make a T776 preparation sheet by property. Separate rent, interest, principal, current expenses, possible capital items and personal use. Flag anything that needs a lease, invoice or allocation.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "C6",
+      "title": "How much room is left in your TFSA, RRSP or FHSA?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-contribution-room/",
+      "prompt": "Prepare separate reconciliations for TFSA, RRSP and FHSA. Preserve the exact opening label and date. Flag transfers, missing dates and withdrawals whose room returns next year. Do not authorize any deposit.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D1",
+      "title": "A tax checklist for new parents",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/had-a-baby/#with-ai",
+      "prompt": "Make two lists for my new family, one for benefits to apply for and one for expenses to check when filing. Tell me what evidence would show we already applied.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D2",
+      "title": "What to keep after buying your first home",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/bought-a-first-home/#with-ai",
+      "prompt": "Build one row per first-home program with its own ownership test, dates, who may claim and the document I should check. Keep withdrawals separate from tax credits.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D3",
+      "title": "What to record after your first freelance job",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/started-freelancing/#with-ai",
+      "prompt": "Turn these anonymous invoice and payment notes into a starter ledger. Show unmatched deposits, unpaid invoices and questions about platform fees. Leave personal transfers out of the sales total once confirmed.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D4",
+      "title": "Check your first year of retirement income",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/turning-65/#with-ai",
+      "prompt": "Make a pension-slip inventory with payer type, amount, withheld tax and whether the official splitting rules need a closer look. Never mark an amount eligible based only on my age.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D5",
+      "title": "Prepare for your first Canadian return",
+      "guide": "https://everycanadiantaxbreak.com/guides/first-tax-return-in-canada/#with-ai",
+      "prompt": "Organize these anonymous facts into a timeline and income table. Separate facts from assumptions. List the residency questions I need a qualified person to resolve. Do not choose a residency date for me.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D6",
+      "title": "Where did your unused tuition amount go?",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/starting-university/#with-ai",
+      "prompt": "Reconcile opening unused tuition, new eligible tuition, amount used, current-year transfer and closing balance. Flag any suggested transfer from a prior year.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D7",
+      "title": "Prepare the records for your T2201 disability tax credit application",
+      "guide": "https://everycanadiantaxbreak.com/breaks/disability-tax-credit/#with-ai",
+      "prompt": "Make an administrative checklist for a T2201 application, with separate tasks for me, the medical practitioner and the CRA. Do not request diagnoses or medical records.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "D8",
+      "title": "What should a caregiver keep for tax time?",
+      "guide": "https://everycanadiantaxbreak.com/guides/life-events/caring-for-a-parent/#with-ai",
+      "prompt": "Make a list of facts needed for the federal and provincial caregiver measures. Separate the two programs, indicate which facts we already have, and flag possible overlap between caregivers.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "E1",
+      "title": "Check both returns when you file in Quebec",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/quebec-two-tax-returns/",
+      "prompt": "Build a federal and Quebec reconciliation. Show document, box, agency, destination on the return and unexplained difference. Leave amounts separate where rules differ. Give me two submission checkboxes.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "F2",
+      "title": "Connect ChatGPT or Claude to the Canadian tax catalogue",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/tax-workspace-instructions/",
+      "prompt": "Read the attached project instructions. Tell me which files you are allowed to use and when you must stop. Test your answer on a fictional receipt with no tax year.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "F3",
+      "title": "Should I upload my T4 or notice of assessment to ChatGPT or Claude?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/upload-t4-to-chatgpt/",
+      "prompt": "I want to understand [slip and box] for [year, province]. Explain what it represents, what other box I should compare, and which official slip guide explains it. Do not ask me to upload the slip.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "F4",
+      "title": "Find the tax rule for the year you filed",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/common-ai-tax-errors/",
+      "prompt": "Try to disprove each suggestion in this anonymous list. Give the source year, the strongest reason it may fail and the evidence that would settle it. Say unknown when there is no verified source.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "F5",
+      "title": "Do it yourself, visit a free clinic or hire tax help?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/choose-tax-help/",
+      "prompt": "Help me prepare three questions for a tax preparer about scope, fees and follow-up. Here are my broad circumstances without amounts or identifiers. Do not predict my refund.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "F6",
+      "title": "Is that CRA refund text real?",
+      "guide": "https://everycanadiantaxbreak.com/cra-scams/#with-ai",
+      "prompt": "Here is a paraphrase of a message. Identify any warning signs and give me an independent way to check whether the agency actually contacted me. Do not open links or declare the message genuine.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "G1",
+      "title": "Canadian tax brackets for 2026, by province and territory",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/canadian-tax-brackets/",
+      "prompt": "Use only the official bracket tables for [tax year] and [province or territory]. Split my hypothetical change in taxable income at every cutoff it crosses. Show the arithmetic and list what this estimate excludes.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q1",
+      "title": "Did that receipt make it onto your tax return?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/ten-minute-tax-check/",
+      "prompt": "I am checking one [receipt or slip type] for [year] in [province]. Without seeing my documents, tell me which schedule or slip box to open, what would prove it was already counted, and what could mean I owe more. Give the official link for that year.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q2",
+      "title": "Federal refunds for 2016 close December 31, 2026",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/2016-tax-adjustment-deadline/",
+      "prompt": "Help me organize a possible federal 2016 adjustment. Tell me which original records and 2016 rules I must check. Separate evidence, unresolved facts and the official submission route. Do not promise relief.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q3",
+      "title": "Check the return your tax preparer filed",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-prepared-return/",
+      "prompt": "Draft a courteous request for my complete filed return and the schedule showing [item]. Ask whether it was used, transferred or carried forward. Use placeholders for the year and recipient. Do not include personal identifiers.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q4",
+      "title": "What can a pre-filled CRA return miss?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/check-cra-prefilled-return/",
+      "prompt": "From my anonymous list, separate items an agency may already hold from receipts or facts I must check myself. Never assume an item was imported or that I received an invitation.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q5",
+      "title": "Medical expenses for glasses, dental work and prescriptions",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/medical-receipts-glasses-dental-pharmacy/",
+      "prompt": "Classify these anonymous receipt items under the federal medical expense guide for [year]. Give the specific condition, any prescription requirement, reimbursement and unresolved proof. Never request my diagnosis.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q6",
+      "title": "Which unused tax amounts can I still claim?",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/unused-carryforward-amounts/",
+      "prompt": "Build a carryforward ledger. For each row include originating year, last eligible claim year if any, opening amount, used or transferred, closing amount, evidence and return line. Label amounts absent from CRA records as needing my own documentation.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "Q7",
+      "title": "Approved for the disability tax credit? Check past returns",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/disability-credit-past-years/",
+      "prompt": "Make a year-by-year checklist from anonymous approval years and amounts assessed. Flag automatic adjustments already made, possible unused transfers, years needing proof and the applicable request window. Do not ask for medical details.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "history",
+      "title": "Build a return history",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-past-tax-returns/",
+      "prompt": "Make one row per year, slip or schedule, line, amount reported, amount assessed and source. Mark blank, zero and unreadable separately. Do not interpret yet.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "compare",
+      "title": "Compare two years",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-past-tax-returns/",
+      "prompt": "Compare the anonymous tables for two years. Identify changed lines, new slips and unused amounts. Separate changes explained by a life event from those that need a record. Check for omitted income and overstated expenses as well as missed claims.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    },
+    {
+      "id": "challenge",
+      "title": "Challenge a claim",
+      "guide": "https://everycanadiantaxbreak.com/ai-tax-guides/review-past-tax-returns/",
+      "prompt": "For each candidate give the strongest reason to reject it, the exact official rule for that year, the evidence needed and the next decision. Mark already claimed, unsupported, possible increase in tax or ready for my review.\n\nUse Canadian tax rules for [year] in [province or territory]. Use only anonymous facts I choose to share. Do not request originals, identifiers, credentials or access to accounts. Do not sign in, send or file anything. For tax rules cite the exact official source and applicable year. Flag missing evidence, double counting and changes that might increase tax. I will check the originals and decide."
+    }
+  ]
+}

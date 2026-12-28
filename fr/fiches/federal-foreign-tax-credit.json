@@ -1,0 +1,106 @@
+{
+ "id": "federal-foreign-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit fédéral pour impôt étranger",
+ "accroche": "Vous déclarez au Canada un revenu étranger sur lequel vous avez payé un impôt étranger admissible.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Épargne et placements",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les impôts étrangers admissibles sur un revenu de source étrangère peuvent réduire l’impôt fédéral canadien sur ce même revenu. Le crédit peut être inférieur à l’impôt étranger retenu.",
+ "pourQui": "Vous déclarez au Canada un revenu étranger sur lequel vous avez payé un impôt étranger admissible.",
+ "valeur": "Le crédit peut réduire l’impôt fédéral canadien sur un revenu étranger. On retient généralement le moindre de l’impôt étranger admissible et de l’impôt canadien sur ce revenu.",
+ "demarches": [
+  "Inscrivez le revenu et l’impôt étranger en dollars canadiens dans votre logiciel.",
+  "Remplissez la section du crédit pour impôt étranger séparément pour chaque pays."
+ ],
+ "exemple": "Sofia gagne 60 000 $ en Nouvelle-Écosse. Elle a payé 300 $ d’impôt étranger admissible. Si son plafond fédéral canadien est de 220 $, son crédit fédéral est de 220 $.",
+ "aSurveiller": "L’impôt étranger retenu peut dépasser le montant que vous avez le droit de demander.",
+ "precautions": [
+  "L’impôt étranger retenu peut dépasser le montant que vous avez le droit de demander."
+ ],
+ "piecesAConserver": [
+  "Les feuillets fiscaux étrangers ou l’avis de cotisation étranger, les preuves de paiement et les taux de change."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-40500-credit-federal-impot-etranger.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-126.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2209.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-2-foreign-tax-credits-deductions/income-tax-folio-s5-f2-c1-foreign-tax-credit.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/federal-foreign-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "savings-and-investing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Demandez le crédit dans la déclaration canadienne de l’année où vous inscrivez le revenu étranger correspondant. La plupart des particuliers produisent leur déclaration de 2026 au plus tard le 30 avril 2027.",
+ "admissibiliteDetaillee": "En général, vous résidiez au Canada pendant l’année, avez déclaré ce revenu dans votre déclaration canadienne et avez payé un impôt étranger admissible. Les plafonds et exonérations des conventions fiscales peuvent s’appliquer.",
+ "modeDeDemande": "Convertissez les sommes en dollars canadiens et remplissez le formulaire T2209. La limite est généralement calculée pays par pays. Inscrivez le résultat à la ligne 40500.",
+ "baseDeCalcul": "La limite du crédit fédéral se calcule généralement pour chaque pays. Une convention fiscale peut plafonner l’impôt étranger admissible.",
+ "lignesDeDeclaration": [
+  "40500"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 126",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-40500-credit-federal-impot-etranger.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-126.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2209.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-2-foreign-tax-credits-deductions/income-tax-folio-s5-f2-c1-foreign-tax-credit.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-dividend-tax-credit",
+   "titre": "Crédit d’impôt fédéral pour dividendes",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-dividend-tax-credit/"
+  },
+  {
+   "id": "investment-interest-and-management-fees",
+   "titre": "Intérêts et frais de gestion liés aux placements",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/investment-interest-and-management-fees/"
+  }
+ ]
+}

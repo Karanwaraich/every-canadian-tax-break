@@ -1,0 +1,19 @@
+#savings-help{max-width:44rem;margin:1.35rem 0 2rem;line-height:1.5}
+#savings-help h2{font-size:clamp(1.35rem,3vw,1.7rem);line-height:1.2;letter-spacing:-.025em}
+#savings-help p{margin:.6rem 0}
+#savings-help [hidden]{display:none!important}
+#savings-help .savings-example{padding:.25rem 0 .25rem 1rem;border-left:3px solid var(--line)}
+#savings-worksheet{border-block:1px solid var(--line);margin:1rem 0}
+#savings-help summary{padding:.8rem 0;cursor:pointer;font-weight:650}
+#savings-help .savings-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.85rem;align-items:end}
+#savings-help label{display:grid;gap:.3rem;font-weight:600;font-size:.94rem;min-width:0}
+#savings-help input{font:400 1rem var(--sans);background:white;color:var(--ink);padding:.55rem .7rem;min-width:0;width:100%;box-sizing:border-box;border:1px solid #75776d;border-radius:.35rem}
+#savings-help [aria-invalid=true]{outline:2px solid var(--red)}
+#savings-error{color:var(--red)}
+#savings-help .savings-buttons{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+#savings-help button{font:600 .94rem var(--sans);min-height:44px;cursor:pointer}
+#savings-help button[type=reset]{border:0;background:none;text-decoration:underline;color:inherit}
+#savings-result{margin-bottom:1.2rem}
+#savings-result dl{margin:.6rem 0}
+#savings-result dl div{display:flex;flex-wrap:wrap;gap:.2rem 1rem;padding:.45rem 0;border-bottom:1px solid var(--line)}
+#savings-result dd{margin:0 0 0 auto;font-weight:700;font-variant-numeric:tabular-nums}

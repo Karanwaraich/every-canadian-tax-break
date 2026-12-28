@@ -1,0 +1,14 @@
+.qc-guide .qc-table{width:100%;border-collapse:collapse;text-align:left;font-size:.96rem;line-height:1.4}
+.qc-guide .qc-table th,.qc-guide .qc-table td{padding:.7rem .45rem;border-bottom:1px solid #d6dcd6;vertical-align:top}
+.qc-guide .qc-table thead{background:#edf2ec}
+.qc-guide .qc-table tbody th{font-weight:600}
+.qc-guide .qc-card{padding:1.4rem 0 .9rem;border-bottom:1px solid #d6dcd6}
+.qc-guide .qc-card h2{margin:0 0 .25rem;scroll-margin-top:6rem}
+.qc-guide .qc-fr{margin:.15rem 0 1rem;color:#425348;font-style:italic}
+.qc-guide .qc-columns{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.qc-guide .qc-columns h3{font-size:.92rem;margin:.3rem 0;color:#324c3a}
+.qc-guide .qc-columns p{margin:.4rem 0}
+.qc-guide .qc-check,.qc-guide .qc-example{padding:.65rem .9rem;background:#f0f4ef;border-left:3px solid #406348;margin:.7rem 0}
+.qc-guide .qc-sources{font-size:.87rem;margin:.8rem 0}
+@media(max-width:570px){.qc-guide .qc-columns{grid-template-columns:1fr;gap:.4rem}.qc-guide .qc-table{font-size:.86rem}.qc-guide .qc-table th,.qc-guide .qc-table td{padding:.55rem .3rem;overflow-wrap:anywhere}}
+@media print{.qc-guide .qc-card{break-inside:avoid}.qc-guide .qc-columns{display:block}.qc-guide .qc-sources{font-size:9pt}}

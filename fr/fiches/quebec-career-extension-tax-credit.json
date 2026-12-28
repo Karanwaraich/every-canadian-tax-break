@@ -1,0 +1,105 @@
+{
+ "id": "quebec-career-extension-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour prolongation de carrière",
+ "accroche": "Vous travaillez après 65 ans? Une partie de votre revenu de travail peut réduire votre impôt.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Le revenu de travail gagné après 65 ans peut réduire votre impôt du Québec. En 2026, les premiers 7 655 $ de revenu de travail admissible sont exclus du calcul.",
+ "pourQui": "Vous résidiez au Québec à la fin de 2026 et aviez au moins 65 ans. Pour l’année de vos 65 ans, seuls les revenus de travail admissibles gagnés à partir de votre anniversaire comptent. Ils doivent dépasser 7 655 $.",
+ "valeur": "Jusqu’à environ 1 790 $ de moins sur votre impôt du Québec en 2026. Le crédit baisse lorsque votre revenu net dépasse 57 660 $.",
+ "demarches": [
+  "Dans votre déclaration du Québec, entrez votre revenu de travail dans la rubrique de prolongation de carrière.",
+  "Si vous avez eu 65 ans pendant l’année, séparez les gains reçus pour du travail effectué avant et après votre anniversaire."
+ ],
+ "exemple": "Luc gagne 48 000 $ au Québec en 2026. Son revenu de travail admissible après 65 ans est de 12 655 $. Une fois le seuil de 7 655 $ soustrait, il reste 5 000 $. À 14 %, le crédit lui fait économiser 700 $ s’il a assez d’impôt à payer.",
+ "aSurveiller": "Le revenu de pension seul ne donne pas droit à ce crédit.",
+ "precautions": [
+  "Le revenu de pension seul ne donne pas droit à ce crédit."
+ ],
+ "piecesAConserver": [
+  "Vos relevés de paie et les dates travaillées si vous avez eu 65 ans cette année."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-prolongation-de-carriere/",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credit-for-career-extension/",
+  "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110903.asp",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+  "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf#page=14"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-career-extension-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-career-extension-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-career-extension-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-career-extension-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "Vous devez résider au Québec et avoir au moins 65 ans à la fin de l’année. Le revenu de travail admissible au-delà de l’exclusion annuelle entre dans le calcul. En 2026, la réduction du crédit commence à un revenu net de 57 660 $.",
+ "modeDeDemande": "Remplissez le formulaire TP-752.PC et inscrivez le résultat à la ligne 391 de la déclaration du Québec. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "Retenez 14 % des premiers 12 755 $ de revenu de travail dépassant 7 655 $. Soustrayez 7 $ par tranche de 100 $ de revenu net qui dépasse 57 660 $.",
+ "lignesDeDeclaration": [
+  "391"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 752.0.10.0.3",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-prolongation-de-carriere/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credit-for-career-extension/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110903.asp",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_RegimeImpot2026.pdf#page=14",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "age-amount-for-people-65-and-older",
+   "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/"
+  },
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  }
+ ]
+}

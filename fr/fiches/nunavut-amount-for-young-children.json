@@ -1,0 +1,112 @@
+{
+ "id": "nunavut-amount-for-young-children",
+ "langue": "fr-CA",
+ "titre": "Montant du Nunavut pour jeunes enfants",
+ "accroche": "Vous habitiez au Nunavut à la fin de l’année.",
+ "provinceOuTerritoire": "Nunavut",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Un enfant admissible de moins de 6 ans peut réduire votre impôt du Nunavut d’au plus 48 $.",
+ "pourQui": "Vous habitiez au Nunavut à la fin de l’année. L’enfant avait moins de six ans à un moment de l’année et habitait habituellement avec vous à la fin de l’année.",
+ "valeur": "Jusqu’à 48 $ de moins en impôt du Nunavut pour chaque enfant admissible.",
+ "demarches": [
+  "Inscrivez l’enfant dans votre déclaration et vérifiez le montant territorial pour jeunes enfants. Si les deux conjoints sont admissibles, celui qui a le revenu le moins élevé le demande en premier."
+ ],
+ "exemple": "Mira gagne 55 000 $ au Nunavut. Son enfant de quatre ans est admissible et Mira doit au moins 48 $ d’impôt territorial. Le crédit réduit son impôt de 48 $.",
+ "aSurveiller": "Vérifiez lequel des conjoints peut demander le montant. Les deux ne peuvent pas demander le plein montant pour le même enfant.",
+ "precautions": [
+  "Vérifiez lequel des conjoints peut demander le montant. Les deux ne peuvent pas demander le plein montant pour le même enfant."
+ ],
+ "piecesAConserver": [
+  "Date de naissance de l’enfant, temps passé sous votre garde et revenu de votre ménage."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nunavut/5014-pc.html",
+  "https://www.gov.nu.ca/sites/default/files/documents/2021-10/income_tax_act-eng.pdf#page=30",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/retenues-paie/t4032-tables-retenues-paie/t4032nu-jan/t4032nu-janvier-information-generale.html",
+  "https://www.gov.nu.ca/en/taxation-and-insurance/income-tax",
+  "https://assembly.nu.ca/bills-and-legislation",
+  "https://assembly.nu.ca/sites/default/files/Hansard_20080528.pdf#page=47"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-amount-for-young-children/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-amount-for-young-children/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-amount-for-young-children.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/nunavut-amount-for-young-children.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "La loi prévoit un montant fixe de 1 200 $ par enfant admissible. Au taux du Nunavut de 4 % en 2026, l’économie d’impôt territorial peut atteindre 48 $ par enfant.",
+ "admissibiliteDetaillee": "Vous devez résider au Nunavut en fin d’année. L’enfant doit avoir eu moins de six ans à un moment de l’année et habiter normalement avec vous à la fin de l’année. L’allocation spéciale pour enfants placés ou une demande de montant pour personne à charge admissible pour cet enfant peut empêcher la demande.",
+ "modeDeDemande": "Inscrivez l’enfant dans votre logiciel d’impôt et vérifiez le montant du Nunavut pour jeunes enfants. Si les deux conjoints sont admissibles, celui dont le revenu net est le moins élevé fait la demande en premier. Utilisez le NU428 et vérifiez l’annexe NU(S2) pour un montant inutilisé. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "precisionLegislative": "L’article 2.211 fixe le montant à 1 200 $ à partir de 2007. Il ne fait pas partie des montants indexés énumérés à l’article 2.13. L’ARC confirme le taux du territoire pour 2026. La modification de 2026 porte sur la prestation mensuelle distincte pour enfants.",
+ "exceptionADistinguer": "Le montant de 1 200 $ par enfant sert à calculer le crédit. Vous ne pouvez pas demander à la fois ce crédit et le montant du Nunavut pour personne à charge admissible pour le même enfant.",
+ "baseDeCalcul": "Le montant de base est de 1 200 $ par enfant admissible. Multipliez-le par le taux territorial de 4 %. Il faut avoir de l’impôt à payer au Nunavut pour en profiter.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu (Nunavut), art. 2.211",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nunavut/5014-pc.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.gov.nu.ca/sites/default/files/documents/2021-10/income_tax_act-eng.pdf#page=30",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/retenues-paie/t4032-tables-retenues-paie/t4032nu-jan/t4032nu-janvier-information-generale.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.gov.nu.ca/en/taxation-and-insurance/income-tax",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://assembly.nu.ca/bills-and-legislation",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://assembly.nu.ca/sites/default/files/Hansard_20080528.pdf#page=47",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  },
+  {
+   "id": "amount-for-an-eligible-dependant",
+   "titre": "Montant pour une personne à charge admissible",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/amount-for-an-eligible-dependant/"
+  }
+ ]
+}

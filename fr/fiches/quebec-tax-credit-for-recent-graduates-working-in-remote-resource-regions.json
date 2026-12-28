@@ -1,0 +1,97 @@
+{
+ "id": "quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour nouveau diplômé travaillant dans une région ressource éloignée",
+ "accroche": "Vous avez trouvé un emploi lié à votre diplôme dans une région admissible?",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Travail",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Les diplômés admissibles peuvent demander jusqu’à 40 % du salaire admissible, avec un plafond de 3 000 $ par année et de 8 000 $ ou 10 000 $ à vie.",
+ "pourQui": "Vous devez notamment habiter dans une région désignée à la fin de 2026 et y occuper un emploi salarié lié à votre formation. Pour une première demande, l’emploi doit généralement commencer dans les 24 mois après la fin du programme.",
+ "valeur": "Jusqu’à 40 % du salaire admissible, pour un maximum de 3 000 $ par année. Le plafond cumulatif est de 8 000 $ ou de 10 000 $, selon votre situation.",
+ "demarches": [
+  "Vérifiez la liste officielle des régions et les dates de fin de formation et de début d’emploi.",
+  "Dans votre déclaration du Québec, entrez le salaire admissible et les montants déjà réclamés. Gardez votre diplôme et vos preuves d’emploi."
+ ],
+ "exemple": "Zoé gagne 52 000 $ au Québec, dont 6 000 $ de salaire admissible dans une région désignée. Elle a assez d’impôt à payer et de marge sous son plafond. Son crédit est de 2 400 $.",
+ "aSurveiller": "Le revenu de travail autonome ne compte pas.",
+ "precautions": [
+  "Le revenu de travail autonome ne compte pas."
+ ],
+ "piecesAConserver": [
+  "Votre diplôme, vos dates d’emploi et vos relevés de paie."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-nouveau-diplome-travaillant-dans-une-region-ressource-eloignee/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/350-to-398-1-non-refundable-tax-credits/line-392/",
+  "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110702.asp"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "work",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "En général, vous devez vivre dans une région désignée à la fin de l’année et y occuper un emploi dans le domaine d’un diplôme reconnu. L’emploi doit normalement commencer dans les 24 mois suivant la fin du programme. Des règles distinctes s’appliquent si vous avez déjà demandé le crédit.",
+ "modeDeDemande": "Utilisez le formulaire TP-776.1.ND pour vérifier les régions, votre admissibilité et le plafond cumulatif. Joignez-le à la déclaration du Québec et demandez le crédit à la ligne 392. Le revenu de travail autonome n’est pas admissible. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "Calculez 40 % du salaire admissible. Le crédit ne peut dépasser votre impôt du Québec, votre plafond annuel ni le solde de votre plafond à vie.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 3000
+ },
+ "lignesDeDeclaration": [
+  "392"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 776.1.5.0.17–776.1.5.0.18",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-nouveau-diplome-travaillant-dans-une-region-ressource-eloignee/",
+   "usage": [
+    "Règles du programme",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/350-to-398-1-non-refundable-tax-credits/line-392/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110702.asp",
+   "usage": [
+    "Texte législatif",
+    "Montants et paramètres",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  },
+  {
+   "id": "moving-expenses-for-work-or-study",
+   "titre": "Frais de déménagement pour travailler ou étudier",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/moving-expenses-for-work-or-study/"
+  }
+ ]
+}

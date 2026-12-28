@@ -1,0 +1,4576 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-12-12",
+  "tax_year": 2026,
+  "interactive_url": "https://everycanadiantaxbreak.com/finder/",
+  "catalogue_url": "https://everycanadiantaxbreak.com/breaks.json",
+  "purpose": "Replay the full shortlist in the same order as the finder, including the group for each record. A match is a lead to check, not a determination of eligibility or a payment quote.",
+  "match_runtime": {
+    "script_url": "https://everycanadiantaxbreak.com/assets/finder.js",
+    "module_format": "CommonJS",
+    "exported_function": "match(records, answers)",
+    "records_url": "https://everycanadiantaxbreak.com/breaks.json",
+    "uses": [
+      "Full ranked shortlist and groups",
+      "Profile-specific display amounts, assumptions and explanations"
+    ],
+    "result_fields": {
+      "r": "Catalogue record",
+      "g": "Match group",
+      "rank": "One-based rank after scope and province filtering",
+      "why": "Reason from the first matching rule",
+      "value": "Display amount or explanation using this household’s answers",
+      "example": "Illustration with assumptions, when available",
+      "incomeNote": "Conditional warning, when applicable",
+      "incomeStatus": "Machine-readable flag for the warning, when applicable",
+      "cycle": "Payment period when available",
+      "hi": "Numeric ceiling for selected credits only. Never add ceilings across programs."
+    },
+    "note": "For the dollar wording actually shown to this household, use this edition’s matcher and catalogue together. The catalogue’s general examples can differ from the finder’s answer-specific figures."
+  },
+  "questions": [
+    {
+      "number": 1,
+      "key": "region",
+      "prompt": "Where do you expect to live on December 31, 2026?",
+      "help": "Your browser remembers this choice. Skip to see Canada-wide tax breaks.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "",
+          "label": "Select a province or territory",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Alberta",
+          "label": "Alberta",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "British Columbia",
+          "label": "British Columbia",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Manitoba",
+          "label": "Manitoba",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "New Brunswick",
+          "label": "New Brunswick",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Newfoundland and Labrador",
+          "label": "Newfoundland and Labrador",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Northwest Territories",
+          "label": "Northwest Territories",
+          "entries_added_when_only_this_answer_is_given": [
+            "northern-residents-deductions",
+            "northwest-territories-cost-of-living-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Nova Scotia",
+          "label": "Nova Scotia",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Nunavut",
+          "label": "Nunavut",
+          "entries_added_when_only_this_answer_is_given": [
+            "northern-residents-deductions",
+            "nunavut-cost-of-living-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Ontario",
+          "label": "Ontario",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Prince Edward Island",
+          "label": "Prince Edward Island",
+          "entries_added_when_only_this_answer_is_given": [
+            "p-e-i-essentials-benefit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Quebec",
+          "label": "Quebec",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Saskatchewan",
+          "label": "Saskatchewan",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "Yukon",
+          "label": "Yukon",
+          "entries_added_when_only_this_answer_is_given": [
+            "northern-residents-deductions"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m15",
+        "m77",
+        "m78",
+        "m79",
+        "m82"
+      ]
+    },
+    {
+      "number": 2,
+      "key": "age",
+      "prompt": "How old will you be on December 31, 2026?",
+      "help": "Some breaks start or stop at a certain age.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "under18",
+          "label": "Under 18",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": [
+            "p-e-i-essentials-benefit"
+          ]
+        },
+        {
+          "value": "18to24",
+          "label": "18–24",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "25to49",
+          "label": "25–49",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "50to64",
+          "label": "50–64",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "65to69",
+          "label": "65–69",
+          "entries_added_when_only_this_answer_is_given": [
+            "age-amount-for-people-65-and-older",
+            "guaranteed-income-supplement-gis",
+            "newfoundland-and-labrador-income-supplement",
+            "newfoundland-and-labrador-seniors-benefit",
+            "old-age-security-pension-oas",
+            "ontario-sales-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "70to71",
+          "label": "70–71",
+          "entries_added_when_only_this_answer_is_given": [
+            "age-amount-for-people-65-and-older",
+            "guaranteed-income-supplement-gis",
+            "newfoundland-and-labrador-income-supplement",
+            "newfoundland-and-labrador-seniors-benefit",
+            "old-age-security-pension-oas",
+            "ontario-sales-tax-credit",
+            "quebec-home-support-services-for-seniors",
+            "quebec-senior-assistance-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "72plus",
+          "label": "72 or older",
+          "entries_added_when_only_this_answer_is_given": [
+            "age-amount-for-people-65-and-older",
+            "guaranteed-income-supplement-gis",
+            "newfoundland-and-labrador-income-supplement",
+            "newfoundland-and-labrador-seniors-benefit",
+            "old-age-security-pension-oas",
+            "ontario-sales-tax-credit",
+            "quebec-home-support-services-for-seniors",
+            "quebec-senior-assistance-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m10",
+        "m11",
+        "m15",
+        "m16",
+        "m17",
+        "m24",
+        "m26",
+        "m29",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m40",
+        "m41",
+        "m42",
+        "m43",
+        "m47",
+        "m51",
+        "m52",
+        "m55",
+        "m64",
+        "m65",
+        "m66",
+        "m67",
+        "m68",
+        "m69",
+        "m70",
+        "m71",
+        "m74",
+        "m76",
+        "m79",
+        "m83",
+        "m84"
+      ]
+    },
+    {
+      "number": 3,
+      "key": "household",
+      "prompt": "Who lives with you?",
+      "help": "Choose all that fit.",
+      "answer_type": "array",
+      "optional": true,
+      "options": [
+        {
+          "value": "alone",
+          "label": "Just me",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "partner",
+          "label": "My spouse or partner",
+          "entries_added_when_only_this_answer_is_given": [
+            "newfoundland-and-labrador-income-supplement",
+            "ontario-sales-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "kids",
+          "label": "Children under 18 I care for",
+          "entries_added_when_only_this_answer_is_given": [
+            "alberta-child-and-family-benefit",
+            "amount-for-an-eligible-dependant",
+            "b-c-family-benefit",
+            "canada-child-benefit",
+            "new-brunswick-child-tax-benefit",
+            "newfoundland-and-labrador-income-supplement",
+            "newfoundland-and-labrador-physical-activity-tax-credit",
+            "northwest-territories-child-benefit",
+            "nova-scotia-childrens-sports-and-arts-tax-credit",
+            "nunavut-amount-for-young-children",
+            "nunavut-child-benefit",
+            "ontario-child-benefit",
+            "ontario-sales-tax-credit",
+            "p-e-i-child-benefit",
+            "p-e-i-childrens-wellness-tax-credit",
+            "quebec-tax-credit-for-childrens-activities",
+            "saskatchewan-active-families-benefit",
+            "saskatchewan-low-income-tax-credit",
+            "yukon-childrens-arts-amount",
+            "yukon-childrens-fitness-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "other",
+          "label": "Other people",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m01",
+        "m11",
+        "m12",
+        "m15",
+        "m20",
+        "m21",
+        "m24",
+        "m26",
+        "m28",
+        "m29",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m45",
+        "m47",
+        "m48",
+        "m50",
+        "m56",
+        "m57",
+        "m58",
+        "m59",
+        "m60",
+        "m61",
+        "m71",
+        "m74",
+        "m83",
+        "m84",
+        "m86"
+      ]
+    },
+    {
+      "number": 4,
+      "key": "work",
+      "prompt": "How did you earn money in 2026?",
+      "help": "Choose all that fit. Include part-time work. You can also tell us if you studied, received a pension or had no paid work.",
+      "answer_type": "array",
+      "optional": true,
+      "options": [
+        {
+          "value": "employee",
+          "label": "I worked for an employer",
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-employment-amount",
+            "canada-workers-benefit",
+            "newfoundland-and-labrador-income-supplement",
+            "ontario-lift-credit",
+            "ontario-sales-tax-credit",
+            "quebec-work-premium",
+            "saskatchewan-low-income-tax-credit",
+            "union-dues-and-mandatory-professional-fees"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "business",
+          "label": "I worked for myself",
+          "entries_added_when_only_this_answer_is_given": [
+            "business-accounting-and-legal-fees",
+            "business-use-of-a-personal-vehicle",
+            "canada-workers-benefit",
+            "cpp-or-qpp-contributions-on-self-employment-income",
+            "gst-hst-input-tax-credits",
+            "home-workspace-for-the-self-employed",
+            "newfoundland-and-labrador-income-supplement",
+            "ontario-sales-tax-credit",
+            "quebec-parental-insurance-premiums-on-self-employment-income",
+            "quebec-work-premium",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "pension",
+          "label": "I was retired or received a pension",
+          "entries_added_when_only_this_answer_is_given": [
+            "pension-income-amount"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "student",
+          "label": "I was a student",
+          "entries_added_when_only_this_answer_is_given": [
+            "federal-tuition-amount",
+            "government-student-loan-interest",
+            "saskatchewan-graduate-retention-program"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "stockOptions",
+          "label": "I used stock options from work",
+          "entries_added_when_only_this_answer_is_given": [
+            "employee-stock-option-deduction"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "reservePay",
+          "label": "My pay may be connected to a reserve",
+          "entries_added_when_only_this_answer_is_given": [
+            "indian-act-section-87-tax-exemption"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "none",
+          "label": "I didn’t work",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m08",
+        "m09",
+        "m15",
+        "m21",
+        "m22",
+        "m23",
+        "m32",
+        "m33",
+        "m34",
+        "m35",
+        "m38",
+        "m39",
+        "m44",
+        "m45",
+        "m62",
+        "m68",
+        "m73",
+        "m80",
+        "m81",
+        "m82",
+        "m83"
+      ]
+    },
+    {
+      "number": 5,
+      "key": "income",
+      "prompt": "About how much did you make in 2026?",
+      "help": "Count your pay, pension and other income. Add your spouse’s or common-law partner’s income, if you have one. Leave out children and roommates. A rough guess is fine.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "under20",
+          "label": "Under $20,000",
+          "income_band": {
+            "min_inclusive_cad": 0,
+            "max_exclusive_cad": 20000,
+            "illustration_cad": 15000
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "new-brunswick-harmonized-sales-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "nova-scotia-affordable-living-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-grocery-and-energy-payment",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "20to35",
+          "label": "$20,000 to under $35,000",
+          "income_band": {
+            "min_inclusive_cad": 20000,
+            "max_exclusive_cad": 35000,
+            "illustration_cad": 27500
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "new-brunswick-harmonized-sales-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "nova-scotia-affordable-living-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-grocery-and-energy-payment",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "35to50",
+          "label": "$35,000 to under $50,000",
+          "income_band": {
+            "min_inclusive_cad": 35000,
+            "max_exclusive_cad": 50000,
+            "illustration_cad": 42500
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "new-brunswick-harmonized-sales-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "nova-scotia-affordable-living-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-grocery-and-energy-payment",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "50to75",
+          "label": "$50,000 to under $75,000",
+          "income_band": {
+            "min_inclusive_cad": 50000,
+            "max_exclusive_cad": 75000,
+            "illustration_cad": 62500
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "quebec-grocery-and-energy-payment"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "75to100",
+          "label": "$75,000 to under $100,000",
+          "income_band": {
+            "min_inclusive_cad": 75000,
+            "max_exclusive_cad": 100000,
+            "illustration_cad": 87500
+          },
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "100to150",
+          "label": "$100,000 to under $150,000",
+          "income_band": {
+            "min_inclusive_cad": 100000,
+            "max_exclusive_cad": 150000,
+            "illustration_cad": 125000
+          },
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "over150",
+          "label": "$150,000 or more",
+          "income_band": {
+            "min_inclusive_cad": 150000,
+            "max_exclusive_cad": null,
+            "illustration_cad": 160000
+          },
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Rather not say / not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m11",
+        "m12",
+        "m15",
+        "m16",
+        "m17",
+        "m18",
+        "m19",
+        "m20",
+        "m23",
+        "m29",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m54",
+        "m57",
+        "m60",
+        "m76",
+        "m83",
+        "m84",
+        "m85",
+        "m86",
+        "m87"
+      ],
+      "legacy_link_options": [
+        {
+          "value": "under30",
+          "label": "Under $30,000",
+          "income_band": {
+            "min_inclusive_cad": 0,
+            "max_exclusive_cad": 30000,
+            "illustration_cad": 20000
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "new-brunswick-harmonized-sales-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "nova-scotia-affordable-living-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-grocery-and-energy-payment",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "30to60",
+          "label": "$30,000 to under $60,000",
+          "income_band": {
+            "min_inclusive_cad": 30000,
+            "max_exclusive_cad": 60000,
+            "illustration_cad": 45000
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit",
+            "new-brunswick-harmonized-sales-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "nova-scotia-affordable-living-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-grocery-and-energy-payment",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "60to100",
+          "label": "$60,000 to under $100,000",
+          "income_band": {
+            "min_inclusive_cad": 60000,
+            "max_exclusive_cad": 100000,
+            "illustration_cad": 80000
+          },
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-groceries-and-essentials-benefit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "key": "home",
+      "prompt": "Did you rent or own your home?",
+      "help": "Choose what fit for most of 2026.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "rent",
+          "label": "I rented",
+          "entries_added_when_only_this_answer_is_given": [
+            "b-c-renters-tax-credit",
+            "manitoba-renters-affordability-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "northern-ontario-energy-credit",
+            "ontario-energy-and-property-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-shelter-allowance",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "own",
+          "label": "I owned my home",
+          "entries_added_when_only_this_answer_is_given": [
+            "b-c-home-owner-grant",
+            "manitoba-homeowners-affordability-tax-credit",
+            "newfoundland-and-labrador-income-supplement",
+            "northern-ontario-energy-credit",
+            "ontario-energy-and-property-tax-credit",
+            "ontario-sales-tax-credit",
+            "quebec-shelter-allowance",
+            "quebec-solidarity-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "family",
+          "label": "I lived with family rent-free",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "other",
+          "label": "Something else",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m13",
+        "m16",
+        "m18",
+        "m19",
+        "m24",
+        "m25",
+        "m26",
+        "m28",
+        "m30",
+        "m41",
+        "m66",
+        "m67",
+        "m70",
+        "m75",
+        "m76",
+        "m83",
+        "m85"
+      ]
+    },
+    {
+      "number": 7,
+      "key": "events",
+      "prompt": "Did any of these happen in 2026?",
+      "help": "Choose all that fit.",
+      "answer_type": "array",
+      "optional": true,
+      "options": [
+        {
+          "value": "baby",
+          "label": "I had a baby",
+          "entries_added_when_only_this_answer_is_given": [
+            "alberta-child-and-family-benefit",
+            "amount-for-an-eligible-dependant",
+            "b-c-family-benefit",
+            "canada-child-benefit",
+            "new-brunswick-child-tax-benefit",
+            "newfoundland-and-labrador-income-supplement",
+            "northwest-territories-child-benefit",
+            "nunavut-amount-for-young-children",
+            "nunavut-child-benefit",
+            "ontario-child-benefit",
+            "ontario-sales-tax-credit",
+            "p-e-i-child-benefit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "move",
+          "label": "I moved for work or school",
+          "entries_added_when_only_this_answer_is_given": [
+            "moving-expenses-for-work-or-study"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "buy",
+          "label": "I bought a first home",
+          "entries_added_when_only_this_answer_is_given": [
+            "b-c-property-transfer-tax-exemption-for-first-time-buyers",
+            "first-time-home-buyers-gst-hst-rebate",
+            "home-buyers-amount",
+            "ontario-land-transfer-tax-refund-for-first-time-buyers",
+            "p-e-i-transfer-tax-exemption-for-first-time-buyers",
+            "quebec-home-buyers-tax-credit",
+            "quebec-tax-credit-for-access-to-homeownership",
+            "saskatchewan-first-time-home-buyers-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "tuition",
+          "label": "I paid tuition",
+          "entries_added_when_only_this_answer_is_given": [
+            "federal-tuition-amount",
+            "saskatchewan-graduate-retention-program",
+            "tuition-transfer-to-a-parent-or-grandparent"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "medical",
+          "label": "I paid medical or dental costs insurance didn’t cover",
+          "entries_added_when_only_this_answer_is_given": [
+            "medical-expense-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "gift",
+          "label": "I gave to a registered charity and have a receipt",
+          "entries_added_when_only_this_answer_is_given": [
+            "charitable-donations-and-gifts"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "start",
+          "label": "I started a business",
+          "entries_added_when_only_this_answer_is_given": [
+            "business-accounting-and-legal-fees",
+            "business-use-of-a-personal-vehicle",
+            "canada-workers-benefit",
+            "cpp-or-qpp-contributions-on-self-employment-income",
+            "gst-hst-input-tax-credits",
+            "gst-hst-small-supplier-threshold",
+            "home-workspace-for-the-self-employed",
+            "newfoundland-and-labrador-income-supplement",
+            "ontario-sales-tax-credit",
+            "quebec-parental-insurance-premiums-on-self-employment-income",
+            "quebec-work-premium",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "65",
+          "label": "I turned 65",
+          "entries_added_when_only_this_answer_is_given": [
+            "age-amount-for-people-65-and-older",
+            "guaranteed-income-supplement-gis",
+            "newfoundland-and-labrador-income-supplement",
+            "newfoundland-and-labrador-seniors-benefit",
+            "old-age-security-pension-oas",
+            "ontario-sales-tax-credit",
+            "saskatchewan-low-income-tax-credit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "job",
+          "label": "I lost a job",
+          "entries_added_when_only_this_answer_is_given": [
+            "quebec-grocery-and-energy-payment"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "separated_divorced",
+          "label": "We separated or divorced",
+          "entries_added_when_only_this_answer_is_given": [
+            "quebec-grocery-and-energy-payment"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "widowed",
+          "label": "My spouse or partner died",
+          "entries_added_when_only_this_answer_is_given": [
+            "quebec-grocery-and-energy-payment"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "prior",
+          "label": "I may have missed a claim in an earlier year",
+          "entries_added_when_only_this_answer_is_given": [
+            "quebec-grocery-and-energy-payment"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m01",
+        "m02",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m10",
+        "m11",
+        "m12",
+        "m15",
+        "m16",
+        "m17",
+        "m20",
+        "m21",
+        "m23",
+        "m24",
+        "m26",
+        "m27",
+        "m28",
+        "m29",
+        "m31",
+        "m32",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m38",
+        "m40",
+        "m41",
+        "m42",
+        "m43",
+        "m47",
+        "m48",
+        "m50",
+        "m59",
+        "m61",
+        "m62",
+        "m63",
+        "m64",
+        "m65",
+        "m66",
+        "m67",
+        "m68",
+        "m69",
+        "m70",
+        "m71",
+        "m73",
+        "m80",
+        "m81",
+        "m82",
+        "m83",
+        "m84",
+        "m86",
+        "m87"
+      ],
+      "legacy_link_options": [
+        {
+          "value": "separated",
+          "label": "I separated or lost my partner",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "key": "disability",
+      "prompt": "Does anyone in your home have a long-term condition that limits daily life?",
+      "help": "You don’t need to share a diagnosis.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes",
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-disability-benefit-for-adults",
+            "disability-tax-credit",
+            "newfoundland-and-labrador-disability-benefit"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m03",
+        "m26",
+        "m46",
+        "m47",
+        "m48",
+        "m70",
+        "m71",
+        "m72",
+        "m73",
+        "m74"
+      ]
+    },
+    {
+      "number": 9,
+      "key": "care",
+      "prompt": "Do you support a family member who depends on you for care?",
+      "help": "This can include someone who lives elsewhere.",
+      "answer_type": "string",
+      "optional": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes",
+          "entries_added_when_only_this_answer_is_given": [
+            "caregiver-amount-for-a-partner-or-eligible-adult-dependant",
+            "caregiver-amount-for-another-adult-relative",
+            "manitoba-primary-caregiver-tax-credit",
+            "northwest-territories-caregiver-amount",
+            "quebec-tax-credit-for-caregivers"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m49",
+        "m50",
+        "m72"
+      ]
+    },
+    {
+      "number": 10,
+      "key": "saving",
+      "prompt": "What are you saving for?",
+      "help": "Choose all that fit.",
+      "answer_type": "array",
+      "optional": true,
+      "options": [
+        {
+          "value": "retirement",
+          "label": "Retirement",
+          "entries_added_when_only_this_answer_is_given": [
+            "rrsp-contribution-deduction"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "home",
+          "label": "A first home",
+          "entries_added_when_only_this_answer_is_given": [
+            "first-home-savings-account-fhsa",
+            "rrsp-home-buyers-plan"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "education",
+          "label": "A child’s education",
+          "entries_added_when_only_this_answer_is_given": [
+            "canada-education-savings-grant",
+            "canada-learning-bond",
+            "quebec-education-savings-incentive-qesi",
+            "registered-education-savings-plan-resp"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "general",
+          "label": "Just saving",
+          "entries_added_when_only_this_answer_is_given": [
+            "tax-free-savings-account-tfsa"
+          ],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "none",
+          "label": "None of these",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "entries_added_when_only_this_answer_is_given": [],
+          "entries_removed_when_only_this_answer_is_given": []
+        }
+      ],
+      "conditional_rules_using_this_answer": [
+        "m14",
+        "m51",
+        "m52",
+        "m53",
+        "m54",
+        "m55",
+        "m74"
+      ]
+    }
+  ],
+  "input_notes": [
+    "To skip a single-choice answer, omit it or use an empty string. For a multi-choice question, omit it or use an empty array.",
+    "For multiple-choice questions, unsure is exclusive. Just me and none of these are exclusive in their respective questions. Not working cannot be selected with employee or business.",
+    "Income band boundaries are in Canadian dollars. A null maximum means there is no upper bound. illustration_cad is a worked-example input, not the household’s actual income.",
+    "legacy_link_options are valid only for replaying previously shared v1 answers. Use options for a new questionnaire. Preserve an older broad income or event choice exactly unless the reader chooses another answer.",
+    "Each per-option additions list tests that answer alone across available provinces. Compound conditions can add more entries. Follow the ordered rules for a complete result."
+  ],
+  "logic": {
+    "operators": {
+      "answer": "Read the named answer. Missing is empty.",
+      "ref": "Evaluate a named predicate.",
+      "contains": "For an array, check membership. A string answer is a one-item list.",
+      "all": "Every child condition is true.",
+      "any": "At least one child condition is true.",
+      "not": "Invert the condition.",
+      "equals": "Equal scalar values.",
+      "differs": "Unequal scalar values."
+    },
+    "named_predicates": {
+      "region": {
+        "answer": "region"
+      },
+      "family": {
+        "any": [
+          {
+            "contains": [
+              {
+                "answer": "household"
+              },
+              "kids"
+            ]
+          },
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "baby"
+            ]
+          }
+        ]
+      },
+      "partner": {
+        "contains": [
+          {
+            "answer": "household"
+          },
+          "partner"
+        ]
+      },
+      "worker": {
+        "contains": [
+          {
+            "answer": "work"
+          },
+          "employee"
+        ]
+      },
+      "business": {
+        "any": [
+          {
+            "contains": [
+              {
+                "answer": "work"
+              },
+              "business"
+            ]
+          },
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "start"
+            ]
+          }
+        ]
+      },
+      "senior": {
+        "any": [
+          {
+            "contains": [
+              [
+                "65to69",
+                "70to71",
+                "72plus"
+              ],
+              {
+                "answer": "age"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "not": {
+                      "answer": "age"
+                    }
+                  },
+                  {
+                    "equals": [
+                      {
+                        "answer": "age"
+                      },
+                      "unsure"
+                    ]
+                  }
+                ]
+              },
+              {
+                "contains": [
+                  {
+                    "answer": "events"
+                  },
+                  "65"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "modest": {
+        "contains": [
+          [
+            "under20",
+            "20to35",
+            "35to50",
+            "under30",
+            "30to60"
+          ],
+          {
+            "answer": "income"
+          }
+        ]
+      },
+      "unknown": {
+        "any": [
+          {
+            "not": {
+              "answer": "income"
+            }
+          },
+          {
+            "equals": [
+              {
+                "answer": "income"
+              },
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "modestOrUnknown": {
+        "any": [
+          {
+            "ref": "modest"
+          },
+          {
+            "ref": "unknown"
+          }
+        ]
+      },
+      "middle": {
+        "contains": [
+          [
+            "50to75",
+            "60to100",
+            "75to100"
+          ],
+          {
+            "answer": "income"
+          }
+        ]
+      },
+      "extraHigh": {
+        "contains": [
+          [
+            "100to150",
+            "over150"
+          ],
+          {
+            "answer": "income"
+          }
+        ]
+      },
+      "childSaver": {
+        "contains": [
+          {
+            "answer": "saving"
+          },
+          "education"
+        ]
+      },
+      "owns": {
+        "equals": [
+          {
+            "answer": "home"
+          },
+          "own"
+        ]
+      },
+      "rents": {
+        "equals": [
+          {
+            "answer": "home"
+          },
+          "rent"
+        ]
+      },
+      "priorYearChanged": {
+        "any": [
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "prior"
+            ]
+          },
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "job"
+            ]
+          },
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "separated_divorced"
+            ]
+          },
+          {
+            "contains": [
+              {
+                "answer": "events"
+              },
+              "widowed"
+            ]
+          }
+        ]
+      }
+    },
+    "rules": [
+      {
+        "id": "m01",
+        "when": {
+          "ref": "family"
+        },
+        "group": "likely",
+        "entry_ids": [
+          "canada-child-benefit"
+        ],
+        "reason": "You care for a child under 18. Check your CRA child benefit notice first. If that child is missing, apply."
+      },
+      {
+        "id": "m02",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "buy"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "first-time-home-buyers-gst-hst-rebate",
+          "home-buyers-amount",
+          "quebec-tax-credit-for-access-to-homeownership",
+          "ontario-land-transfer-tax-refund-for-first-time-buyers",
+          "b-c-property-transfer-tax-exemption-for-first-time-buyers",
+          "p-e-i-transfer-tax-exemption-for-first-time-buyers"
+        ],
+        "reason": "You bought a first home. Check who owned the home and when you moved in."
+      },
+      {
+        "id": "m03",
+        "when": {
+          "equals": [
+            {
+              "answer": "disability"
+            },
+            "yes"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "disability-tax-credit"
+        ],
+        "reason": "A long-term condition can qualify. Approval depends on its effects and the program’s rules."
+      },
+      {
+        "id": "m04",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "tuition"
+          ]
+        },
+        "group": "likely",
+        "entry_ids": [
+          "federal-tuition-amount"
+        ],
+        "reason": "You paid tuition. Check the tuition slip from your school to see what counts."
+      },
+      {
+        "id": "m05",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "gift"
+          ]
+        },
+        "group": "likely",
+        "entry_ids": [
+          "charitable-donations-and-gifts"
+        ],
+        "reason": "You said you gave to a registered charity and have a receipt."
+      },
+      {
+        "id": "m06",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "medical"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "medical-expense-tax-credit"
+        ],
+        "reason": "You paid costs insurance did not cover. Only certain costs and dates count."
+      },
+      {
+        "id": "m07",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "move"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "moving-expenses-for-work-or-study"
+        ],
+        "reason": "You moved for work or school. The new home must generally be at least 40 km closer by the shortest usual public route."
+      },
+      {
+        "id": "m08",
+        "when": {
+          "contains": [
+            {
+              "answer": "work"
+            },
+            "stockOptions"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "employee-stock-option-deduction"
+        ],
+        "reason": "Check your T4 for a stock option deduction. The taxable benefit and the deduction are different amounts."
+      },
+      {
+        "id": "m09",
+        "when": {
+          "contains": [
+            {
+              "answer": "work"
+            },
+            "reservePay"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "indian-act-section-87-tax-exemption"
+        ],
+        "reason": "Check whether you are registered or entitled to register under the Indian Act and how your job connects to a reserve."
+      },
+      {
+        "id": "m10",
+        "when": {
+          "ref": "senior"
+        },
+        "group": "check",
+        "entry_ids": [
+          "old-age-security-pension-oas"
+        ],
+        "reason": "Check your Service Canada letter and the years you lived in Canada after age 18."
+      },
+      {
+        "id": "m11",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "any": [
+                {
+                  "ref": "modestOrUnknown"
+                },
+                {
+                  "ref": "priorYearChanged"
+                },
+                {
+                  "all": [
+                    {
+                      "equals": [
+                        {
+                          "answer": "income"
+                        },
+                        "50to75"
+                      ]
+                    },
+                    {
+                      "any": [
+                        {
+                          "ref": "partner"
+                        },
+                        {
+                          "not": {
+                            "contains": [
+                              {
+                                "answer": "household"
+                              },
+                              "alone"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "guaranteed-income-supplement-gis"
+        ],
+        "reason": "If you receive Old Age Security, check the income limit for your household."
+      },
+      {
+        "id": "m12",
+        "when": {
+          "all": [
+            {
+              "ref": "family"
+            },
+            {
+              "ref": "modestOrUnknown"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-child-benefit",
+          "b-c-family-benefit",
+          "alberta-child-and-family-benefit",
+          "new-brunswick-child-tax-benefit",
+          "northwest-territories-child-benefit",
+          "nunavut-child-benefit",
+          "p-e-i-child-benefit"
+        ],
+        "reason": "Check the provincial or territorial share on your child benefit notice. Your 2025 income and the number of children count."
+      },
+      {
+        "id": "m13",
+        "when": {
+          "ref": "rents"
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-solidarity-tax-credit",
+          "manitoba-renters-affordability-tax-credit"
+        ],
+        "reason": "You paid rent. Check the local rules on income, dates and the type of home."
+      },
+      {
+        "id": "m14",
+        "when": {
+          "ref": "childSaver"
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-education-savings-grant",
+          "registered-education-savings-plan-resp",
+          "quebec-education-savings-incentive-qesi"
+        ],
+        "reason": "You are saving for a child. Check which grants your RESP provider can request."
+      },
+      {
+        "id": "m15",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "modestOrUnknown"
+                },
+                {
+                  "all": [
+                    {
+                      "equals": [
+                        {
+                          "answer": "income"
+                        },
+                        "50to75"
+                      ]
+                    },
+                    {
+                      "any": [
+                        {
+                          "ref": "partner"
+                        },
+                        {
+                          "ref": "family"
+                        },
+                        {
+                          "equals": [
+                            {
+                              "ref": "region"
+                            },
+                            "Nunavut"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "differs": [
+                    {
+                      "answer": "age"
+                    },
+                    "under18"
+                  ]
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-workers-benefit"
+        ],
+        "reason": "The amount depends on how much you made. Some payments use last year’s tax return."
+      },
+      {
+        "id": "m16",
+        "when": {
+          "all": [
+            {
+              "ref": "owns"
+            },
+            {
+              "ref": "senior"
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            },
+            {
+              "differs": [
+                {
+                  "answer": "income"
+                },
+                "75to100"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "income"
+                },
+                "60to100"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-senior-homeowners-property-tax-grant"
+        ],
+        "reason": "Check your age, 2025 income and property tax paid for your main home on your 2025 Ontario return."
+      },
+      {
+        "id": "m17",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                [
+                  "70to71",
+                  "72plus"
+                ],
+                {
+                  "answer": "age"
+                }
+              ]
+            },
+            {
+              "contains": [
+                {
+                  "answer": "events"
+                },
+                "medical"
+              ]
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            },
+            {
+              "differs": [
+                {
+                  "answer": "income"
+                },
+                "75to100"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-seniors-care-at-home-tax-credit"
+        ],
+        "reason": "Was either partner 70 or older by December 31, 2026? Check the part of your medical costs that Ontario counts."
+      },
+      {
+        "id": "m18",
+        "when": {
+          "all": [
+            {
+              "ref": "rents"
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "b-c-renters-tax-credit"
+        ],
+        "reason": "You paid rent. Check the local rules on income, dates and the type of home."
+      },
+      {
+        "id": "m19",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "rents"
+                },
+                {
+                  "ref": "owns"
+                }
+              ]
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-energy-and-property-tax-credit"
+        ],
+        "reason": "Check your 2025 housing costs and your Ontario Trillium Benefit notice."
+      },
+      {
+        "id": "m20",
+        "when": {
+          "all": [
+            {
+              "ref": "family"
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-child-benefit",
+          "b-c-family-benefit",
+          "alberta-child-and-family-benefit",
+          "new-brunswick-child-tax-benefit",
+          "northwest-territories-child-benefit",
+          "nunavut-child-benefit",
+          "p-e-i-child-benefit"
+        ],
+        "reason": "Your 2025 return and how many children you care for set the provincial share of your child benefit."
+      },
+      {
+        "id": "m21",
+        "when": {
+          "all": [
+            {
+              "ref": "family"
+            },
+            {
+              "any": [
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                },
+                {
+                  "contains": [
+                    {
+                      "answer": "work"
+                    },
+                    "student"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "child-care-expenses",
+          "ontario-childcare-access-and-relief-from-expenses-credit",
+          "quebec-childcare-expense-tax-credit"
+        ],
+        "reason": "Did you pay for child care so you or your partner could work or study? Check your receipts."
+      },
+      {
+        "id": "m22",
+        "when": {
+          "ref": "worker"
+        },
+        "group": "auto",
+        "entry_ids": [
+          "canada-employment-amount"
+        ],
+        "reason": "You worked for an employer."
+      },
+      {
+        "id": "m23",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "events"
+                },
+                "medical"
+              ]
+            },
+            {
+              "all": [
+                {
+                  "ref": "modestOrUnknown"
+                },
+                {
+                  "any": [
+                    {
+                      "ref": "worker"
+                    },
+                    {
+                      "ref": "business"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "refundable-medical-expense-supplement",
+          "quebec-refundable-tax-credit-for-medical-expenses"
+        ],
+        "reason": "You paid costs insurance did not cover. Only certain costs and dates count."
+      },
+      {
+        "id": "m24",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "rents"
+                },
+                {
+                  "ref": "owns"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                },
+                {
+                  "ref": "senior"
+                },
+                {
+                  "contains": [
+                    [
+                      "25to49",
+                      "50to64",
+                      "unsure"
+                    ],
+                    {
+                      "answer": "age"
+                    }
+                  ]
+                },
+                {
+                  "not": {
+                    "answer": "age"
+                  }
+                },
+                {
+                  "not": {
+                    "contains": [
+                      {
+                        "answer": "household"
+                      },
+                      "alone"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-shelter-allowance"
+        ],
+        "reason": "You or your spouse must have a dependent child or be 50 or older by September 30, 2027. Your income, housing costs and savings also affect eligibility."
+      },
+      {
+        "id": "m25",
+        "when": {
+          "ref": "owns"
+        },
+        "group": "check",
+        "entry_ids": [
+          "b-c-home-owner-grant"
+        ],
+        "reason": "If you live in the home you own, check whether you applied for this year’s grant."
+      },
+      {
+        "id": "m26",
+        "when": {
+          "all": [
+            {
+              "ref": "owns"
+            },
+            {
+              "any": [
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "senior"
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "disability"
+                    },
+                    "yes"
+                  ]
+                },
+                {
+                  "contains": [
+                    {
+                      "answer": "events"
+                    },
+                    "widowed"
+                  ]
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "age"
+                    },
+                    "50to64"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "b-c-property-tax-deferment"
+        ],
+        "reason": "This is a loan with interest. Check the rules for owners aged 55 or older, surviving spouses, people with disabilities or families supporting a child."
+      },
+      {
+        "id": "m27",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "buy"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "saskatchewan-first-time-home-buyers-tax-credit"
+        ],
+        "reason": "Did you buy the home in Saskatchewan? Check both the provincial and federal home buyers’ amounts."
+      },
+      {
+        "id": "m28",
+        "when": {
+          "all": [
+            {
+              "not": {
+                "ref": "partner"
+              }
+            },
+            {
+              "not": {
+                "contains": [
+                  {
+                    "answer": "household"
+                  },
+                  "other"
+                ]
+              }
+            },
+            {
+              "any": [
+                {
+                  "contains": [
+                    {
+                      "answer": "household"
+                    },
+                    "alone"
+                  ]
+                },
+                {
+                  "ref": "family"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "rents"
+                },
+                {
+                  "ref": "owns"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-amount-for-a-person-living-alone"
+        ],
+        "reason": "If you paid for your own home all year, check who lived with you, including any adult children."
+      },
+      {
+        "id": "m29",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "modest"
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "income"
+                    },
+                    "50to75"
+                  ]
+                },
+                {
+                  "ref": "priorYearChanged"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "differs": [
+                    {
+                      "answer": "age"
+                    },
+                    "under18"
+                  ]
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-grocery-and-energy-payment"
+        ],
+        "reason": "Check whether you got the solidarity credit for July 2025 to June 2026. Look for a separate payment from Quebec."
+      },
+      {
+        "id": "m30",
+        "when": {
+          "ref": "owns"
+        },
+        "group": "check",
+        "entry_ids": [
+          "manitoba-homeowners-affordability-tax-credit"
+        ],
+        "reason": "Check the property tax on your home and whether you must apply."
+      },
+      {
+        "id": "m31",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "buy"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "home-buyers-amount",
+          "b-c-property-transfer-tax-exemption-for-first-time-buyers",
+          "ontario-land-transfer-tax-refund-for-first-time-buyers",
+          "p-e-i-transfer-tax-exemption-for-first-time-buyers",
+          "quebec-home-buyers-tax-credit",
+          "quebec-tax-credit-for-access-to-homeownership",
+          "first-time-home-buyers-gst-hst-rebate"
+        ],
+        "reason": "You bought a first home. Check who owned the home and when you moved in."
+      },
+      {
+        "id": "m32",
+        "when": {
+          "ref": "business"
+        },
+        "group": "check",
+        "entry_ids": [
+          "home-workspace-for-the-self-employed",
+          "business-use-of-a-personal-vehicle",
+          "business-accounting-and-legal-fees",
+          "gst-hst-input-tax-credits"
+        ],
+        "reason": "You worked for yourself. Check whether you paid the costs this rule covers."
+      },
+      {
+        "id": "m33",
+        "when": {
+          "ref": "worker"
+        },
+        "group": "check",
+        "entry_ids": [
+          "union-dues-and-mandatory-professional-fees"
+        ],
+        "reason": "If you paid dues for your job, check your pay slip and any receipt."
+      },
+      {
+        "id": "m34",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "modestOrUnknown"
+                },
+                {
+                  "all": [
+                    {
+                      "ref": "partner"
+                    },
+                    {
+                      "equals": [
+                        {
+                          "answer": "income"
+                        },
+                        "50to75"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "differs": [
+                    {
+                      "answer": "age"
+                    },
+                    "under18"
+                  ]
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-work-premium"
+        ],
+        "reason": "The amount depends on how much you made. Some payments use last year’s tax return."
+      },
+      {
+        "id": "m35",
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "any": [
+                    {
+                      "ref": "worker"
+                    },
+                    {
+                      "ref": "business"
+                    }
+                  ]
+                },
+                {
+                  "any": [
+                    {
+                      "ref": "modestOrUnknown"
+                    },
+                    {
+                      "all": [
+                        {
+                          "ref": "partner"
+                        },
+                        {
+                          "equals": [
+                            {
+                              "answer": "income"
+                            },
+                            "50to75"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "any": [
+                    {
+                      "differs": [
+                        {
+                          "answer": "age"
+                        },
+                        "under18"
+                      ]
+                    },
+                    {
+                      "ref": "family"
+                    },
+                    {
+                      "ref": "partner"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "worker"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-lift-credit"
+        ],
+        "reason": "The amount depends on how much you made. Some payments use last year’s tax return."
+      },
+      {
+        "id": "m36",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "differs": [
+                    {
+                      "answer": "age"
+                    },
+                    "under18"
+                  ]
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "modest"
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "income"
+                    },
+                    "50to75"
+                  ]
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "income"
+                    },
+                    "60to100"
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "ref": "family"
+                    },
+                    {
+                      "equals": [
+                        {
+                          "answer": "income"
+                        },
+                        "75to100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "ref": "priorYearChanged"
+                    },
+                    {
+                      "answer": "income"
+                    },
+                    {
+                      "differs": [
+                        {
+                          "answer": "income"
+                        },
+                        "unsure"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-groceries-and-essentials-benefit"
+        ],
+        "reason": "Check the income on your 2025 return. It sets the grocery payments for July 2026 to June 2027."
+      },
+      {
+        "id": "m37",
+        "when": {
+          "all": [
+            {
+              "ref": "modest"
+            },
+            {
+              "any": [
+                {
+                  "differs": [
+                    {
+                      "answer": "age"
+                    },
+                    "under18"
+                  ]
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "new-brunswick-harmonized-sales-tax-credit",
+          "nova-scotia-affordable-living-tax-credit"
+        ],
+        "reason": "The amount depends on how much you made. Some payments use last year’s tax return."
+      },
+      {
+        "id": "m38",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "work"
+                },
+                "student"
+              ]
+            },
+            {
+              "not": {
+                "contains": [
+                  {
+                    "answer": "events"
+                  },
+                  "tuition"
+                ]
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "federal-tuition-amount"
+        ],
+        "reason": "You studied. Check if you paid eligible tuition or have unused tuition from an earlier year."
+      },
+      {
+        "id": "m39",
+        "when": {
+          "contains": [
+            {
+              "answer": "work"
+            },
+            "student"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "government-student-loan-interest"
+        ],
+        "reason": "Check if you paid interest on an eligible government student loan."
+      },
+      {
+        "id": "m40",
+        "when": {
+          "ref": "senior"
+        },
+        "group": "check",
+        "entry_ids": [
+          "age-amount-for-people-65-and-older"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m41",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "ref": "owns"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "nova-scotia-property-tax-rebate-for-seniors"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m42",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "contains": [
+                [
+                  "70to71",
+                  "72plus"
+                ],
+                {
+                  "answer": "age"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-home-support-services-for-seniors"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m43",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "contains": [
+                [
+                  "70to71",
+                  "72plus"
+                ],
+                {
+                  "answer": "age"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-senior-assistance-tax-credit"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m44",
+        "when": {
+          "contains": [
+            {
+              "answer": "work"
+            },
+            "pension"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "pension-income-amount"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m45",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "work"
+                },
+                "pension"
+              ]
+            },
+            {
+              "ref": "partner"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "pension-income-splitting"
+        ],
+        "reason": "Your age may fit. Your income or the type of pension may also matter."
+      },
+      {
+        "id": "m46",
+        "when": {
+          "equals": [
+            {
+              "answer": "disability"
+            },
+            "yes"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "disability-tax-credit"
+        ],
+        "reason": "A long-term condition can qualify. Approval depends on its effects and the program’s rules."
+      },
+      {
+        "id": "m47",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "not": {
+                "all": [
+                  {
+                    "contains": [
+                      {
+                        "answer": "household"
+                      },
+                      "alone"
+                    ]
+                  },
+                  {
+                    "any": [
+                      {
+                        "ref": "senior"
+                      },
+                      {
+                        "equals": [
+                          {
+                            "answer": "age"
+                          },
+                          "under18"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-disability-benefit-for-adults"
+        ],
+        "reason": "An adult aged 18–64 must qualify in their own right, including approval for the disability tax credit."
+      },
+      {
+        "id": "m48",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "ref": "family"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "child-disability-benefit"
+        ],
+        "reason": "A long-term condition can qualify. Approval depends on its effects and the program’s rules."
+      },
+      {
+        "id": "m49",
+        "when": {
+          "equals": [
+            {
+              "answer": "care"
+            },
+            "yes"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "caregiver-amount-for-a-partner-or-eligible-adult-dependant",
+          "caregiver-amount-for-another-adult-relative",
+          "quebec-tax-credit-for-caregivers",
+          "manitoba-primary-caregiver-tax-credit",
+          "northwest-territories-caregiver-amount"
+        ],
+        "reason": "You support a family member. Check the rules for their age, needs and income."
+      },
+      {
+        "id": "m50",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "care"
+                },
+                "yes"
+              ]
+            },
+            {
+              "ref": "family"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "caregiver-amount-for-a-child-under-18"
+        ],
+        "reason": "You support a family member. Check the rules for their age, needs and income."
+      },
+      {
+        "id": "m51",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "saving"
+                },
+                "home"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "72plus"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "first-home-savings-account-fhsa",
+          "rrsp-home-buyers-plan"
+        ],
+        "reason": "Your savings goal matches this account. Check who can open it and how much you can put in."
+      },
+      {
+        "id": "m52",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "saving"
+                },
+                "retirement"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "72plus"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "rrsp-contribution-deduction"
+        ],
+        "reason": "Your savings goal matches this account. Check who can open it and how much you can put in."
+      },
+      {
+        "id": "m53",
+        "when": {
+          "ref": "childSaver"
+        },
+        "group": "check",
+        "entry_ids": [
+          "registered-education-savings-plan-resp",
+          "canada-education-savings-grant",
+          "quebec-education-savings-incentive-qesi"
+        ],
+        "reason": "Your savings goal matches this account. Check who can open it and how much you can put in."
+      },
+      {
+        "id": "m54",
+        "when": {
+          "all": [
+            {
+              "ref": "childSaver"
+            },
+            {
+              "any": [
+                {
+                  "ref": "modestOrUnknown"
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "income"
+                    },
+                    "50to75"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-learning-bond"
+        ],
+        "reason": "Your savings goal matches this account. Check who can open it and how much you can put in."
+      },
+      {
+        "id": "m55",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "saving"
+                },
+                "general"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "tax-free-savings-account-tfsa"
+        ],
+        "reason": "Your savings goal matches this account. Check who can open it and how much you can put in."
+      },
+      {
+        "id": "m56",
+        "when": {
+          "contains": [
+            {
+              "answer": "household"
+            },
+            "kids"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "nova-scotia-childrens-sports-and-arts-tax-credit",
+          "p-e-i-childrens-wellness-tax-credit",
+          "quebec-tax-credit-for-childrens-activities",
+          "yukon-childrens-arts-amount",
+          "yukon-childrens-fitness-tax-credit"
+        ],
+        "reason": "Did you pay to register a child for a class or activity? Check the child’s age, which activities count and the receipt before claiming."
+      },
+      {
+        "id": "m57",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "household"
+                },
+                "kids"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "income"
+                },
+                "over150"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "saskatchewan-active-families-benefit"
+        ],
+        "reason": "If you paid sports, arts or recreation fees for your child, check your receipt and the income limit on the Saskatchewan form."
+      },
+      {
+        "id": "m58",
+        "when": {
+          "contains": [
+            {
+              "answer": "household"
+            },
+            "kids"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "newfoundland-and-labrador-physical-activity-tax-credit"
+        ],
+        "reason": "If you paid for a qualifying physical activity for yourself or your family, check the program and the registration receipt."
+      },
+      {
+        "id": "m59",
+        "when": {
+          "all": [
+            {
+              "ref": "family"
+            },
+            {
+              "not": {
+                "ref": "partner"
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "amount-for-an-eligible-dependant"
+        ],
+        "reason": "If you supported a child in your home while you had no spouse or partner, check the rules on shared claims and support payments."
+      },
+      {
+        "id": "m60",
+        "when": {
+          "all": [
+            {
+              "ref": "partner"
+            },
+            {
+              "ref": "modest"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "spouse-or-common-law-partner-amount"
+        ],
+        "reason": "If you supported a spouse or partner with very little income, check their own net income on their tax return."
+      },
+      {
+        "id": "m61",
+        "when": {
+          "ref": "family"
+        },
+        "group": "check",
+        "entry_ids": [
+          "nunavut-amount-for-young-children"
+        ],
+        "reason": "Was a child under six during the year and usually living with you at year-end? Check who in your family can claim."
+      },
+      {
+        "id": "m62",
+        "when": {
+          "any": [
+            {
+              "contains": [
+                {
+                  "answer": "work"
+                },
+                "student"
+              ]
+            },
+            {
+              "contains": [
+                {
+                  "answer": "events"
+                },
+                "tuition"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "saskatchewan-graduate-retention-program"
+        ],
+        "reason": "If you finished an approved program and live in Saskatchewan, check your graduation date and your graduate retention certificate."
+      },
+      {
+        "id": "m63",
+        "when": {
+          "contains": [
+            {
+              "answer": "events"
+            },
+            "tuition"
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "tuition-transfer-to-a-parent-or-grandparent"
+        ],
+        "reason": "If you have tuition left from this year after using what you need, check whether a parent or grandparent could use some."
+      },
+      {
+        "id": "m64",
+        "when": {
+          "all": [
+            {
+              "contains": [
+                {
+                  "answer": "events"
+                },
+                "tuition"
+              ]
+            },
+            {
+              "contains": [
+                [
+                  "25to49",
+                  "50to64"
+                ],
+                {
+                  "answer": "age"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "canada-training-credit"
+        ],
+        "reason": "Check the training credit limit on your last CRA notice. Your fees and your age at year-end must also meet the rules."
+      },
+      {
+        "id": "m65",
+        "when": {
+          "ref": "senior"
+        },
+        "group": "check",
+        "entry_ids": [
+          "newfoundland-and-labrador-seniors-benefit"
+        ],
+        "reason": "Check the income on your 2025 return and your partner’s, if any. The CRA uses that year to set these payments."
+      },
+      {
+        "id": "m66",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "ref": "owns"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "alberta-seniors-property-tax-deferral"
+        ],
+        "reason": "If you own enough of your main home, you may be able to borrow against it for property taxes. You repay the loan with interest."
+      },
+      {
+        "id": "m67",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "ref": "owns"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "new-brunswick-seniors-home-renovation-tax-credit"
+        ],
+        "reason": "Did you pay for lasting work that makes a home safer or easier to use for an older person? Check the cost and who the home is for."
+      },
+      {
+        "id": "m68",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "any": [
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-career-extension-tax-credit"
+        ],
+        "reason": "Did you earn enough from eligible work after turning 65? Check the age, work-pay and income rules on your Quebec return."
+      },
+      {
+        "id": "m69",
+        "when": {
+          "all": [
+            {
+              "ref": "senior"
+            },
+            {
+              "all": [
+                {
+                  "contains": [
+                    [
+                      "70to71",
+                      "72plus"
+                    ],
+                    {
+                      "answer": "age"
+                    }
+                  ]
+                },
+                {
+                  "contains": [
+                    {
+                      "answer": "events"
+                    },
+                    "medical"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-independent-living-tax-credit-for-seniors"
+        ],
+        "reason": "If you paid for listed equipment to help you live at home or a stay in a rehab unit, check which costs count."
+      },
+      {
+        "id": "m70",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "senior"
+                },
+                {
+                  "equals": [
+                    {
+                      "answer": "disability"
+                    },
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "owns"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "home-accessibility-tax-credit"
+        ],
+        "reason": "If you made lasting changes to help someone age 65 or older, or someone approved for the disability tax credit, get around your home safely, check the costs."
+      },
+      {
+        "id": "m71",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "not": {
+                "all": [
+                  {
+                    "contains": [
+                      {
+                        "answer": "household"
+                      },
+                      "alone"
+                    ]
+                  },
+                  {
+                    "any": [
+                      {
+                        "ref": "senior"
+                      },
+                      {
+                        "equals": [
+                          {
+                            "answer": "age"
+                          },
+                          "under18"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "newfoundland-and-labrador-disability-benefit"
+        ],
+        "reason": "Check for a member of your household aged 18 to 64 with CRA disability credit approval. The province also checks income."
+      },
+      {
+        "id": "m72",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "equals": [
+                {
+                  "answer": "care"
+                },
+                "yes"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "unused-disability-amount-from-a-dependant"
+        ],
+        "reason": "If a relative relies on you for basic needs and has CRA approval, check whether they have part of their disability credit left to transfer."
+      },
+      {
+        "id": "m73",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "any": [
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                },
+                {
+                  "contains": [
+                    {
+                      "answer": "work"
+                    },
+                    "student"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "disability-supports-for-work-or-school"
+        ],
+        "reason": "If you personally paid for disability supports so you could work or study, check which costs qualify."
+      },
+      {
+        "id": "m74",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "answer": "disability"
+                },
+                "yes"
+              ]
+            },
+            {
+              "all": [
+                {
+                  "any": [
+                    {
+                      "contains": [
+                        {
+                          "answer": "saving"
+                        },
+                        "general"
+                      ]
+                    },
+                    {
+                      "ref": "childSaver"
+                    },
+                    {
+                      "contains": [
+                        {
+                          "answer": "saving"
+                        },
+                        "retirement"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "not": {
+                    "all": [
+                      {
+                        "contains": [
+                          {
+                            "answer": "household"
+                          },
+                          "alone"
+                        ]
+                      },
+                      {
+                        "contains": [
+                          [
+                            "50to64",
+                            "65to69",
+                            "70to71",
+                            "72plus"
+                          ],
+                          {
+                            "answer": "age"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "rdsp-disability-savings-grant-and-bond"
+        ],
+        "reason": "Is the savings plan for someone with CRA disability credit approval? Check their age and income. Grants and bonds stop after the year they turn 49."
+      },
+      {
+        "id": "m75",
+        "when": {
+          "ref": "owns"
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-solidarity-tax-credit"
+        ],
+        "reason": "If you owned your home in Quebec, check the number on your municipal tax bill. Income and your situation on December 31 of the base year matter."
+      },
+      {
+        "id": "m76",
+        "when": {
+          "all": [
+            {
+              "ref": "modest"
+            },
+            {
+              "not": {
+                "ref": "rents"
+              }
+            },
+            {
+              "not": {
+                "ref": "owns"
+              }
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-solidarity-tax-credit"
+        ],
+        "reason": "You may qualify for the sales tax part even if you do not pay rent or own a home. Check income, age and Quebec residence for the payment year."
+      },
+      {
+        "id": "m77",
+        "when": {
+          "any": [
+            {
+              "equals": [
+                {
+                  "ref": "region"
+                },
+                "Northwest Territories"
+              ]
+            },
+            {
+              "equals": [
+                {
+                  "ref": "region"
+                },
+                "Nunavut"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "northwest-territories-cost-of-living-tax-credit",
+          "nunavut-cost-of-living-tax-credit"
+        ],
+        "reason": "Check where you lived at the end of the year and which income counts on the territorial return. Your residence today alone is not enough."
+      },
+      {
+        "id": "m78",
+        "when": {
+          "contains": [
+            [
+              "Northwest Territories",
+              "Nunavut",
+              "Yukon"
+            ],
+            {
+              "ref": "region"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "northern-residents-deductions"
+        ],
+        "reason": "Your territory is a reason to check. You generally need to have lived in a listed zone for at least six months in a row."
+      },
+      {
+        "id": "m79",
+        "when": {
+          "all": [
+            {
+              "equals": [
+                {
+                  "ref": "region"
+                },
+                "Prince Edward Island"
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "p-e-i-essentials-benefit"
+        ],
+        "reason": "Check whether you were at least 19 and lived in P.E.I. at the start of the payment quarter. Higher income does not always rule this out."
+      },
+      {
+        "id": "m80",
+        "when": {
+          "ref": "business"
+        },
+        "group": "check",
+        "entry_ids": [
+          "cpp-or-qpp-contributions-on-self-employment-income"
+        ],
+        "reason": "If your self-employed income required pension plan payments, your tax software can work out the tax relief on those payments."
+      },
+      {
+        "id": "m81",
+        "when": {
+          "all": [
+            {
+              "ref": "business"
+            },
+            {
+              "contains": [
+                {
+                  "answer": "events"
+                },
+                "start"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "gst-hst-small-supplier-threshold"
+        ],
+        "reason": "Check whether your business needs to register for GST/HST. Sales and the kind of business matter, not just what you kept as profit."
+      },
+      {
+        "id": "m82",
+        "when": {
+          "all": [
+            {
+              "ref": "business"
+            },
+            {
+              "equals": [
+                {
+                  "ref": "region"
+                },
+                "Quebec"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "quebec-parental-insurance-premiums-on-self-employment-income"
+        ],
+        "reason": "If you paid Quebec parental insurance premiums on self-employed income, check the tax treatment in your software."
+      },
+      {
+        "id": "m83",
+        "when": {
+          "all": [
+            {
+              "ref": "modestOrUnknown"
+            },
+            {
+              "any": [
+                {
+                  "ref": "modest"
+                },
+                {
+                  "ref": "worker"
+                },
+                {
+                  "ref": "business"
+                },
+                {
+                  "ref": "senior"
+                },
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                },
+                {
+                  "ref": "rents"
+                },
+                {
+                  "ref": "owns"
+                }
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-sales-tax-credit",
+          "saskatchewan-low-income-tax-credit",
+          "newfoundland-and-labrador-income-supplement"
+        ],
+        "reason": "Check the provincial amount on your CRA benefit notice. It comes with a combined payment."
+      },
+      {
+        "id": "m84",
+        "when": {
+          "all": [
+            {
+              "ref": "middle"
+            },
+            {
+              "any": [
+                {
+                  "ref": "family"
+                },
+                {
+                  "ref": "partner"
+                }
+              ]
+            },
+            {
+              "differs": [
+                {
+                  "answer": "age"
+                },
+                "under18"
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-sales-tax-credit",
+          "saskatchewan-low-income-tax-credit"
+        ],
+        "reason": "Your 2026 income range is only a clue. Check your 2025 income and family size before counting this payment."
+      },
+      {
+        "id": "m85",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "rents"
+                },
+                {
+                  "ref": "owns"
+                }
+              ]
+            },
+            {
+              "not": {
+                "ref": "extraHigh"
+              }
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "northern-ontario-energy-credit"
+        ],
+        "reason": "Was your main home in a listed Northern Ontario district on December 31, 2025? Only then check these housing costs."
+      },
+      {
+        "id": "m86",
+        "when": {
+          "all": [
+            {
+              "ref": "extraHigh"
+            },
+            {
+              "ref": "family"
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "ontario-child-benefit",
+          "b-c-family-benefit"
+        ],
+        "reason": "Your 2025 income and number of children set this payment. A larger family or lower 2025 income can still qualify."
+      },
+      {
+        "id": "m87",
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "ref": "middle"
+                },
+                {
+                  "ref": "extraHigh"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "contains": [
+                    {
+                      "answer": "events"
+                    },
+                    "job"
+                  ]
+                },
+                {
+                  "contains": [
+                    {
+                      "answer": "events"
+                    },
+                    "prior"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "group": "check",
+        "entry_ids": [
+          "newfoundland-and-labrador-income-supplement",
+          "saskatchewan-low-income-tax-credit",
+          "ontario-sales-tax-credit"
+        ],
+        "reason": "Did your income change? These payments use your 2025 return. Check that return before ruling them out."
+      },
+      {
+        "id": "m88",
+        "when": true,
+        "group": "auto",
+        "entry_ids": [
+          "basic-personal-amount"
+        ],
+        "reason": "If you lived in Canada all year, your tax software usually includes this for you."
+      }
+    ],
+    "application_order": [
+      "Evaluate rules in array order. For each true condition, append its entries in listed order. Keep only the first rule for each entry.",
+      "Retain only in_scope entries whose place is Federal or equals the selected province. Missing, unsure and Federal show Canada-wide entries only.",
+      "The retained order is the shortlist ranking. Count from 1 after filtering. The separate action-plan workflow can include tailored guide steps."
+    ],
+    "groups": {
+      "likely": "Matches what you told us",
+      "check": "Worth checking",
+      "auto": "You probably get these automatically"
+    },
+    "missing_amount": "Unknown values are not zero. Read each entry for conditions and official sources."
+  },
+  "entries": {
+    "age-amount-for-people-65-and-older": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/age-amount-for-people-65-and-older.json"
+    },
+    "alberta-child-and-family-benefit": {
+      "place": "Alberta",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/alberta-child-and-family-benefit.json"
+    },
+    "alberta-seniors-property-tax-deferral": {
+      "place": "Alberta",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/alberta-seniors-property-tax-deferral.json"
+    },
+    "amount-for-an-eligible-dependant": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/amount-for-an-eligible-dependant.json"
+    },
+    "b-c-family-benefit": {
+      "place": "British Columbia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/b-c-family-benefit.json"
+    },
+    "b-c-home-owner-grant": {
+      "place": "British Columbia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/b-c-home-owner-grant.json"
+    },
+    "b-c-property-tax-deferment": {
+      "place": "British Columbia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/b-c-property-tax-deferment.json"
+    },
+    "b-c-property-transfer-tax-exemption-for-first-time-buyers": {
+      "place": "British Columbia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/b-c-property-transfer-tax-exemption-for-first-time-buyers.json"
+    },
+    "b-c-renters-tax-credit": {
+      "place": "British Columbia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/b-c-renters-tax-credit.json"
+    },
+    "basic-personal-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/basic-personal-amount.json"
+    },
+    "business-accounting-and-legal-fees": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/business-accounting-and-legal-fees.json"
+    },
+    "business-use-of-a-personal-vehicle": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/business-use-of-a-personal-vehicle.json"
+    },
+    "canada-child-benefit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-child-benefit.json"
+    },
+    "canada-disability-benefit-for-adults": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-disability-benefit-for-adults.json"
+    },
+    "canada-education-savings-grant": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-education-savings-grant.json"
+    },
+    "canada-employment-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-employment-amount.json"
+    },
+    "canada-groceries-and-essentials-benefit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-groceries-and-essentials-benefit.json"
+    },
+    "canada-learning-bond": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-learning-bond.json"
+    },
+    "canada-training-credit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-training-credit.json"
+    },
+    "canada-workers-benefit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/canada-workers-benefit.json"
+    },
+    "caregiver-amount-for-a-child-under-18": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/caregiver-amount-for-a-child-under-18.json"
+    },
+    "caregiver-amount-for-a-partner-or-eligible-adult-dependant": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/caregiver-amount-for-a-partner-or-eligible-adult-dependant.json"
+    },
+    "caregiver-amount-for-another-adult-relative": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/caregiver-amount-for-another-adult-relative.json"
+    },
+    "charitable-donations-and-gifts": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/charitable-donations-and-gifts.json"
+    },
+    "child-care-expenses": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/child-care-expenses.json"
+    },
+    "child-disability-benefit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/child-disability-benefit.json"
+    },
+    "cpp-or-qpp-contributions-on-self-employment-income": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/cpp-or-qpp-contributions-on-self-employment-income.json"
+    },
+    "disability-supports-for-work-or-school": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/disability-supports-for-work-or-school.json"
+    },
+    "disability-tax-credit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/disability-tax-credit.json"
+    },
+    "employee-stock-option-deduction": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/employee-stock-option-deduction.json"
+    },
+    "federal-tuition-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/federal-tuition-amount.json"
+    },
+    "first-home-savings-account-fhsa": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/first-home-savings-account-fhsa.json"
+    },
+    "first-time-home-buyers-gst-hst-rebate": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/first-time-home-buyers-gst-hst-rebate.json"
+    },
+    "government-student-loan-interest": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/government-student-loan-interest.json"
+    },
+    "gst-hst-input-tax-credits": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/gst-hst-input-tax-credits.json"
+    },
+    "gst-hst-small-supplier-threshold": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/gst-hst-small-supplier-threshold.json"
+    },
+    "guaranteed-income-supplement-gis": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/guaranteed-income-supplement-gis.json"
+    },
+    "home-accessibility-tax-credit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/home-accessibility-tax-credit.json"
+    },
+    "home-buyers-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/home-buyers-amount.json"
+    },
+    "home-workspace-for-the-self-employed": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/home-workspace-for-the-self-employed.json"
+    },
+    "indian-act-section-87-tax-exemption": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/indian-act-section-87-tax-exemption.json"
+    },
+    "manitoba-homeowners-affordability-tax-credit": {
+      "place": "Manitoba",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/manitoba-homeowners-affordability-tax-credit.json"
+    },
+    "manitoba-primary-caregiver-tax-credit": {
+      "place": "Manitoba",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/manitoba-primary-caregiver-tax-credit.json"
+    },
+    "manitoba-renters-affordability-tax-credit": {
+      "place": "Manitoba",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/manitoba-renters-affordability-tax-credit.json"
+    },
+    "medical-expense-tax-credit": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/medical-expense-tax-credit.json"
+    },
+    "moving-expenses-for-work-or-study": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/moving-expenses-for-work-or-study.json"
+    },
+    "new-brunswick-child-tax-benefit": {
+      "place": "New Brunswick",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/new-brunswick-child-tax-benefit.json"
+    },
+    "new-brunswick-harmonized-sales-tax-credit": {
+      "place": "New Brunswick",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/new-brunswick-harmonized-sales-tax-credit.json"
+    },
+    "new-brunswick-seniors-home-renovation-tax-credit": {
+      "place": "New Brunswick",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/new-brunswick-seniors-home-renovation-tax-credit.json"
+    },
+    "newfoundland-and-labrador-disability-benefit": {
+      "place": "Newfoundland and Labrador",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/newfoundland-and-labrador-disability-benefit.json"
+    },
+    "newfoundland-and-labrador-income-supplement": {
+      "place": "Newfoundland and Labrador",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/newfoundland-and-labrador-income-supplement.json"
+    },
+    "newfoundland-and-labrador-physical-activity-tax-credit": {
+      "place": "Newfoundland and Labrador",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/newfoundland-and-labrador-physical-activity-tax-credit.json"
+    },
+    "newfoundland-and-labrador-seniors-benefit": {
+      "place": "Newfoundland and Labrador",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/newfoundland-and-labrador-seniors-benefit.json"
+    },
+    "northern-ontario-energy-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/northern-ontario-energy-credit.json"
+    },
+    "northern-residents-deductions": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/northern-residents-deductions.json"
+    },
+    "northwest-territories-caregiver-amount": {
+      "place": "Northwest Territories",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/northwest-territories-caregiver-amount.json"
+    },
+    "northwest-territories-child-benefit": {
+      "place": "Northwest Territories",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/northwest-territories-child-benefit.json"
+    },
+    "northwest-territories-cost-of-living-tax-credit": {
+      "place": "Northwest Territories",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/northwest-territories-cost-of-living-tax-credit.json"
+    },
+    "nova-scotia-affordable-living-tax-credit": {
+      "place": "Nova Scotia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nova-scotia-affordable-living-tax-credit.json"
+    },
+    "nova-scotia-childrens-sports-and-arts-tax-credit": {
+      "place": "Nova Scotia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nova-scotia-childrens-sports-and-arts-tax-credit.json"
+    },
+    "nova-scotia-property-tax-rebate-for-seniors": {
+      "place": "Nova Scotia",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nova-scotia-property-tax-rebate-for-seniors.json"
+    },
+    "nunavut-amount-for-young-children": {
+      "place": "Nunavut",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nunavut-amount-for-young-children.json"
+    },
+    "nunavut-child-benefit": {
+      "place": "Nunavut",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nunavut-child-benefit.json"
+    },
+    "nunavut-cost-of-living-tax-credit": {
+      "place": "Nunavut",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/nunavut-cost-of-living-tax-credit.json"
+    },
+    "old-age-security-pension-oas": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/old-age-security-pension-oas.json"
+    },
+    "ontario-child-benefit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-child-benefit.json"
+    },
+    "ontario-childcare-access-and-relief-from-expenses-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-childcare-access-and-relief-from-expenses-credit.json"
+    },
+    "ontario-energy-and-property-tax-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-energy-and-property-tax-credit.json"
+    },
+    "ontario-land-transfer-tax-refund-for-first-time-buyers": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-land-transfer-tax-refund-for-first-time-buyers.json"
+    },
+    "ontario-lift-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-lift-credit.json"
+    },
+    "ontario-sales-tax-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-sales-tax-credit.json"
+    },
+    "ontario-senior-homeowners-property-tax-grant": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-senior-homeowners-property-tax-grant.json"
+    },
+    "ontario-seniors-care-at-home-tax-credit": {
+      "place": "Ontario",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/ontario-seniors-care-at-home-tax-credit.json"
+    },
+    "p-e-i-child-benefit": {
+      "place": "Prince Edward Island",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/p-e-i-child-benefit.json"
+    },
+    "p-e-i-childrens-wellness-tax-credit": {
+      "place": "Prince Edward Island",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/p-e-i-childrens-wellness-tax-credit.json"
+    },
+    "p-e-i-essentials-benefit": {
+      "place": "Prince Edward Island",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/p-e-i-essentials-benefit.json"
+    },
+    "p-e-i-transfer-tax-exemption-for-first-time-buyers": {
+      "place": "Prince Edward Island",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/p-e-i-transfer-tax-exemption-for-first-time-buyers.json"
+    },
+    "pension-income-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/pension-income-amount.json"
+    },
+    "pension-income-splitting": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/pension-income-splitting.json"
+    },
+    "quebec-amount-for-a-person-living-alone": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-amount-for-a-person-living-alone.json"
+    },
+    "quebec-career-extension-tax-credit": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-career-extension-tax-credit.json"
+    },
+    "quebec-childcare-expense-tax-credit": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-childcare-expense-tax-credit.json"
+    },
+    "quebec-education-savings-incentive-qesi": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-education-savings-incentive-qesi.json"
+    },
+    "quebec-grocery-and-energy-payment": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-grocery-and-energy-payment.json"
+    },
+    "quebec-home-buyers-tax-credit": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-home-buyers-tax-credit.json"
+    },
+    "quebec-home-support-services-for-seniors": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-home-support-services-for-seniors.json"
+    },
+    "quebec-independent-living-tax-credit-for-seniors": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-independent-living-tax-credit-for-seniors.json"
+    },
+    "quebec-parental-insurance-premiums-on-self-employment-income": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-parental-insurance-premiums-on-self-employment-income.json"
+    },
+    "quebec-refundable-tax-credit-for-medical-expenses": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-refundable-tax-credit-for-medical-expenses.json"
+    },
+    "quebec-senior-assistance-tax-credit": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-senior-assistance-tax-credit.json"
+    },
+    "quebec-shelter-allowance": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-shelter-allowance.json"
+    },
+    "quebec-solidarity-tax-credit": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-solidarity-tax-credit.json"
+    },
+    "quebec-tax-credit-for-access-to-homeownership": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-tax-credit-for-access-to-homeownership.json"
+    },
+    "quebec-tax-credit-for-caregivers": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-tax-credit-for-caregivers.json"
+    },
+    "quebec-tax-credit-for-childrens-activities": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-tax-credit-for-childrens-activities.json"
+    },
+    "quebec-work-premium": {
+      "place": "Quebec",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/quebec-work-premium.json"
+    },
+    "rdsp-disability-savings-grant-and-bond": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/rdsp-disability-savings-grant-and-bond.json"
+    },
+    "refundable-medical-expense-supplement": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/refundable-medical-expense-supplement.json"
+    },
+    "registered-education-savings-plan-resp": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/registered-education-savings-plan-resp.json"
+    },
+    "rrsp-contribution-deduction": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/rrsp-contribution-deduction.json"
+    },
+    "rrsp-home-buyers-plan": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/rrsp-home-buyers-plan.json"
+    },
+    "saskatchewan-active-families-benefit": {
+      "place": "Saskatchewan",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/saskatchewan-active-families-benefit.json"
+    },
+    "saskatchewan-first-time-home-buyers-tax-credit": {
+      "place": "Saskatchewan",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/saskatchewan-first-time-home-buyers-tax-credit.json"
+    },
+    "saskatchewan-graduate-retention-program": {
+      "place": "Saskatchewan",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/saskatchewan-graduate-retention-program.json"
+    },
+    "saskatchewan-low-income-tax-credit": {
+      "place": "Saskatchewan",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/saskatchewan-low-income-tax-credit.json"
+    },
+    "spouse-or-common-law-partner-amount": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/spouse-or-common-law-partner-amount.json"
+    },
+    "tax-free-savings-account-tfsa": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/tax-free-savings-account-tfsa.json"
+    },
+    "tuition-transfer-to-a-parent-or-grandparent": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/tuition-transfer-to-a-parent-or-grandparent.json"
+    },
+    "union-dues-and-mandatory-professional-fees": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/union-dues-and-mandatory-professional-fees.json"
+    },
+    "unused-disability-amount-from-a-dependant": {
+      "place": "Federal",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/unused-disability-amount-from-a-dependant.json"
+    },
+    "yukon-childrens-arts-amount": {
+      "place": "Yukon",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/yukon-childrens-arts-amount.json"
+    },
+    "yukon-childrens-fitness-tax-credit": {
+      "place": "Yukon",
+      "in_scope": true,
+      "record": "https://everycanadiantaxbreak.com/breaks/yukon-childrens-fitness-tax-credit.json"
+    }
+  },
+  "examples": [
+    {
+      "label": "Skip every question",
+      "answers": {},
+      "url": "https://everycanadiantaxbreak.com/finder/",
+      "full_shortlist": [
+        {
+          "entry": "basic-personal-amount",
+          "group": "auto"
+        }
+      ]
+    },
+    {
+      "label": "Quebec renter who paid medical bills",
+      "answers": {
+        "region": "Quebec",
+        "home": "rent",
+        "events": [
+          "medical"
+        ]
+      },
+      "url": "https://everycanadiantaxbreak.com/finder/",
+      "full_shortlist": [
+        {
+          "entry": "medical-expense-tax-credit",
+          "group": "check"
+        },
+        {
+          "entry": "quebec-solidarity-tax-credit",
+          "group": "check"
+        },
+        {
+          "entry": "quebec-shelter-allowance",
+          "group": "check"
+        },
+        {
+          "entry": "basic-personal-amount",
+          "group": "auto"
+        }
+      ]
+    },
+    {
+      "label": "Ontario student who paid tuition",
+      "answers": {
+        "region": "Ontario",
+        "work": [
+          "student"
+        ],
+        "events": [
+          "tuition"
+        ]
+      },
+      "url": "https://everycanadiantaxbreak.com/finder/",
+      "full_shortlist": [
+        {
+          "entry": "federal-tuition-amount",
+          "group": "likely"
+        },
+        {
+          "entry": "government-student-loan-interest",
+          "group": "check"
+        },
+        {
+          "entry": "tuition-transfer-to-a-parent-or-grandparent",
+          "group": "check"
+        },
+        {
+          "entry": "basic-personal-amount",
+          "group": "auto"
+        }
+      ]
+    },
+    {
+      "label": "Manitoba employee with a new baby",
+      "answers": {
+        "region": "Manitoba",
+        "work": [
+          "employee"
+        ],
+        "events": [
+          "baby"
+        ],
+        "household": [
+          "partner",
+          "kids"
+        ],
+        "income": "35to50"
+      },
+      "url": "https://everycanadiantaxbreak.com/finder/",
+      "full_shortlist": [
+        {
+          "entry": "canada-child-benefit",
+          "group": "likely"
+        },
+        {
+          "entry": "canada-workers-benefit",
+          "group": "check"
+        },
+        {
+          "entry": "child-care-expenses",
+          "group": "check"
+        },
+        {
+          "entry": "canada-employment-amount",
+          "group": "auto"
+        },
+        {
+          "entry": "union-dues-and-mandatory-professional-fees",
+          "group": "check"
+        },
+        {
+          "entry": "canada-groceries-and-essentials-benefit",
+          "group": "check"
+        },
+        {
+          "entry": "spouse-or-common-law-partner-amount",
+          "group": "check"
+        },
+        {
+          "entry": "basic-personal-amount",
+          "group": "auto"
+        }
+      ]
+    },
+    {
+      "label": "Legacy Ontario household example",
+      "answers": {
+        "region": "Ontario",
+        "income": "60to100",
+        "household": [
+          "partner",
+          "kids"
+        ],
+        "work": [
+          "employee"
+        ],
+        "events": [
+          "separated"
+        ]
+      },
+      "url": "https://everycanadiantaxbreak.com/finder/",
+      "full_shortlist": [
+        {
+          "entry": "canada-child-benefit",
+          "group": "likely"
+        },
+        {
+          "entry": "ontario-child-benefit",
+          "group": "check"
+        },
+        {
+          "entry": "child-care-expenses",
+          "group": "check"
+        },
+        {
+          "entry": "ontario-childcare-access-and-relief-from-expenses-credit",
+          "group": "check"
+        },
+        {
+          "entry": "canada-employment-amount",
+          "group": "auto"
+        },
+        {
+          "entry": "union-dues-and-mandatory-professional-fees",
+          "group": "check"
+        },
+        {
+          "entry": "canada-groceries-and-essentials-benefit",
+          "group": "check"
+        },
+        {
+          "entry": "ontario-sales-tax-credit",
+          "group": "check"
+        },
+        {
+          "entry": "basic-personal-amount",
+          "group": "auto"
+        }
+      ]
+    }
+  ],
+  "share": {
+    "urls": {
+      "en": "https://everycanadiantaxbreak.com/finder/",
+      "fr": "https://everycanadiantaxbreak.com/fr/questionnaire/"
+    },
+    "includesAnswers": false,
+    "includesResults": false,
+    "instructions": "Share only the public questionnaire address in the reader’s language. Old bookmarks can still be opened. Never add the answers or the results to a link."
+  },
+  "action_plan": {
+    "scope": "The finder shows one step at a time. It uses the selected answers to put tasks in order and offers a next step for each match. Mark a step done, save it for later, or choose another. With no answers it gives a general starting point.",
+    "runtime_url": "https://everycanadiantaxbreak.com/assets/action_plan.js",
+    "exported_function": "FinderPlan.buildPlan(matches, answers)"
+  }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "pension-income-amount",
+ "langue": "fr-CA",
+ "titre": "Montant pour revenu de pension",
+ "accroche": "Vous avez touché un revenu de pension admissible pour votre groupe d’âge.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Un revenu de pension admissible peut donner droit à un crédit fédéral calculé sur un montant maximal de 2 000 $. Le crédit lui-même représente une fraction de ce montant.",
+ "pourQui": "Vous avez touché un revenu de pension admissible pour votre groupe d’âge. Certaines pensions d’employeur sont admissibles même avant 65 ans.",
+ "valeur": "Jusqu’à 280 $ de moins en impôt fédéral pour 2026. Un crédit provincial peut aussi s’appliquer.",
+ "demarches": [
+  "Inscrivez vos feuillets de pension dans votre logiciel d’impôt.",
+  "Vérifiez le type de pension. Si vous fractionnez le revenu de pension, comparez les deux déclarations."
+ ],
+ "exemple": "Alex gagne 48 000 $ au Manitoba, dont 6 000 $ proviennent d’un régime de pension d’employeur admissible. Si l’impôt à payer est suffisant, Alex économise 280 $ au fédéral.",
+ "aSurveiller": "Les prestations du RPC, du RRQ et de la Sécurité de la vieillesse ne donnent pas droit à ce crédit à elles seules.",
+ "precautions": [
+  "Les prestations du RPC, du RRQ et de la Sécurité de la vieillesse ne donnent pas droit à ce crédit à elles seules."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets de pension et toute entente de fractionnement du revenu."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31400-montant-revenu-pension.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fractionnement-revenu-pension.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "retirement",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Demandez le montant dans la déclaration de l’année où vous avez reçu le revenu de pension admissible. Votre âge au 31 décembre peut déterminer quels versements sont admissibles.",
+ "precisionSurLeMontant": "Le crédit se calcule sur un maximum de 2 000 $ de revenu de pension admissible.",
+ "admissibiliteDetaillee": "L’admissibilité dépend de la source du revenu de pension et de votre âge à la fin de l’année. Certaines pensions d’employeur sont admissibles avant 65 ans. À elles seules, les prestations du RPC, du RRQ ou de la Sécurité de la vieillesse ne donnent pas droit au montant.",
+ "modeDeDemande": "Comparez votre feuillet au tableau de l’ARC et inscrivez le montant admissible à la ligne 31400. Si vous fractionnez un revenu de pension, utilisez le calcul du formulaire T1032.",
+ "baseDeCalcul": "Calculez 14 % de la première tranche de 2 000 $ de revenu de pension admissible. Le crédit ne peut dépasser l’impôt fédéral à payer.",
+ "baseDeCalculParProvince": {
+  "Québec": "Au Québec, la valeur du crédit fédéral est réduite de 16,5 %. Le Québec calcule son propre crédit séparément."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, l’économie d’impôt fédéral net peut atteindre environ 235 $, avant tout crédit provincial."
+ },
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 280
+ },
+ "lignesDeDeclaration": [
+  "31400"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118(3)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 280,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "En 2026, la réduction d’impôt fédéral correspond à 14 % de 2 000 $ de revenu de pension admissible. Les prestations du RPC, du RRQ et de la Sécurité de la vieillesse sont exclues.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "exempleChiffre": {
+  "montant": 280,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "En 2026, la réduction d’impôt fédéral correspond à 14 % de 2 000 $ de revenu de pension admissible. Les prestations du RPC, du RRQ et de la Sécurité de la vieillesse sont exclues.",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31400-montant-revenu-pension.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-118.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Documentation complémentaire",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fractionnement-revenu-pension.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "pension-income-splitting",
+   "titre": "Fractionnement du revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting/"
+  },
+  {
+   "id": "age-amount-for-people-65-and-older",
+   "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Essayer le fractionnement et vérifier le remboursement de la pension de la Sécurité de la vieillesse",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/pension-et-sv/"
+  }
+ ]
+}

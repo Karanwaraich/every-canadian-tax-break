@@ -1,0 +1,105 @@
+{
+ "id": "b-c-property-tax-deferment",
+ "langue": "fr-CA",
+ "titre": "Report de l’impôt foncier en Colombie-Britannique",
+ "accroche": "La province peut avancer votre impôt foncier. Vous remboursez le prêt avec intérêts.",
+ "provinceOuTerritoire": "Colombie-Britannique",
+ "periode": "2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Vous pouvez reporter l’impôt admissible. Votre maison sert de garantie au prêt.",
+ "pourQui": "Vous êtes propriétaire de votre résidence principale et habitez en Colombie-Britannique depuis au moins un an. Vous avez la citoyenneté canadienne ou le statut de résident permanent. Le programme ordinaire vise les personnes qui ont au moins 55 ans cette année, les conjoints survivants et les personnes ayant une déficience admissible. Si vous avez un enfant à charge, vérifiez le programme pour les familles.",
+ "valeur": "Vous pouvez reporter l’impôt admissible. Votre maison sert de garantie au prêt.",
+ "demarches": [
+  "Demandez d’abord la subvention aux propriétaires. Vérifiez le solde de l’impôt foncier de cette année.",
+  "Vérifiez la valeur nette de votre maison, soit la part qui vous reste après les dettes. Il faut au moins 25 % pour le programme ordinaire ou 15 % pour les familles avec enfants.",
+  "Faites ou renouvelez votre demande auprès de la province avant l’échéance de votre compte pour éviter les pénalités. Pour 2026, la date limite de demande est le 31 décembre 2026."
+ ],
+ "exemple": "Fran a 62 ans et gagne 42 000 $ en Colombie-Britannique. Après la subvention, il lui reste 2 000 $ d’impôt foncier à payer. Si la province paie cette somme, Fran lui doit 2 000 $ plus les intérêts.",
+ "aSurveiller": "Même si le report se renouvelle automatiquement, vous devez redemander la subvention chaque année. Le prêt exclut les impôts impayés des années passées.",
+ "precautions": [
+  "Même si le report se renouvelle automatiquement, vous devez redemander la subvention chaque année. Le prêt exclut les impôts impayés des années passées."
+ ],
+ "piecesAConserver": [
+  "Votre avis d’impôt foncier, votre avis d’évaluation, vos relevés d’hypothèque et de marge de crédit, et la confirmation du prêt."
+ ],
+ "sources": [
+  "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96249_01",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/75_2017",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/57_98",
+  "https://forms.gov.bc.ca/taxes/property-tax-deferment-equity-calculator/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-property-tax-deferment/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/b-c-property-tax-deferment/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/b-c-property-tax-deferment.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/b-c-property-tax-deferment.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "housing",
+ "periodId": "covered-years-2026",
+ "precisionSurLeMontant": "Pour l’impôt de 2026, la province ajoute deux points de pourcentage au taux préférentiel. Elle révise le taux chaque trimestre. Les intérêts s’ajoutent au solde chaque mois. Les années précédentes ont leurs propres règles.",
+ "admissibiliteDetaillee": "Vous êtes propriétaire de votre résidence principale et habitez en Colombie-Britannique depuis au moins un an. Vous avez la citoyenneté canadienne ou le statut de résident permanent. Le programme ordinaire vise les personnes qui ont au moins 55 ans cette année, les conjoints survivants et les personnes ayant une déficience admissible. Si vous avez un enfant à charge, vérifiez le programme pour les familles.",
+ "modeDeDemande": "Demandez d’abord la subvention aux propriétaires. Vérifiez le solde de l’impôt foncier de cette année. Vérifiez la valeur nette de votre maison, soit la part qui vous reste après les dettes. Il faut au moins 25 % pour le programme ordinaire ou 15 % pour les familles avec enfants. Faites ou renouvelez votre demande auprès de la province avant l’échéance de votre compte pour éviter les pénalités. Pour 2026, la date limite de demande est le 31 décembre 2026.",
+ "exceptionADistinguer": "Même si le report se renouvelle automatiquement, vous devez redemander la subvention chaque année. Le prêt exclut les impôts impayés des années passées.",
+ "documentsAVerifier": "Votre avis d’impôt foncier, votre avis d’évaluation, vos relevés d’hypothèque et de marge de crédit, et la confirmation du prêt.",
+ "baseDeCalcul": "Pour l’impôt de 2026, la province ajoute deux points de pourcentage au taux préférentiel. Elle révise le taux chaque trimestre. Les intérêts s’ajoutent au solde chaque mois. Les années précédentes ont leurs propres règles.",
+ "dispositionApplicable": "Land Tax Deferment Act de la Colombie-Britannique, art. 5, 8, 9, 11 et 12",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96249_01",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/75_2017",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/57_98",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://forms.gov.bc.ca/taxes/property-tax-deferment-equity-calculator/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "b-c-home-owner-grant",
+   "titre": "Subvention aux propriétaires en Colombie-Britannique",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-home-owner-grant/"
+  },
+  {
+   "id": "home-accessibility-tax-credit",
+   "titre": "Crédit d’impôt pour l’accessibilité domiciliaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-accessibility-tax-credit/"
+  }
+ ]
+}

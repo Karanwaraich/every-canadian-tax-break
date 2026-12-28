@@ -1,0 +1,97 @@
+{
+ "id": "scientific-research-and-experimental-development-incentives",
+ "langue": "fr-CA",
+ "titre": "Encouragements fiscaux pour la recherche scientifique et le développement expérimental",
+ "accroche": "L’entreprise exécute des travaux admissibles au Canada, met des hypothèses à l’essai et conserve les résultats.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Entreprise",
+ "typeDeMesure": "Crédit d’impôt et déduction",
+ "resume": "Une entreprise qui effectue des travaux admissibles de recherche et développement au Canada peut déduire certaines dépenses et obtenir un crédit d’impôt à l’investissement. Certains crédits sont remboursables.",
+ "pourQui": "L’entreprise exécute des travaux admissibles au Canada, met des hypothèses à l’essai et conserve les résultats. L’achat d’une mise à niveau courante ne suffit pas.",
+ "valeur": "Certaines dépenses de recherche sont déductibles du revenu. Un crédit peut aussi réduire l’impôt de l’entreprise.",
+ "demarches": [
+  "Consignez les heures du personnel, les coûts, les essais et les résultats.",
+  "Transmettez la demande de RS&DE avec la déclaration de l’entreprise dans le délai prescrit."
+ ],
+ "exemple": "En Saskatchewan, l’entreprise de Ren a un revenu imposable de 95 000 $. Sa demande approuvée lui donne droit à un crédit fédéral de 1 000 $. Comme elle doit au moins ce montant en impôt, elle économise 1 000 $.",
+ "aSurveiller": "Une demande de crédit pour la recherche présentée après la date limite peut être refusée.",
+ "precautions": [
+  "Une demande de crédit pour la recherche présentée après la date limite peut être refusée."
+ ],
+ "piecesAConserver": [
+  "Des notes datées décrivant le problème technique, les essais, les heures de travail du personnel et les coûts."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/quoi-consistent-ecouragements-fiscaux-rsde.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-37.html",
+  "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/politique-exigences-production.html",
+  "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/politique-depenses-capital.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/scientific-research-and-experimental-development-incentives.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deduction",
+  "special-rule"
+ ],
+ "topicId": "business",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Consignez les travaux et les dépenses au fur et à mesure. Le délai habituel de l’ARC pour déclarer une dépense de recherche scientifique et de développement expérimental (RS&DE) est de 12 mois après la date limite de production de votre déclaration, soit généralement 18 mois après la fin de l’année d’imposition pour une société. Certaines dépenses en capital engagées après le 15 décembre 2024 peuvent de nouveau être admissibles si elles respectent les conditions.",
+ "admissibiliteDetaillee": "Les sociétés, particuliers, fiducies et sociétés de personnes peuvent être admissibles. Les travaux doivent comprendre une investigation systématique visant une avancée scientifique ou technologique. Les travaux de développement ordinaires ne suffisent pas.",
+ "modeDeDemande": "Consignez les travaux et les dépenses au fur et à mesure. Décrivez-les sur le formulaire T661 et produisez l’annexe de crédit d’impôt à l’investissement applicable avant la date limite.",
+ "baseDeCalcul": "Le crédit dépend des frais de recherche engagés au Canada qui sont admissibles et du type d’entreprise qui les déclare. Certaines entreprises peuvent recevoir un remboursement même si elles n’ont aucun impôt à payer. L’exemple compte le crédit de 1 000 $ une seule fois.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 37 (déduction des dépenses)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/quoi-consistent-ecouragements-fiscaux-rsde.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-37.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/politique-exigences-production.html",
+   "usage": [
+    "Règles et dates",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/recherche-scientifique-developpement-experimental-programme-encouragements-fiscaux/politique-depenses-capital.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "apprenticeship-job-creation-tax-credit",
+   "titre": "Crédit d’impôt pour la création d’emplois d’apprentis",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/apprenticeship-job-creation-tax-credit/"
+  },
+  {
+   "id": "federal-small-business-deduction",
+   "titre": "Déduction fédérale accordée aux petites entreprises",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-small-business-deduction/"
+  }
+ ]
+}

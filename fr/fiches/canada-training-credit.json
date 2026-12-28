@@ -1,0 +1,84 @@
+{
+ "id": "canada-training-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit canadien pour la formation",
+ "accroche": "Vous respectez les conditions d’âge et de résidence.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Études",
+ "typeDeMesure": "Crédit remboursable",
+ "resume": "Vous pouvez récupérer jusqu’à la moitié des frais de scolarité ou d’examen admissibles, sans dépasser le plafond du crédit canadien pour la formation indiqué sur votre avis de cotisation.",
+ "pourQui": "Vous respectez les conditions d’âge et de résidence. Votre avis de cotisation de l’ARC indique un montant disponible au titre du crédit canadien pour la formation.",
+ "valeur": "Jusqu’à la moitié des frais admissibles, dans la limite de vos droits inutilisés au crédit pour la formation.",
+ "demarches": [
+  "Repérez le « plafond du crédit canadien pour la formation » sur votre plus récent avis de cotisation de l’ARC. Gardez le montant sous la main quand vous inscrivez vos frais de scolarité ou d’examen."
+ ],
+ "exemple": "Ève, 34 ans, gagne 52 000 $ en Ontario et paie 800 $ de frais de scolarité admissibles. Son avis de cotisation indique un plafond de 300 $. Elle demande 300 $, le moins élevé de ce plafond et de la moitié des frais (400 $).",
+ "aSurveiller": "Le montant demandé ne peut pas dépasser le plafond du crédit indiqué sur votre avis de cotisation.",
+ "precautions": [
+  "Le montant demandé ne peut pas dépasser le plafond du crédit indiqué sur votre avis de cotisation."
+ ],
+ "piecesAConserver": [
+  "Le reçu des frais de scolarité ou d’examen et votre plus récent plafond du crédit pour la formation."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45350-credit-canadien-pour-la-formation.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-training-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/canada-training-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/canada-training-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/canada-training-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "education",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "Il faut généralement avoir résidé au Canada toute l’année, avoir de 26 à 65 ans en fin d’année, avoir un montant disponible et payer des frais admissibles à un établissement canadien ou à un organisme d’examen admissible.",
+ "modeDeDemande": "Vérifiez votre plafond du crédit canadien pour la formation sur votre dernier avis de cotisation. Utilisez l’annexe 11 et demandez le crédit à la ligne 45350. Tenez aussi compte du crédit pour frais de scolarité sur cette annexe. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Ce crédit remboursable correspond au moins élevé de la moitié des frais admissibles et de votre plafond disponible pour le crédit canadien pour la formation. Réduisez en conséquence les frais de scolarité qui donnent droit au crédit fédéral.",
+ "lignesDeDeclaration": [
+  "45350"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 122.91",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45350-credit-canadien-pour-la-formation.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "federal-tuition-amount",
+   "titre": "Crédit fédéral pour frais de scolarité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/federal-tuition-amount/"
+  },
+  {
+   "id": "government-student-loan-interest",
+   "titre": "Intérêts payés sur un prêt étudiant gouvernemental",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/government-student-loan-interest/"
+  }
+ ]
+}

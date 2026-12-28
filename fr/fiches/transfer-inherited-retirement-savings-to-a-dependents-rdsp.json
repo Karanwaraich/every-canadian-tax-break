@@ -1,0 +1,89 @@
+{
+ "id": "transfer-inherited-retirement-savings-to-a-dependents-rdsp",
+ "langue": "fr-CA",
+ "titre": "Transfert de l’épargne-retraite d’une personne décédée au REEI d’une personne à charge",
+ "accroche": "Vous dépendiez financièrement de votre parent ou grand-parent en raison d’une déficience.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Santé et handicap",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "Les sommes admissibles du REER ou du FERR d’un parent ou d’un grand-parent décédé peuvent être transférées dans le REEI de la personne à charge avec une déduction compensatoire. Le transfert ne donne pas droit à une subvention pour l’épargne-invalidité. Le retrait est imposable.",
+ "pourQui": "Vous dépendiez financièrement de votre parent ou grand-parent en raison d’une déficience. Son régime et votre REEI doivent respecter les conditions de transfert.",
+ "valeur": "Le transfert peut se faire sans impôt immédiat. Les retraits futurs peuvent être imposables.",
+ "demarches": [
+  "Renseignez-vous auprès de la personne qui administre la succession et de votre institution financière sur la possibilité d’un transfert direct.",
+  "Vérifiez le montant qui peut encore être versé dans votre REEI."
+ ],
+ "exemple": "Mira habite en Ontario et a 20 000 $ d’autres revenus. Son parent décédé subvenait à ses besoins. Les règles successorales lui permettent de transférer 5 000 $ du REER de ce parent à son REEI. Le transfert utilise 5 000 $ de ses droits et ne donne droit à aucune subvention de contrepartie. De l’impôt pourrait être payable plus tard.",
+ "aSurveiller": "Le transfert utilise vos droits de cotisation au REEI et ne donne pas droit à une subvention de contrepartie.",
+ "precautions": [
+  "Le transfert utilise vos droits de cotisation au REEI et ne donne pas droit à une subvention de contrepartie."
+ ],
+ "piecesAConserver": [
+  "Les relevés de la succession et du régime, les documents de transfert signés et la preuve de dépendance financière."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-invalidite-reei/limite-reei-transferts.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/reer.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/transfer-inherited-retirement-savings-to-a-dependents-rdsp/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/transfer-inherited-retirement-savings-to-a-dependents-rdsp/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/transfer-inherited-retirement-savings-to-a-dependents-rdsp.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/transfer-inherited-retirement-savings-to-a-dependents-rdsp.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "health-and-disability",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Effectuez le versement admissible au REEI dans l’année où le produit est inclus dans le revenu ou dans les 60 jours qui suivent la fin de cette année, sauf si le ministre accepte un délai plus long.",
+ "admissibiliteDetaillee": "L’enfant ou le petit-enfant devait dépendre financièrement de la personne décédée en raison d’une déficience physique ou mentale. Il doit être le bénéficiaire du REEI et son régime doit avoir suffisamment de droits de cotisation à vie inutilisés.",
+ "modeDeDemande": "Organisez le transfert avec la succession et l’émetteur du REEI. Utilisez le formulaire RC4625 ou l’équivalent fourni par l’émetteur. Le bénéficiaire déclare le produit admissible et demande la déduction correspondante. La succession peut aussi avoir des montants à inscrire dans la déclaration finale.",
+ "baseDeCalcul": "Le transfert peut se faire sans impôt immédiat. Les retraits ultérieurs peuvent être imposables.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, par. 60.02(2)",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-invalidite-reei/limite-reei-transferts.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/reer.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "rdsp-disability-savings-grant-and-bond",
+   "titre": "Subvention et bon canadiens pour l’épargne-invalidité",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/rdsp-disability-savings-grant-and-bond/"
+  },
+  {
+   "id": "disability-tax-credit",
+   "titre": "Crédit d’impôt pour personnes handicapées (CIPH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-tax-credit/"
+  }
+ ]
+}

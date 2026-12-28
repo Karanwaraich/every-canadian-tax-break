@@ -1,0 +1,125 @@
+{
+ "id": "registered-education-savings-plan-resp",
+ "langue": "fr-CA",
+ "titre": "Régime enregistré d’épargne-études (REEE)",
+ "accroche": "Vous souhaitez épargner pour les études d’un bénéficiaire au moyen d’un régime enregistré d’épargne-études.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Études",
+ "typeDeMesure": "Report d’impôt",
+ "resume": "L’épargne accumulée dans le régime n’est pas imposée chaque année au Canada. Les paiements d’aide aux études provenant de subventions et de revenus de placement sont généralement imposables pour l’étudiant.",
+ "pourQui": "Vous souhaitez épargner pour les études d’un bénéficiaire au moyen d’un régime enregistré d’épargne-études.",
+ "valeur": "Le rendement du régime n’est pas imposé chaque année. Lorsque l’étudiant retire des subventions et des revenus de placement, c’est généralement lui qui doit l’impôt sur ces sommes.",
+ "demarches": [
+  "Avant d’ouvrir un REEE pour l’enfant, demandez à la banque ou à la société de placement quelles subventions elle peut demander en son nom."
+ ],
+ "exemple": "Rosa gagne 72 000 $ en Alberta. Le REEE de son enfant rapporte 200 $ d’intérêts bancaires cette année. Comme l’argent reste dans le régime, aucun impôt n’est exigible cette année sur les 200 $. Le revenu pourra être imposé entre les mains de l’étudiant s’il est versé plus tard comme paiement d’aide aux études.",
+ "aSurveiller": "Le plafond à vie des cotisations s’applique à l’ensemble des REEE du même bénéficiaire.",
+ "precautions": [
+  "Le plafond à vie des cotisations s’applique à l’ensemble des REEE du même bénéficiaire."
+ ],
+ "piecesAConserver": [
+  "Les relevés du REEE et les cotisations versées dans tous les régimes de l’enfant."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4092/regimes-enregistres-epargne-etudes-reee.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-146.1.html",
+  "https://www.canada.ca/fr/services/prestations/education/epargne-etudes/estimation-montants.html",
+  "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-education-savings-plans-resps/registered-education-savings-plans-resps.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/registered-education-savings-plan-resp.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deferral"
+ ],
+ "topicId": "education",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Si votre enfant a 15 ans en 2026, vérifiez les cotisations à son REEE d’ici le 31 décembre. Pour recevoir la SCEE à 16 ou 17 ans, il faut qu’au moins 2 000 $ aient été versés et n’aient pas été retirés avant la fin de l’année de ses 15 ans, ou qu’au moins 100 $ aient été versés au cours de chacune de quatre années et n’aient pas été retirés avant cette date. Cette échéance concerne l’admissibilité à la subvention. Il n’y a pas d’échéance annuelle générale pour épargner dans un REEE.",
+ "precisionSurLeMontant": "Les cotisations à l’ensemble des REEE d’un bénéficiaire sont plafonnées à 50 000 $ à vie.",
+ "admissibiliteDetaillee": "Les cotisations personnelles à tous les REEE d’un même bénéficiaire sont généralement soumises à un plafond cumulatif commun de 50 000 $. Elles ne sont pas déductibles et peuvent généralement être remboursées sans impôt.",
+ "modeDeDemande": "Ouvrez un régime auprès d’un promoteur participant et suivez aussi les cotisations des autres membres de la famille. Donnez au promoteur une preuve d’inscription aux études pour demander des paiements d’aide aux études.",
+ "baseDeCalcul": "Les cotisations à un REEE ne réduisent pas votre impôt sur le revenu. Les revenus de placement s’accumulent à l’abri de l’impôt tant qu’ils restent dans le régime. Le retrait de vos propres cotisations suit des règles différentes de celles des retraits de subventions et de revenus de placement.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 146.1",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "exempleChiffre": {
+  "montant": 50000,
+  "unite": "Plafond de cotisation à vie",
+  "periode": "Plafond à vie selon les règles de 2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Des proches ont versé 20 000 $ dans l’ensemble des REEE d’un bénéficiaire. Il reste 30 000 $ avant d’atteindre son plafond à vie. Les cotisations ne sont pas déductibles de l’impôt sur le revenu. Les subventions gouvernementales pour études sont distinctes.",
+  "source": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-education-savings-plans-resps/registered-education-savings-plans-resps.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4092/regimes-enregistres-epargne-etudes-reee.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/section-146.1.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/services/prestations/education/epargne-etudes/estimation-montants.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-education-savings-plans-resps/registered-education-savings-plans-resps.html",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "echeances": [
+  {
+   "date": "2026-12-31",
+   "nature": "Date limite conditionnelle",
+   "page": "https://everycanadiantaxbreak.com/fr/echeances/31-decembre/",
+   "source": "https://www.canada.ca/fr/services/prestations/education/epargne-etudes/estimation-montants.html"
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-education-savings-grant",
+   "titre": "Subvention canadienne pour l’épargne-études",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-education-savings-grant/"
+  },
+  {
+   "id": "canada-learning-bond",
+   "titre": "Bon d’études canadien",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-learning-bond/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Calculer la subvention pour votre REEE",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/subvention-reee/"
+  },
+  {
+   "titre": "Vérifier les bons et subventions supplémentaires pour votre REEE",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/subventions-et-bon-reee/"
+  }
+ ]
+}

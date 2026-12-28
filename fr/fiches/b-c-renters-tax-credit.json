@@ -1,0 +1,118 @@
+{
+ "id": "b-c-renters-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt de la Colombie-Britannique pour les locataires",
+ "accroche": "Vous habitiez en Colombie-Britannique à la fin de l’année et avez loué un logement admissible pendant au moins six périodes d’un mois.",
+ "provinceOuTerritoire": "Colombie-Britannique",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Un locataire ou un couple admissible peut demander jusqu’à 400 $. En 2026, le crédit diminue progressivement entre 66 189 $ et 86 189 $ de revenu rajusté. En 2025, les deux seuils étaient de 64 764 $ et de 84 764 $.",
+ "pourQui": "Vous habitiez en Colombie-Britannique à la fin de l’année et avez loué un logement admissible pendant au moins six périodes d’un mois. Vous devez avoir au moins 19 ans, être parent ou avoir un époux ou conjoint de fait.",
+ "valeur": "Jusqu’à 400 $ par locataire ou par couple. En 2026, le crédit diminue à partir d’un revenu pris en compte de 66 189 $, conjoint compris s’il y a lieu. Il tombe à zéro à 86 189 $.",
+ "demarches": [
+  "Réunissez les adresses, dates de location, noms des propriétaires et montants de loyer.",
+  "Remplissez la section pour locataires de votre déclaration provinciale. Une seule demande est permise par couple."
+ ],
+ "exemple": "Alex, célibataire, a loué un logement admissible toute l’année en Colombie-Britannique. La province retient un revenu de 50 000 $ d’après sa déclaration. Alex reçoit 400 $, même sans impôt à payer.",
+ "aSurveiller": "Un seul crédit est accordé par couple. Des colocataires qui ne sont pas conjoints peuvent avoir droit au crédit chacun de leur côté. Le loyer payé à un parent, à un frère ou à une sœur n’est généralement pas admissible.",
+ "precautions": [
+  "Un seul crédit est accordé par couple.",
+  "Des colocataires qui ne sont pas conjoints peuvent avoir droit au crédit chacun de leur côté.",
+  "Le loyer payé à un parent, à un frère ou à une sœur n’est généralement pas admissible."
+ ],
+ "piecesAConserver": [
+  "Le montant du loyer payé, les adresses, les mois de location et les coordonnées du propriétaire."
+ ],
+ "sources": [
+  "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_00",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/colombie-britannique/5010-pc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-renters-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/b-c-renters-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/b-c-renters-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/b-c-renters-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Demandez le crédit dans votre déclaration de 2026. Vous devez avoir occupé un logement locatif admissible en Colombie-Britannique pendant au moins six périodes d’un mois en 2026. Vous pouvez compter des mois passés à différentes adresses. Vérifiez votre âge, votre situation familiale et votre lieu de résidence au 31 décembre.",
+ "admissibiliteDetaillee": "Vous devez résider en Colombie-Britannique à la fin de l’année et avoir occupé un logement locatif admissible pendant au moins six périodes d’un mois. Vous devez avoir au moins 19 ans, avoir un conjoint ou être parent. Le loyer payé à un propriétaire avec qui vous avez un lien de dépendance, par exemple un parent, un frère ou une sœur, est exclu.",
+ "modeDeDemande": "Remplissez le formulaire BC479. Des colocataires admissibles qui ne sont pas conjoints peuvent chacun demander le crédit. Un couple qui vit ensemble peut le demander une seule fois, même si les conjoints louent des logements distincts pour travailler ou étudier.",
+ "baseDeCalcul": "La Colombie-Britannique part du revenu net inscrit dans votre déclaration fédérale et, s’il y a lieu, dans celle de votre époux ou conjoint de fait. Elle applique ensuite les ajustements prévus au formulaire provincial. Le montant de votre loyer ne détermine pas celui du crédit.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 400
+ },
+ "dispositionApplicable": "British Columbia Income Tax Act, art. 8.3",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 400,
+  "frequence": "annuelle",
+  "annees": [
+   2026
+  ],
+  "legende": "Crédit remboursable de 2026 pour un locataire admissible ayant un revenu rajusté de 66 189 $ ou moins et six mois de location admissibles. Un couple cohabitant ne peut présenter qu’une seule demande.",
+  "periode": "2026",
+  "source": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit"
+ },
+ "exempleChiffre": {
+  "montant": 400,
+  "unite": "Crédit d’impôt remboursable",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Crédit remboursable de 2026 pour un locataire admissible ayant un revenu rajusté de 66 189 $ ou moins et six mois de location admissibles. Un couple cohabitant ne peut présenter qu’une seule demande.",
+  "source": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit"
+ },
+ "references": [
+  {
+   "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit",
+   "usage": [
+    "Règles du programme",
+    "Règles et dates",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_00",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/colombie-britannique/5010-pc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "canada-workers-benefit",
+   "titre": "Allocation canadienne pour les travailleurs (ACT)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-workers-benefit/"
+  }
+ ]
+}

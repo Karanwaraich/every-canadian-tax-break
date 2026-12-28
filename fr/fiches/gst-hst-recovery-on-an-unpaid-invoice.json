@@ -1,0 +1,89 @@
+{
+ "id": "gst-hst-recovery-on-an-unpaid-invoice",
+ "langue": "fr-CA",
+ "titre": "Récupérer la TPS/TVH sur une facture impayée",
+ "accroche": "Vous avez déclaré la vente, remis la TPS/TVH et radié la créance.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Règles en vigueur",
+ "theme": "Entreprise",
+ "typeDeMesure": "Rajustement des taxes de vente",
+ "resume": "Une entreprise inscrite qui a remis la taxe de vente sur une facture irrécouvrable peut récupérer la portion de taxe correspondant à la créance radiée.",
+ "pourQui": "Vous avez déclaré la vente, remis la TPS/TVH et radié la créance. Vous et l’acheteur deviez traiter sans lien de dépendance. Une vente à votre conjoint ou à une société que vous contrôlez ne répond pas à cette condition.",
+ "valeur": "Vous pourriez récupérer la taxe de vente comprise dans la créance que vous avez dû radier.",
+ "demarches": [
+  "Conservez la facture et les preuves que la créance est irrécouvrable.",
+  "Déclarez la portion de taxe admissible dans votre déclaration de TPS/TVH."
+ ],
+ "exemple": "Ana tire 62 000 $ de son entreprise en Ontario. Elle remet 13 $ de TVH sur une facture de 113 $. Le client ne paie pas. Ana radie la créance en entier et peut récupérer les 13 $ de TVH.",
+ "aSurveiller": "Si le client finit par payer, vous pourriez devoir remettre une partie de la taxe récupérée.",
+ "precautions": [
+  "Si le client finit par payer, vous pourriez devoir remettre une partie de la taxe récupérée."
+ ],
+ "piecesAConserver": [
+  "La facture impayée, les preuves de vos démarches de recouvrement et le montant de taxe de vente déjà déclaré."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/calculer-preparer-declarer/instructions-preparer-declaration.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/E-15/section-231.html?wbdisable=true",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/exigences-dates-limites-matiere-declaration.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-recovery-on-an-unpaid-invoice/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-recovery-on-an-unpaid-invoice/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-recovery-on-an-unpaid-invoice.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-recovery-on-an-unpaid-invoice.md"
+ },
+ "annees": [],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "rebate"
+ ],
+ "topicId": "business",
+ "periodId": "guidance",
+ "quandAgir": "Radiez d’abord la créance dans vos livres. Selon le paragraphe 231(4) de la Loi sur la taxe d’accise, le délai de quatre ans se calcule à compter de la date limite de production de la déclaration pour la période où vous avez radié la créance. Si vous récupérez ensuite toute la somme ou une partie, déclarez la taxe correspondante pour la période où vous avez reçu le paiement.",
+ "admissibiliteDetaillee": "Le client doit être sans lien de dépendance avec vous. La TPS/TVH sur la vente doit avoir été déclarée et remise, et la créance, radiée dans vos livres. Certaines méthodes comptables peuvent modifier le résultat.",
+ "modeDeDemande": "Utilisez la formule proportionnelle de l’ARC et demandez le redressement dans la déclaration de TPS/TVH, habituellement à la ligne 107. Gardez la facture et les preuves de remise de la taxe, de recouvrement et de radiation. La déduction de créance irrécouvrable aux fins de l’impôt se calcule séparément.",
+ "baseDeCalcul": "La facture de 113 $ comprend 100 $ pour la vente et 13 $ de taxes. Si vous radiez seulement une partie de la créance, vous pouvez récupérer seulement la même proportion des taxes.",
+ "lignesDeDeclaration": [
+  "107"
+ ],
+ "dispositionApplicable": "Loi sur la taxe d’accise, art. 231",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/calculer-preparer-declarer/instructions-preparer-declaration.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/E-15/section-231.html?wbdisable=true",
+   "usage": [
+    "Texte législatif",
+    "Règles et dates",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tps-tvh-entreprises/produire-declaration-tps-tvh/exigences-dates-limites-matiere-declaration.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "gst-hst-input-tax-credits",
+   "titre": "Crédits de taxe sur les intrants (TPS/TVH)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/gst-hst-input-tax-credits/"
+  },
+  {
+   "id": "uncollectible-client-invoices",
+   "titre": "Créances irrécouvrables d’une entreprise",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/uncollectible-client-invoices/"
+  }
+ ]
+}

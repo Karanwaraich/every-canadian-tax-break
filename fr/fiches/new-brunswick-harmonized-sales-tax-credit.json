@@ -1,0 +1,97 @@
+{
+ "id": "new-brunswick-harmonized-sales-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit pour la taxe de vente harmonisée du Nouveau-Brunswick",
+ "accroche": "Votre famille respecte les critères de revenu et de résidence du Nouveau-Brunswick.",
+ "provinceOuTerritoire": "Nouveau-Brunswick",
+ "periode": "Juillet 2026 à juin 2027",
+ "theme": "Impôts courants et dons",
+ "typeDeMesure": "Versement d’une prestation",
+ "resume": "Un versement trimestriel non imposable compense une partie des taxes de vente payées par les ménages à revenu faible ou modeste.",
+ "pourQui": "Votre famille respecte les critères de revenu et de résidence du Nouveau-Brunswick.",
+ "valeur": "Jusqu’à 300 $ par adulte par année, plus des montants pour les enfants. Le total diminue de 2 ¢ par dollar de revenu au-delà de 35 000 $.",
+ "demarches": [
+  "Produisez votre déclaration et, le cas échéant, celle de votre conjoint.",
+  "Consultez l’avis de versement de l’ARC."
+ ],
+ "exemple": "Cam vit au Nouveau-Brunswick, sans conjoint ni enfant. Sa déclaration de 2025 indique un revenu rajusté de 30 000 $. Cam est admissible aux quatre trimestres de juillet 2026 à juin 2027. Le crédit du Nouveau-Brunswick totalise 300 $, soit 75 $ par trimestre.",
+ "aSurveiller": "Un déménagement dans une autre province en cours d’année peut modifier vos versements.",
+ "precautions": [
+  "Un déménagement dans une autre province en cours d’année peut modifier vos versements."
+ ],
+ "piecesAConserver": [
+  "Les avis des deux conjoints, leurs revenus et les dates de résidence au Nouveau-Brunswick."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouveau-brunswick.html",
+  "https://laws.gnb.ca/en/document/cs/N-6.001",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html",
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nouveau-brunswick/5004-pc.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-harmonized-sales-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-harmonized-sales-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-harmonized-sales-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/new-brunswick-harmonized-sales-tax-credit.md"
+ },
+ "annees": [
+  2026,
+  2027
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "everyday-taxes-and-giving",
+ "periodId": "benefit-period-2026-07-2027-06",
+ "premierMois": "2026-07",
+ "dernierMois": "2027-06",
+ "admissibiliteDetaillee": "Vous devez résider au Nouveau-Brunswick et respecter les critères de revenu familial et les autres conditions du programme.",
+ "modeDeDemande": "Faites vos impôts chaque année. Votre conjoint doit aussi produire sa déclaration. L’ARC calcule le montant sans demande provinciale distincte. Pour cette période de versement, elle utilise la déclaration de 2025.",
+ "baseDeCalcul": "L’ARC part du revenu net inscrit dans votre déclaration et, s’il y a lieu, dans celle de votre époux ou conjoint de fait. Elle applique les ajustements prévus pour les prestations, puis calcule votre montant.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu du Nouveau-Brunswick, art. 52.02",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/programmes-provinciaux-territoriaux/province-nouveau-brunswick.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws.gnb.ca/en/document/cs/N-6.001",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/rc4210/allocation-canadienne-epicerie-besoins-essentiels.html",
+   "usage": [
+    "Règles et dates"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/nouveau-brunswick/5004-pc.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "canada-groceries-and-essentials-benefit",
+   "titre": "Allocation canadienne pour l’épicerie et les besoins essentiels",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-groceries-and-essentials-benefit/"
+  },
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  }
+ ]
+}

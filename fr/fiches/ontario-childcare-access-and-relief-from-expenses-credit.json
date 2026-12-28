@@ -1,0 +1,89 @@
+{
+ "id": "ontario-childcare-access-and-relief-from-expenses-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt de l’Ontario pour l’accès aux services de garde d’enfants et l’allégement des dépenses",
+ "accroche": "Vous habitiez en Ontario à la fin de l’année et avez payé des frais de garde admissibles au fédéral.",
+ "provinceOuTerritoire": "Ontario",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Famille et proches aidants",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Le crédit ontarien pour la garde d’enfants peut donner lieu à un remboursement provincial lorsqu’une famille demande la déduction fédérale pour frais de garde.",
+ "pourQui": "Vous habitiez en Ontario à la fin de l’année et avez payé des frais de garde admissibles au fédéral. Le revenu retenu par l’Ontario doit être de 150 000 $ ou moins. L’Ontario tient compte des mêmes adultes que pour la déduction fédérale pour frais de garde. Votre logiciel d’impôt détermine lesquels.",
+ "valeur": "Jusqu’à 75 % des frais de garde admissibles. Le pourcentage diminue à mesure que le revenu retenu par l’Ontario augmente.",
+ "demarches": [
+  "Inscrivez d’abord les montants de vos reçus pour frais de garde.",
+  "Vérifiez ensuite le crédit d’impôt de l’Ontario pour les frais de garde d’enfants dans votre logiciel."
+ ],
+ "exemple": "Linh est mère monoparentale en Ontario et gagne 19 000 $. Ses frais de garde de 1 000 $ sont entièrement admissibles et elle a droit au taux de 75 %. Son crédit ontarien est de 750 $.",
+ "aSurveiller": "Utilisez les frais admissibles dans votre déclaration fédérale. L’Ontario tient aussi compte du revenu des adultes.",
+ "precautions": [
+  "Utilisez les frais admissibles dans votre déclaration fédérale. L’Ontario tient aussi compte du revenu des adultes."
+ ],
+ "piecesAConserver": [
+  "Les reçus de frais de garde et les déclarations des adultes dont le revenu sert au calcul de la déduction fédérale."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/ontario/5006-pc.html",
+  "https://www.ontario.ca/laws/statute/07t11",
+  "https://www.ontario.ca/page/ontario-child-care-tax-credit"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/ontario-childcare-access-and-relief-from-expenses-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/ontario-childcare-access-and-relief-from-expenses-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/ontario-childcare-access-and-relief-from-expenses-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/ontario-childcare-access-and-relief-from-expenses-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "family-and-caregiving",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "Les familles dont le revenu ne dépasse pas 150 000 $ peuvent récupérer jusqu’à 75 % des frais de garde admissibles, selon leur revenu et les plafonds de dépenses applicables.",
+ "admissibiliteDetaillee": "Vous devez résider en Ontario en fin d’année et déduire des frais de garde admissibles à la ligne fédérale 21400. Le crédit dépend du revenu et des frais admissibles.",
+ "modeDeDemande": "Remplissez l’annexe ON479-A et reportez le montant sur le formulaire ON479. Obtenez un reçu de chaque service de garde. La ligne ou le formulaire mentionné est celui de la déclaration de 2025. Utilisez la version de votre année d’imposition.",
+ "baseDeCalcul": "Partez des frais de garde déductibles dans votre déclaration fédérale. L’Ontario y applique un taux qui dépend des revenus retenus pour la déduction fédérale.",
+ "dispositionApplicable": "Loi de 2007 sur les impôts (Ontario), art. 103.0.2",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/ontario/5006-pc.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.ontario.ca/laws/statute/07t11",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.ontario.ca/page/ontario-child-care-tax-credit",
+   "usage": [
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "child-care-expenses",
+   "titre": "Déduction fédérale pour frais de garde d’enfants",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/child-care-expenses/"
+  },
+  {
+   "id": "canada-child-benefit",
+   "titre": "Allocation canadienne pour enfants (ACE)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/canada-child-benefit/"
+  }
+ ]
+}

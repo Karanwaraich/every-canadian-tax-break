@@ -1,0 +1,195 @@
+{
+ "id": "first-home-savings-account-fhsa",
+ "langue": "fr-CA",
+ "titre": "Compte d’épargne libre d’impôt pour l’achat d’une première propriété (CELIAPP)",
+ "accroche": "Vous mettez de l’argent de côté pour acheter une première habitation?",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Déduction et exonération",
+ "resume": "Les cotisations admissibles sont déductibles. Pour l’achat d’une habitation admissible, les cotisations et les revenus de placement se retirent sans impôt. Les droits initiaux s’élèvent à 8 000 $ et le plafond ordinaire à vie est de 40 000 $.",
+ "pourQui": "Vous devez respecter les règles d’âge, de résidence et de première propriété pour ouvrir un compte. Les droits commencent seulement à l’ouverture du premier CELIAPP. Le retrait pour acheter une habitation a ses propres conditions.",
+ "valeur": "Vous pouvez normalement déduire les cotisations que vous payez vous-même. Le retrait admissible, y compris le rendement, est libre d’impôt. Les droits de départ sont de 8 000 $. La limite à vie habituelle de 40 000 $ plafonne vos dépôts et transferts.",
+ "demarches": [
+  "Ouvrez le CELIAPP auprès d’une institution financière.",
+  "Indiquez l’ouverture et les cotisations dans votre logiciel, même si vous reportez la déduction. Pour acheter, demandez un retrait admissible à votre institution."
+ ],
+ "exemple": "À Longueuil, Inès gagne 60 000 $ et déduit un dépôt de 2 000 $ dans son premier CELIAPP. Si ces dollars étaient imposés à un taux fédéral et provincial combiné de 30 %, elle paierait environ 600 $ de moins.",
+ "aSurveiller": "Un transfert de votre REER à votre CELIAPP ne donne pas droit à une nouvelle déduction. Les droits de cotisation commencent à s’accumuler à l’ouverture du compte. Les critères pour être considéré comme acheteur d’une première habitation sont différents à l’ouverture du compte et au retrait.",
+ "precautions": [
+  "Un transfert de votre REER à votre CELIAPP ne donne pas droit à une nouvelle déduction.",
+  "Les droits de cotisation commencent à s’accumuler à l’ouverture du compte.",
+  "Les critères pour être considéré comme acheteur d’une première habitation sont différents à l’ouverture du compte et au retrait."
+ ],
+ "piecesAConserver": [
+  "Vos feuillets de CELIAPP, vos preuves de cotisation et les documents de la banque au moment du retrait."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-146.6.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/deductions-fiscales-cotisations-celiapp.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/transferts-vers-vos-celiapp.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/",
+  "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/ouvrir-vos-celiapp.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "deduction",
+  "tax-free"
+ ],
+ "topicId": "housing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Pour déduire une cotisation au CELIAPP en 2026, versez-la au plus tard le 31 décembre 2026, dans la limite de vos droits de participation. Les cotisations des 60 premiers jours de 2027 ne sont pas déductibles en 2026. Vous pouvez généralement reporter la déduction d’une cotisation admissible. Un transfert direct d’un REER au CELIAPP ne donne droit à aucune déduction.",
+ "precisionSurLeMontant": "Les droits de cotisation initiaux sont de 8 000 $. Le plafond à vie ordinaire est de 40 000 $. Un retrait admissible est libre d’impôt.",
+ "admissibiliteDetaillee": "Pour ouvrir un CELIAPP, vous devez respecter les conditions d’âge, de résidence et de premier acheteur. Vos droits commencent à s’accumuler à l’ouverture de votre premier compte. D’autres conditions s’appliquent au retrait.",
+ "modeDeDemande": "Déclarez le compte et les cotisations à l’annexe 15. Pour un achat admissible, remettez le formulaire RC725 à votre institution financière. Un transfert d’un REER ne donne pas droit à une nouvelle déduction.",
+ "baseDeCalcul": "Les cotisations que vous déduisez réduisent votre revenu imposable. À l’ouverture de votre premier CELIAPP, vous avez 8 000 $ de droits de participation. Le plafond habituel à vie est de 40 000 $. Ces limites déterminent combien vous pouvez verser dans le compte.",
+ "baseDeCalculParProvince": {
+  "Alberta": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Colombie-Britannique": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille. Le calcul inclut la réduction d’impôt de base de la Colombie-Britannique.",
+  "Manitoba": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Nouveau-Brunswick": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Terre-Neuve-et-Labrador": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Territoires du Nord-Ouest": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Nouvelle-Écosse": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Nunavut": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Ontario": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille. Le calcul inclut la surtaxe, la réduction d’impôt de base et la contribution-santé de l’Ontario.",
+  "Île-du-Prince-Édouard": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Québec": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille. Le calcul tient compte du fait que l’impôt fédéral est moins élevé pour les personnes qui habitent au Québec.",
+  "Saskatchewan": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille.",
+  "Yukon": "Partez de votre revenu imposable avant la déduction. Ces exemples supposent que vous pouvez déduire la totalité des 1 000 $ dans vos deux déclarations. Ils utilisent les taux d’imposition de 2026 et excluent les effets sur les prestations ainsi que sur les crédits liés au travail ou à la famille."
+ },
+ "valeurParProvince": {
+  "Alberta": "Alberta · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 220 $ pour un revenu de 35 000 $, 310 $ pour 75 000 $ ou 380 $ pour 175 000 $.",
+  "Colombie-Britannique": "En Colombie-Britannique, une déduction admissible de 1 000 $ réduit votre impôt fédéral et provincial d’environ 230 $ pour un revenu de 35 000 $, de 280 $ pour 75 000 $ ou de 410 $ pour 175 000 $.",
+  "Manitoba": "Manitoba · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 250 $ pour un revenu de 35 000 $, 330 $ pour 75 000 $ ou 430 $ pour 175 000 $.",
+  "Nouveau-Brunswick": "Nouveau-Brunswick · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 230 $ pour un revenu de 35 000 $, 350 $ pour 75 000 $ ou 420 $ pour 175 000 $.",
+  "Terre-Neuve-et-Labrador": "Terre-Neuve-et-Labrador · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 230 $ pour un revenu de 35 000 $, 350 $ pour 75 000 $ ou 440 $ pour 175 000 $.",
+  "Territoires du Nord-Ouest": "Territoires du Nord-Ouest · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 200 $ pour un revenu de 35 000 $, 290 $ pour 75 000 $ ou 400 $ pour 175 000 $.",
+  "Nouvelle-Écosse": "Nouvelle-Écosse · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 290 $ pour un revenu de 35 000 $, 370 $ pour 75 000 $ ou 470 $ pour 175 000 $.",
+  "Nunavut": "Nunavut · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 180 $ pour un revenu de 35 000 $, 280 $ pour 75 000 $ ou 350 $ pour 175 000 $.",
+  "Ontario": "En Ontario, une déduction admissible de 1 000 $ réduit votre impôt fédéral et provincial d’environ 190 $ pour un revenu de 35 000 $, de 300 $ pour 75 000 $ ou de 450 $ pour 175 000 $.",
+  "Île-du-Prince-Édouard": "Île-du-Prince-Édouard · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 270 $ pour un revenu de 35 000 $, 370 $ pour 75 000 $ ou 450 $ pour 175 000 $.",
+  "Québec": "Québec · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 260 $ pour un revenu de 35 000 $, 360 $ pour 75 000 $ ou 470 $ pour 175 000 $.",
+  "Saskatchewan": "Saskatchewan · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 250 $ pour un revenu de 35 000 $, 330 $ pour 75 000 $ ou 410 $ pour 175 000 $.",
+  "Yukon": "Yukon · Avec une déduction admissible de 1 000 $, l’économie de base aux deux paliers est d’environ 200 $ pour un revenu de 35 000 $, 300 $ pour 75 000 $ ou 370 $ pour 175 000 $."
+ },
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 146.6",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "exempleChiffre": {
+  "montant": 600,
+  "unite": "Réduction d’impôt",
+  "periode": "Année d’imposition 2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Vous ouvrez votre premier CELIAPP en 2026 avec 8 000 $ de droits de participation. Si vous y versez 2 000 $ en argent et que votre taux d’imposition combiné est de 30 %, la déduction vous fait économiser 600 $. Le plafond habituel de 40 000 $ à vie comprend les cotisations et les transferts en provenance d’un REER. Un transfert d’un REER ne donne pas de nouvelle déduction.",
+  "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/I-3.3/section-146.6.html",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/deductions-fiscales-cotisations-celiapp.html",
+   "usage": [
+    "Règles et dates",
+    "Documentation complémentaire",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/transferts-vers-vos-celiapp.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/abattement-impot-quebec.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/ouvrir-vos-celiapp.html",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "echeances": [
+  {
+   "date": "2026-12-31",
+   "nature": "Date limite conditionnelle",
+   "page": "https://everycanadiantaxbreak.com/fr/echeances/31-decembre/",
+   "source": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/deductions-fiscales-cotisations-celiapp.html"
+  }
+ ],
+ "autresSituations": [
+  {
+   "question": "Et si les 2 000 $ provenaient directement de mon REER?",
+   "reponse": "Si votre institution financière transfère 2 000 $ directement de votre REER à votre CELIAPP et que vous avez les droits nécessaires, ce transfert ne donne aucune nouvelle déduction. Il utilise néanmoins 2 000 $ de droits de participation au CELIAPP. Indiquez qu’il s’agit d’un transfert de votre REER dans votre logiciel."
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "rrsp-home-buyers-plan",
+   "titre": "Régime d’accession à la propriété (RAP)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/rrsp-home-buyers-plan/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Estimer l’économie d’impôt sur votre cotisation",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/reer-celiapp/"
+  },
+  {
+   "titre": "Comparer le CELI, le REER et le CELIAPP",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/comparer-les-comptes/"
+  }
+ ]
+}

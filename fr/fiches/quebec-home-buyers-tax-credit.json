@@ -1,0 +1,112 @@
+{
+ "id": "quebec-home-buyers-tax-credit",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour achat d’une habitation",
+ "accroche": "Vous avez acheté votre première habitation? Votre impôt du Québec peut baisser.",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit d’impôt non remboursable",
+ "resume": "Les acheteurs admissibles peuvent se partager une économie d’impôt québécois pouvant atteindre 1 400 $ pour une habitation admissible.",
+ "pourQui": "En général, vous ou votre conjoint avez acquis en 2026 une habitation admissible destinée à devenir votre résidence principale. Vous respectez les règles de premier achat et de résidence. D’autres règles existent pour l’achat d’une habitation adaptée aux besoins d’une personne handicapée.",
+ "valeur": "Jusqu’à 1 400 $ de moins sur l’impôt du Québec, par habitation admissible. Le crédit ne peut pas dépasser l’impôt que vous avez à réduire.",
+ "demarches": [
+  "Dans votre déclaration du Québec, inscrivez l’achat à la rubrique du crédit pour achat d’une habitation.",
+  "Si plusieurs acheteurs y ont droit, convenez d’un partage du même plafond. Gardez l’acte d’achat."
+ ],
+ "exemple": "Félix gagne 62 000 $ au Québec. Il achète seul sa première habitation admissible en 2026 et a au moins 1 400 $ d’impôt du Québec à payer. Son impôt baisse de 1 400 $.",
+ "aSurveiller": "Ce crédit est distinct du remboursement québécois des droits de mutation immobilière perçus par la municipalité.",
+ "precautions": [
+  "Ce crédit est distinct du remboursement québécois des droits de mutation immobilière perçus par la municipalité."
+ ],
+ "piecesAConserver": [
+  "La convention d’achat, les documents de clôture et la part convenue pour chaque acheteur admissible."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-achat-dune-habitation/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/350-to-398-1-non-refundable-tax-credits/line-396/",
+  "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-120802.asp",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/home-buyers-tax-credit/",
+  "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credit-for-access-to-homeownership/amount-of-the-tax-credit-for-access-to-homeownership/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-buyers-tax-credit/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-buyers-tax-credit/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-buyers-tax-credit.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-buyers-tax-credit.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "tax-year-2025-2026",
+ "precisionSurLeMontant": "Le crédit d’impôt du Québec pour l’accès à la propriété est un programme distinct, avec ses propres conditions. Vérifiez séparément l’admissibilité de votre achat à chaque programme.",
+ "admissibiliteDetaillee": "En général, vous ou votre conjoint avez acheté une habitation admissible pour y établir votre résidence principale et respectez les critères de première habitation et de résidence au Québec. Un autre volet vise un achat admissible pour les besoins d’accessibilité ou de soins d’une personne handicapée qui vous est liée.",
+ "modeDeDemande": "Remplissez le formulaire TP-752.HA et inscrivez votre part à la ligne 396 de la déclaration du Québec. Entendez-vous avec les autres acheteurs admissibles, puisque le plafond ne s’applique qu’une fois par habitation. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "Les acheteurs se partagent un maximum de 1 400 $. Chacun doit avoir assez d’impôt du Québec à payer pour utiliser sa part.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1400
+ },
+ "lignesDeDeclaration": [
+  "396"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 752.0.10.0.9",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-achat-dune-habitation/",
+   "usage": [
+    "Règles du programme",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/350-to-398-1-non-refundable-tax-credits/line-396/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-120802.asp",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/home-buyers-tax-credit/",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credit-for-access-to-homeownership/amount-of-the-tax-credit-for-access-to-homeownership/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "home-buyers-amount",
+   "titre": "Montant pour l’achat d’une habitation",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/"
+  },
+  {
+   "id": "quebec-tax-credit-for-access-to-homeownership",
+   "titre": "Crédit d’impôt pour accès à la propriété",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-tax-credit-for-access-to-homeownership/"
+  }
+ ]
+}

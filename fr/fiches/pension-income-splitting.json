@@ -1,0 +1,90 @@
+{
+ "id": "pension-income-splitting",
+ "langue": "fr-CA",
+ "titre": "Fractionnement du revenu de pension",
+ "accroche": "Vous et votre conjoint respectez les conditions de résidence et votre revenu de pension est admissible au fractionnement.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Répartition du revenu",
+ "resume": "Deux conjoints peuvent choisir d’attribuer à l’autre jusqu’à la moitié du revenu de pension admissible à des fins fiscales. Le fractionnement peut réduire leur impôt total sans changer le destinataire du paiement.",
+ "pourQui": "Vous et votre conjoint respectez les conditions de résidence et votre revenu de pension est admissible au fractionnement.",
+ "valeur": "L’économie dépend de l’écart entre vos taux d’imposition et de l’effet du fractionnement sur vos prestations.",
+ "demarches": [
+  "Entrez les pensions des deux conjoints. Comparez différents pourcentages dans le logiciel d’impôt.",
+  "Les deux conjoints doivent consentir au choix et déclarer le même montant."
+ ],
+ "exemple": "En Ontario, Ren touche un revenu de pension de 90 000 $ et attribue 1 000 $ de revenu admissible à son conjoint. Avec des taux respectifs de 30 % et de 20 %, le couple économise 100 $, avant tout changement aux prestations.",
+ "aSurveiller": "Les prestations du RPC et de la Sécurité de la vieillesse ne sont pas admissibles à ce choix fiscal. Certaines prestations calculées en fonction du revenu peuvent changer.",
+ "precautions": [
+  "Les prestations du RPC et de la Sécurité de la vieillesse ne sont pas admissibles à ce choix fiscal.",
+  "Certaines prestations calculées en fonction du revenu peuvent changer."
+ ],
+ "piecesAConserver": [
+  "Le formulaire de choix conjoint signé et les feuillets de pension des deux conjoints."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fractionnement-revenu-pension.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-splitting.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "special-rule"
+ ],
+ "topicId": "retirement",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Faites le choix conjoint chaque année au plus tard à la date limite de production de la déclaration. Dans certaines circonstances, l’ARC peut accepter un choix tardif ou modifié dans les trois années civiles qui suivent cette date.",
+ "precisionSurLeMontant": "Vous pouvez attribuer jusqu’à 50 % du revenu de pension admissible à votre conjoint. L’effet sur l’impôt dépend de vos deux déclarations.",
+ "admissibiliteDetaillee": "Les époux ou conjoints de fait doivent respecter les conditions de résidence et de vie conjugale. Les paiements admissibles dépendent de l’âge et de la source du revenu. Les prestations du RPC, du RRQ et de la Sécurité de la vieillesse sont exclues.",
+ "modeDeDemande": "Remplissez ensemble le formulaire T1032 chaque année. Essayez plusieurs pourcentages de fractionnement : une variation du revenu net de l’un ou l’autre conjoint peut modifier d’autres crédits et prestations.",
+ "baseDeCalcul": "Comparez l’impôt des deux conjoints avant et après le fractionnement. Vous pouvez attribuer à votre conjoint jusqu’à la moitié de votre revenu de pension admissible dans vos déclarations.",
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 60.03",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/fractionnement-revenu-pension.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "pension-income-amount",
+   "titre": "Montant pour revenu de pension",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/pension-income-amount/"
+  },
+  {
+   "id": "age-amount-for-people-65-and-older",
+   "titre": "Montant en raison de l’âge pour les personnes de 65 ans ou plus",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/age-amount-for-people-65-and-older/"
+  }
+ ],
+ "calculateurs": [
+  {
+   "titre": "Essayer le fractionnement et vérifier le remboursement de la pension de la Sécurité de la vieillesse",
+   "page": "https://everycanadiantaxbreak.com/fr/outils/pension-et-sv/"
+  }
+ ]
+}

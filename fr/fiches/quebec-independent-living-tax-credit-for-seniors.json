@@ -1,0 +1,106 @@
+{
+ "id": "quebec-independent-living-tax-credit-for-seniors",
+ "langue": "fr-CA",
+ "titre": "Crédit d’impôt pour frais engagés par un aîné pour maintenir son autonomie",
+ "accroche": "Vous avez acheté ou loué du matériel pour continuer à vivre chez vous?",
+ "provinceOuTerritoire": "Québec",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Retraite",
+ "typeDeMesure": "Crédit d’impôt remboursable",
+ "resume": "Le crédit correspond à 20 % de la partie des frais de matériel et d’installations admissibles qui dépasse 250 $, plus 20 % des frais admissibles des 60 premiers jours de chaque séjour dans une unité transitoire de récupération fonctionnelle.",
+ "pourQui": "Vous aviez au moins 70 ans et résidiez au Québec à la fin de 2026. Vous ou votre conjoint avez payé du matériel admissible pour votre résidence principale. Certains séjours en unité de réadaptation donnent aussi droit au crédit.",
+ "valeur": "Pour le matériel, le crédit rembourse 20 % de la partie admissible qui dépasse 250 $. Le calcul des séjours de réadaptation est distinct.",
+ "demarches": [
+  "Dans votre déclaration du Québec, inscrivez les achats, frais de location ou d’installation admissibles.",
+  "Gardez vos reçus et soustrayez les remboursements. Déclarez séparément tout séjour en unité de réadaptation admissible."
+ ],
+ "exemple": "Jeanne a 75 ans et gagne 38 000 $ au Québec. Elle paie 1 250 $ de sa poche pour du matériel admissible. Après les premiers 250 $, il reste 1 000 $. Son crédit est de 200 $.",
+ "aSurveiller": "Excluez toute dépense déjà utilisée pour un autre crédit du Québec.",
+ "precautions": [
+  "Excluez toute dépense déjà utilisée pour un autre crédit du Québec."
+ ],
+ "piecesAConserver": [
+  "Les factures détaillées et les preuves de paiement."
+ ],
+ "sources": [
+  "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-frais-engages-par-un-aine-pour-maintenir-son-autonomie/",
+  "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-462/point-24/",
+  "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110105.asp",
+  "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/aide-par-ligne/451-a-480-remboursement-ou-solde-a-payer/ligne-462/point-24/",
+  "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110106.asp"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-independent-living-tax-credit-for-seniors/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/quebec-independent-living-tax-credit-for-seniors/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/quebec-independent-living-tax-credit-for-seniors.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/quebec-independent-living-tax-credit-for-seniors.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "retirement",
+ "periodId": "tax-year-2025-2026",
+ "admissibiliteDetaillee": "Vous devez avoir au moins 70 ans et résider au Québec à la fin de l’année. Vous ou votre conjoint devez payer les dépenses admissibles. L’équipement destiné à votre résidence principale peut inclure une douche de plain-pied, une prothèse auditive ou un dispositif personnel d’appel d’urgence.",
+ "modeDeDemande": "Remplissez la partie E de l’annexe B pour la ligne 462, point 24. Excluez toute dépense déjà utilisée pour un autre crédit du Québec, notamment pour le maintien à domicile ou les frais médicaux. Ces références proviennent de la déclaration de 2025. Utilisez le formulaire et les lignes de l’année visée.",
+ "baseDeCalcul": "Pour le matériel, soustrayez 250 $ des dépenses admissibles et multipliez le reste par 20 %. Des règles distinctes s’appliquent aux séjours de réadaptation admissibles.",
+ "lignesDeDeclaration": [
+  "462"
+ ],
+ "dispositionApplicable": "Loi sur les impôts (Québec), art. 1029.8.61.101 (matériel admissible)",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-frais-engages-par-un-aine-pour-maintenir-son-autonomie/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/451-to-480-refund-or-balance-due/line-462/point-24/",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110105.asp",
+   "usage": [
+    "Texte législatif",
+    "Montants et paramètres",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/aide-par-ligne/451-a-480-remboursement-ou-solde-a-payer/ligne-462/point-24/",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/depenses-fiscales/fiches/fiche-110106.asp",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "quebec-home-support-services-for-seniors",
+   "titre": "Crédit d’impôt pour maintien à domicile des aînés",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/quebec-home-support-services-for-seniors/"
+  },
+  {
+   "id": "home-accessibility-tax-credit",
+   "titre": "Crédit d’impôt pour l’accessibilité domiciliaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-accessibility-tax-credit/"
+  }
+ ]
+}

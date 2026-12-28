@@ -1,0 +1,102 @@
+{
+ "id": "b-c-home-owner-grant",
+ "langue": "fr-CA",
+ "titre": "Subvention aux propriétaires en Colombie-Britannique",
+ "accroche": "Propriétaire en Colombie-Britannique? Demandez cette subvention chaque année pour réduire votre impôt foncier.",
+ "provinceOuTerritoire": "Colombie-Britannique",
+ "periode": "2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Subvention",
+ "resume": "En 2026, la subvention de base réduit votre impôt foncier d’au plus 570 $ ou 770 $ selon votre lieu de résidence. La subvention majorée peut atteindre 1 045 $.",
+ "pourQui": "Vous êtes propriétaire et le logement est votre résidence principale. Vous résidez habituellement en Colombie-Britannique et avez la citoyenneté canadienne ou le statut de résident permanent.",
+ "valeur": "En 2026, la subvention de base réduit votre impôt foncier d’au plus 570 $ ou 770 $ selon votre lieu de résidence. La subvention majorée peut atteindre 1 045 $.",
+ "demarches": [
+  "Consultez votre avis d’impôt foncier. Repérez le montant de la subvention et la date d’échéance.",
+  "Faites la demande auprès de la province en ligne ou au 1-888-355-2700. Respectez la date d’échéance pour éviter une pénalité.",
+  "Gardez la confirmation. Vérifiez que la subvention a bien été accordée et payez le solde."
+ ],
+ "exemple": "Priya gagne 68 000 $ et possède un condo à Kelowna, en Colombie-Britannique. Sa valeur évaluée est de 525 000 $. La subvention de base de 770 $ fait passer son impôt foncier de 2 600 $ à 1 830 $.",
+ "aSurveiller": "Vous avez oublié 2025? Si vous y aviez droit le 31 décembre 2025, déposez une demande tardive au plus tard le 31 décembre 2026. Faites une demande distincte pour 2026.",
+ "precautions": [
+  "Vous avez oublié 2025? Si vous y aviez droit le 31 décembre 2025, déposez une demande tardive au plus tard le 31 décembre 2026. Faites une demande distincte pour 2026."
+ ],
+ "piecesAConserver": [
+  "Votre avis d’impôt foncier, votre avis d’évaluation et la confirmation de la subvention."
+ ],
+ "sources": [
+  "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/home-owner-grant/apply",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96194_01",
+  "https://news.gov.bc.ca/releases/2025FIN0049-001293",
+  "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/100_2002"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-home-owner-grant/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/b-c-home-owner-grant/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/b-c-home-owner-grant.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/b-c-home-owner-grant.md"
+ },
+ "annees": [
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-11",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "benefit"
+ ],
+ "topicId": "housing",
+ "periodId": "covered-years-2026",
+ "precisionSurLeMontant": "Le maximum de base est de 570 $ dans les districts régionaux de la capitale, de la vallée du Fraser et du Grand Vancouver. Ailleurs, il atteint 770 $. Certains aînés, anciens combattants et personnes handicapées ont droit à un total de 845 $ ou de 1 045 $. La subvention baisse de 5 $ par tranche de 1 000 $ de valeur évaluée au-delà de 2 075 000 $.",
+ "admissibiliteDetaillee": "Vous êtes propriétaire et le logement est votre résidence principale. Vous résidez habituellement en Colombie-Britannique et avez la citoyenneté canadienne ou le statut de résident permanent.",
+ "modeDeDemande": "Consultez votre avis d’impôt foncier. Repérez le montant de la subvention et la date d’échéance. Faites la demande auprès de la province en ligne ou au 1-888-355-2700. Respectez la date d’échéance pour éviter une pénalité. Gardez la confirmation. Vérifiez que la subvention a bien été accordée et payez le solde.",
+ "exceptionADistinguer": "Vous avez oublié 2025? Si vous y aviez droit le 31 décembre 2025, déposez une demande tardive au plus tard le 31 décembre 2026. Faites une demande distincte pour 2026.",
+ "documentsAVerifier": "Votre avis d’impôt foncier, votre avis d’évaluation et la confirmation de la subvention.",
+ "baseDeCalcul": "Le maximum de base est de 570 $ dans les districts régionaux de la capitale, de la vallée du Fraser et du Grand Vancouver. Ailleurs, il atteint 770 $. Certains aînés, anciens combattants et personnes handicapées ont droit à un total de 845 $ ou de 1 045 $. La subvention baisse de 5 $ par tranche de 1 000 $ de valeur évaluée au-delà de 2 075 000 $.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1045
+ },
+ "dispositionApplicable": "Home Owner Grant Act de la Colombie-Britannique, art. 2, 8 et 9, annexes 1 à 4",
+ "loiVerifieeLe": "2026-12-11",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/home-owner-grant/apply",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96194_01",
+   "usage": [
+    "Texte législatif",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://news.gov.bc.ca/releases/2025FIN0049-001293",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  },
+  {
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/100_2002",
+   "usage": [
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "b-c-property-tax-deferment",
+   "titre": "Report de l’impôt foncier en Colombie-Britannique",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/b-c-property-tax-deferment/"
+  },
+  {
+   "id": "home-accessibility-tax-credit",
+   "titre": "Crédit d’impôt pour l’accessibilité domiciliaire",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/home-accessibility-tax-credit/"
+  }
+ ]
+}

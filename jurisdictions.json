@@ -1,0 +1,264 @@
+[
+  {
+    "name": "Alberta",
+    "entries": [
+      "alberta-political-contributions-tax-credit",
+      "alberta-child-and-family-benefit",
+      "alberta-seniors-property-tax-deferral"
+    ]
+  },
+  {
+    "name": "British Columbia",
+    "entries": [
+      "b-c-renters-tax-credit",
+      "b-c-family-benefit",
+      "b-c-home-owner-grant",
+      "b-c-property-tax-deferment",
+      "b-c-property-transfer-tax-exemption-for-first-time-buyers",
+      "b-c-apprenticeship-training-tax-credit"
+    ]
+  },
+  {
+    "name": "Federal",
+    "entries": [
+      "tax-free-savings-account-tfsa",
+      "first-home-savings-account-fhsa",
+      "medical-expense-tax-credit",
+      "canada-child-benefit",
+      "home-workspace-for-the-self-employed",
+      "rrsp-contribution-deduction",
+      "disability-tax-credit",
+      "federal-tuition-amount",
+      "canada-workers-benefit",
+      "charitable-donations-and-gifts",
+      "pension-income-splitting",
+      "canada-groceries-and-essentials-benefit",
+      "moving-expenses-for-work-or-study",
+      "gst-hst-input-tax-credits",
+      "basic-personal-amount",
+      "first-time-home-buyers-gst-hst-rebate",
+      "canada-employment-amount",
+      "canada-education-savings-grant",
+      "accessibility-upgrades-to-business-premises",
+      "apprenticeship-job-creation-tax-credit",
+      "business-accounting-and-legal-fees",
+      "business-meals-and-entertainment",
+      "business-travel-and-accommodation",
+      "business-use-of-a-personal-vehicle",
+      "capital-cost-allowance-on-business-equipment",
+      "capital-dividends-from-a-private-corporation",
+      "carry-a-business-loss-into-another-year",
+      "cpp-or-qpp-contributions-on-self-employment-income",
+      "federal-small-business-deduction",
+      "gst-hst-election-when-buying-a-business",
+      "gst-hst-recovery-on-an-unpaid-invoice",
+      "gst-hst-small-supplier-threshold",
+      "interest-on-business-borrowing",
+      "journalism-labour-credit-for-qualifying-partnership-members",
+      "lifetime-capital-gains-exemption-on-small-business-shares",
+      "private-health-plan-premiums-for-the-self-employed",
+      "professional-convention-fees",
+      "quebec-parental-insurance-premiums-on-self-employment-income",
+      "quick-method-for-gst-hst",
+      "scientific-research-and-experimental-development-incentives",
+      "uncollectible-client-invoices",
+      "wages-paid-to-a-family-member",
+      "canada-learning-bond",
+      "canada-training-credit",
+      "government-student-loan-interest",
+      "registered-education-savings-plan-resp",
+      "rrsp-lifelong-learning-plan",
+      "scholarship-and-bursary-exemption",
+      "transfer-unused-resp-earnings-to-an-rrsp",
+      "tuition-assistance-for-adult-basic-education",
+      "tuition-transfer-to-a-parent-or-grandparent",
+      "federal-political-contribution-credit",
+      "federal-top-up-tax-credit",
+      "separate-tax-return-for-rights-or-things-at-death",
+      "adoption-expenses",
+      "amount-for-an-eligible-dependant",
+      "caregiver-amount-for-a-child-under-18",
+      "caregiver-amount-for-a-partner-or-eligible-adult-dependant",
+      "caregiver-amount-for-another-adult-relative",
+      "child-care-expenses",
+      "child-disability-benefit",
+      "deductible-spousal-support",
+      "spouse-or-common-law-partner-amount",
+      "unused-credits-from-a-spouse-or-partner",
+      "canada-disability-benefit-for-adults",
+      "disability-supports-for-work-or-school",
+      "refundable-medical-expense-supplement",
+      "transfer-inherited-retirement-savings-to-a-dependents-rdsp",
+      "transfer-unused-resp-earnings-to-a-beneficiarys-rdsp",
+      "unused-disability-amount-from-a-dependant",
+      "gst-hst-new-housing-rebate",
+      "home-accessibility-tax-credit",
+      "home-buyers-amount",
+      "multigenerational-home-renovation-tax-credit",
+      "nonresident-election-for-canadian-rental-income",
+      "principal-residence-exemption",
+      "renting-out-a-former-principal-residence",
+      "rrsp-home-buyers-plan",
+      "transfer-unused-fhsa-money-to-retirement-savings",
+      "age-amount-for-people-65-and-older",
+      "canadian-deduction-for-u-s-social-security-benefits",
+      "employee-contributions-to-a-registered-pension-plan",
+      "guaranteed-income-supplement-gis",
+      "nonresident-election-for-canadian-pension-and-benefit-income",
+      "old-age-security-pension-oas",
+      "pension-income-amount",
+      "rrif-conversion-and-younger-spouse-minimum",
+      "spousal-rrsp-contributions",
+      "transfer-an-eligible-retiring-allowance-from-pre-1996-service",
+      "apply-net-capital-losses-to-other-years",
+      "canadian-resource-exploration-and-development-expenses",
+      "capital-gains-reserve-on-an-instalment-sale",
+      "federal-dividend-tax-credit",
+      "federal-foreign-tax-credit",
+      "investment-interest-and-management-fees",
+      "rdsp-disability-savings-grant-and-bond",
+      "spousal-rollover-of-capital-property-at-death",
+      "tfsa-exempt-contribution-for-a-surviving-spouse-or-partner",
+      "trust-tax-allocated-to-beneficiaries-or-partners",
+      "unused-limited-partnership-losses",
+      "base-cpp-or-qpp-contributions-from-employment",
+      "clergy-residence-deduction",
+      "educator-school-supply-credit",
+      "employee-stock-option-deduction",
+      "employment-income-from-a-prescribed-international-organization",
+      "employment-insurance-premiums-paid-by-employees",
+      "enhanced-cpp-or-qpp-contributions-from-employment",
+      "gst-hst-rebate-on-employee-or-partner-expenses",
+      "home-office-expenses-for-employees",
+      "income-paid-to-a-religious-order-under-a-vow-of-perpetual-poverty",
+      "indian-act-section-87-tax-exemption",
+      "labour-mobility-deduction-for-tradespeople",
+      "military-and-police-pay-on-eligible-overseas-missions",
+      "northern-residents-deductions",
+      "personal-support-workers-tax-credit",
+      "quebec-parental-insurance-premiums-paid-by-employees",
+      "tools-for-employed-tradespeople",
+      "union-dues-and-mandatory-professional-fees",
+      "unreimbursed-employee-expenses",
+      "volunteer-firefighter-or-search-and-rescue-amount"
+    ]
+  },
+  {
+    "name": "Manitoba",
+    "entries": [
+      "manitoba-primary-caregiver-tax-credit",
+      "manitoba-homeowners-affordability-tax-credit",
+      "manitoba-renters-affordability-tax-credit"
+    ]
+  },
+  {
+    "name": "New Brunswick",
+    "entries": [
+      "new-brunswick-harmonized-sales-tax-credit",
+      "new-brunswick-child-tax-benefit",
+      "new-brunswick-seniors-home-renovation-tax-credit"
+    ]
+  },
+  {
+    "name": "Newfoundland and Labrador",
+    "entries": [
+      "newfoundland-and-labrador-income-supplement",
+      "newfoundland-and-labrador-disability-benefit",
+      "newfoundland-and-labrador-physical-activity-tax-credit",
+      "newfoundland-and-labrador-seniors-benefit"
+    ]
+  },
+  {
+    "name": "Northwest Territories",
+    "entries": [
+      "northwest-territories-cost-of-living-tax-credit",
+      "northwest-territories-child-benefit",
+      "northwest-territories-caregiver-amount"
+    ]
+  },
+  {
+    "name": "Nova Scotia",
+    "entries": [
+      "nova-scotia-affordable-living-tax-credit",
+      "nova-scotia-childrens-sports-and-arts-tax-credit",
+      "nova-scotia-property-tax-rebate-for-seniors",
+      "nova-scotia-tax-refund-for-skilled-trades-and-occupations"
+    ]
+  },
+  {
+    "name": "Nunavut",
+    "entries": [
+      "nunavut-cost-of-living-tax-credit",
+      "nunavut-amount-for-young-children",
+      "nunavut-child-benefit",
+      "nunavut-volunteer-firefighters-and-search-and-rescue-credit"
+    ]
+  },
+  {
+    "name": "Ontario",
+    "entries": [
+      "ontario-fertility-treatment-tax-credit",
+      "ontario-sales-tax-credit",
+      "ontario-child-benefit",
+      "ontario-childcare-access-and-relief-from-expenses-credit",
+      "ontario-seniors-care-at-home-tax-credit",
+      "northern-ontario-energy-credit",
+      "ontario-energy-and-property-tax-credit",
+      "ontario-land-transfer-tax-refund-for-first-time-buyers",
+      "ontario-senior-homeowners-property-tax-grant",
+      "ontario-lift-credit"
+    ]
+  },
+  {
+    "name": "Prince Edward Island",
+    "entries": [
+      "p-e-i-essentials-benefit",
+      "p-e-i-child-benefit",
+      "p-e-i-childrens-wellness-tax-credit",
+      "p-e-i-transfer-tax-exemption-for-first-time-buyers",
+      "p-e-i-volunteer-firefighter-and-search-and-rescue-credit"
+    ]
+  },
+  {
+    "name": "Quebec",
+    "entries": [
+      "quebec-solidarity-tax-credit",
+      "quebec-education-savings-incentive-qesi",
+      "quebec-amount-for-a-person-living-alone",
+      "quebec-grocery-and-energy-payment",
+      "quebec-childcare-expense-tax-credit",
+      "quebec-tax-credit-for-childrens-activities",
+      "quebec-home-support-services-for-seniors",
+      "quebec-refundable-tax-credit-for-medical-expenses",
+      "quebec-tax-credit-for-caregivers",
+      "quebec-tax-credit-for-infertility-treatment",
+      "quebec-grant-for-seniors-facing-a-municipal-tax-increase",
+      "quebec-home-buyers-tax-credit",
+      "quebec-shelter-allowance",
+      "quebec-tax-credit-for-access-to-homeownership",
+      "quebec-independent-living-tax-credit-for-seniors",
+      "quebec-senior-assistance-tax-credit",
+      "quebec-career-extension-tax-credit",
+      "quebec-tax-credit-for-recent-graduates-working-in-remote-resource-regions",
+      "quebec-work-premium"
+    ]
+  },
+  {
+    "name": "Saskatchewan",
+    "entries": [
+      "saskatchewan-graduate-retention-program",
+      "saskatchewan-low-income-tax-credit",
+      "saskatchewan-active-families-benefit",
+      "saskatchewan-fertility-treatment-tax-credit",
+      "saskatchewan-first-time-home-buyers-tax-credit"
+    ]
+  },
+  {
+    "name": "Yukon",
+    "entries": [
+      "yukon-childrens-arts-amount",
+      "yukon-childrens-fitness-tax-credit",
+      "yukon-fertility-and-surrogacy-tax-credit"
+    ]
+  }
+]

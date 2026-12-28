@@ -1,0 +1,10 @@
+.tool-inputs .calc-labels{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 .8rem;margin:0 0 .75rem;padding:0;border-bottom:1px solid var(--line);line-height:1.35;font-size:.92rem}
+.tool-inputs .calc-labels[hidden]{display:none}
+.calc-labels [role=status]{display:inline-flex;align-items:center;gap:.48rem;color:var(--ink);padding:.45rem 0}
+.calc-labels [role=status]::before{content:"";display:inline-block;flex:none;width:.72rem;height:.95rem;background:#fcf3da;border-left:3px solid #83662b}
+.tool-inputs input[data-calc-example]:not([aria-invalid=true]){background-color:#fffaec;box-shadow:inset 3px 0 0 #83662b}
+.tool-inputs .calc-labels button{min-height:44px;max-width:100%;padding:.4rem 0;border:0;background:transparent;color:var(--ink);font:inherit;font-weight:650;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.tool-inputs .calc-labels button:hover{color:var(--red)}
+.tool-inputs .calc-labels button:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:2px}
+@media(forced-colors:active){.tool-inputs input[data-calc-example]{border-inline-start:4px double CanvasText}.calc-labels [role=status]::before{border-color:CanvasText}}
+@media print{.tool-inputs .calc-labels button{display:none}}

@@ -1,0 +1,127 @@
+{
+ "id": "home-buyers-amount",
+ "langue": "fr-CA",
+ "titre": "Montant pour l’achat d’une habitation",
+ "accroche": "Vous ou votre partenaire avez acheté au Canada une habitation admissible que vous comptez occuper dans l’année suivant l’achat.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "2025–2026",
+ "theme": "Habitation",
+ "typeDeMesure": "Crédit non remboursable",
+ "resume": "Les acheteurs admissibles peuvent demander un crédit fédéral calculé sur un maximum de 10 000 $ par habitation admissible. Ce montant se partage entre les acheteurs admissibles.",
+ "pourQui": "Vous ou votre partenaire avez acheté au Canada une habitation admissible que vous comptez occuper dans l’année suivant l’achat. En général, vous devez être considéré comme acheteur d’une première habitation. Une règle distincte s’applique à certains achats liés à un handicap.",
+ "valeur": "Jusqu’à 1 400 $ de moins d’impôt fédéral par habitation en 2026, avant l’abattement du Québec s’il s’applique.",
+ "demarches": [
+  "Dans votre logiciel d’impôt, inscrivez l’achat à la section du montant pour l’achat d’une habitation.",
+  "Convenez avec tout autre acheteur admissible de la façon de partager le montant."
+ ],
+ "exemple": "Mina gagne 65 000 $ au Manitoba. Elle achète sa première habitation en 2026 et personne d’autre ne demande ce crédit pour l’achat. Elle a suffisamment d’impôt fédéral à payer pour obtenir la pleine économie de 1 400 $.",
+ "aSurveiller": "Vous ne pouvez pas demander chacun le plein montant pour le même achat.",
+ "precautions": [
+  "Vous ne pouvez pas demander chacun le plein montant pour le même achat."
+ ],
+ "piecesAConserver": [
+  "La convention d’achat, l’état des ajustements et la répartition convenue avec les autres acheteurs."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31270-montant-achat-habitation.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/home-buyers-amount.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "non-refundable-credit"
+ ],
+ "topicId": "housing",
+ "periodId": "covered-years-2025-2026",
+ "quandAgir": "Demandez le montant pour l’année d’acquisition de l’habitation. Vous devez avoir l’intention que vous-même ou une personne handicapée qui vous est liée l’occupiez comme résidence principale au plus tard un an après l’acquisition.",
+ "precisionSurLeMontant": "Le crédit fédéral est calculé sur un montant maximal de 10 000 $ par habitation, à partager entre les personnes admissibles qui le demandent.",
+ "admissibiliteDetaillee": "En général, vous ou votre conjoint avez acquis au Canada une habitation admissible que vous comptez occuper dans l’année et vous respectez les critères d’achat d’une première habitation. L’exception liée à un handicap peut s’appliquer même s’il ne s’agit pas d’une première habitation.",
+ "modeDeDemande": "Inscrivez votre part à la ligne 31270 pour l’année de l’acquisition. Le montant de 10 000 $ est multiplié par le taux du crédit applicable pour établir l’économie d’impôt.",
+ "baseDeCalcul": "Multipliez le montant de 10 000 $ à partager entre acheteurs par 14 %. Il faut avoir assez d’impôt fédéral à payer pour profiter du crédit.",
+ "baseDeCalculParProvince": {
+  "Québec": "Au Québec, la valeur du crédit fédéral est réduite de 16,5 %. Le Québec calcule son propre crédit séparément."
+ },
+ "valeurParProvince": {
+  "Québec": "Au Québec, l’économie d’impôt fédéral peut atteindre environ 1 170 $ en 2026 après l’abattement habituel."
+ },
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1400
+ },
+ "lignesDeDeclaration": [
+  "31270"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 118.05",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "illustration": {
+  "montant": 1400,
+  "frequence": "unique",
+  "annees": [
+   2026
+  ],
+  "legende": "Pour une habitation admissible acquise en 2026, le montant à partager de 10 000 $ donne un crédit fédéral ordinaire de 1 400 $ au taux de 14 % si l’impôt à payer est suffisant. L’exemple exclut l’abattement du Québec et tout crédit complémentaire.",
+  "periode": "2026",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "exempleChiffre": {
+  "montant": 1400,
+  "unite": "Réduction de l’impôt fédéral",
+  "periode": "2026",
+  "annees": [
+   2026
+  ],
+  "situation": "Pour une habitation admissible acquise en 2026, le montant à partager de 10 000 $ donne un crédit fédéral ordinaire de 1 400 $ au taux de 14 % si l’impôt à payer est suffisant. L’exemple exclut l’abattement du Québec et tout crédit complémentaire.",
+  "source": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html"
+ },
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-31270-montant-achat-habitation.html",
+   "usage": [
+    "Règles du programme",
+    "Montants et paramètres"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/ministere-finances/services/publications/rapport-incidence-reduction-taux-imposition-marginal-premiere-tranche-revenu-particuliers-credits-impot-non-remboursables.html",
+   "usage": [
+    "Documentation complémentaire",
+    "Illustration",
+    "Montants et paramètres"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "first-home-savings-account-fhsa",
+   "titre": "Compte d’épargne libre d’impôt pour l’achat d’une première propriété (CELIAPP)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/first-home-savings-account-fhsa/"
+  },
+  {
+   "id": "rrsp-home-buyers-plan",
+   "titre": "Régime d’accession à la propriété (RAP)",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/rrsp-home-buyers-plan/"
+  }
+ ]
+}

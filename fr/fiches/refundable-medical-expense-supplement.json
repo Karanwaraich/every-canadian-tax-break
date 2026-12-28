@@ -1,0 +1,99 @@
+{
+ "id": "refundable-medical-expense-supplement",
+ "langue": "fr-CA",
+ "titre": "Supplément remboursable pour frais médicaux",
+ "accroche": "Vous aviez au moins 18 ans à la fin de l’année, avez résidé au Canada toute l’année et avez payé des frais admissibles.",
+ "provinceOuTerritoire": "Fédéral",
+ "periode": "Années d’imposition 2025 et 2026",
+ "theme": "Santé et handicap",
+ "typeDeMesure": "Crédit remboursable",
+ "resume": "Certains travailleurs à faible revenu qui ont des frais médicaux admissibles ou des dépenses admissibles pour mesures de soutien aux personnes handicapées peuvent recevoir jusqu’à 1 534 $ en 2026 (1 504 $ en 2025), même s’ils ont peu d’impôt à payer.",
+ "pourQui": "Vous aviez au moins 18 ans à la fin de l’année, avez résidé au Canada toute l’année et avez payé des frais admissibles. Pour 2026, votre revenu de travail admissible doit atteindre 4 478 $. Utilisez votre revenu net dans la déclaration fédérale, soit votre revenu après les déductions permises. Si vous avez un époux ou un conjoint de fait, tenez aussi compte de son revenu.",
+ "valeur": "Jusqu’à 1 534 $ en 2026. Le supplément commence à diminuer lorsque le revenu retenu dans les déclarations des adultes du ménage dépasse 33 960 $.",
+ "demarches": [
+  "Inscrivez d’abord vos frais médicaux ou vos frais de soutien admissibles liés à un handicap.",
+  "Vérifiez ensuite le supplément remboursable pour frais médicaux dans votre logiciel d’impôt."
+ ],
+ "exemple": "Ben habite en Alberta. En 2026, il a gagné 3 000 $ de revenu de travail et n’a eu aucun autre revenu. Il a déboursé 1 000 $ pour des soins dentaires non couverts par son assurance. Son supplément est de 0 $, puisque son revenu de travail est inférieur au minimum de 4 478 $.",
+ "aSurveiller": "Seuls les revenus de travail admissibles servent à atteindre le minimum exigé. Les autres revenus ne comptent pas.",
+ "precautions": [
+  "Seuls les revenus de travail admissibles servent à atteindre le minimum exigé. Les autres revenus ne comptent pas."
+ ],
+ "piecesAConserver": [
+  "Les reçus de frais médicaux, le calcul du crédit pour frais médicaux et la preuve du revenu de travail."
+ ],
+ "sources": [
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45200-supplement-remboursable-frais-medicaux.html",
+  "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+  "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html"
+ ],
+ "page": "https://everycanadiantaxbreak.com/fr/fiches/refundable-medical-expense-supplement/",
+ "liens": {
+  "html": "https://everycanadiantaxbreak.com/fr/fiches/refundable-medical-expense-supplement/",
+  "json": "https://everycanadiantaxbreak.com/fr/fiches/refundable-medical-expense-supplement.json",
+  "markdown": "https://everycanadiantaxbreak.com/fr/fiches/refundable-medical-expense-supplement.md"
+ },
+ "annees": [
+  2025,
+  2026
+ ],
+ "edition": "2026-12-12",
+ "ficheVerifieeLe": "2026-12-06",
+ "verificationProfessionnelle": "Aucune révision professionnelle consignée.",
+ "kindIds": [
+  "refundable-credit"
+ ],
+ "topicId": "health-and-disability",
+ "periodId": "tax-year-2025-2026",
+ "quandAgir": "Demandez le montant dans la déclaration de l’année où vous demandez les frais médicaux ou de soutien liés à un handicap qui y donnent droit. Vérifiez les conditions de résidence durant toute l’année et d’âge à la fin de l’année, puis utilisez le revenu de travail et les seuils de revenu familial de cette année.",
+ "precisionSurLeMontant": "En 2026, le supplément maximal est de 1 534 $ et le revenu de travail admissible minimal est de 4 478 $. Le supplément commence à diminuer si le revenu familial net rajusté dépasse 33 960 $. Les dépenses admissibles influent aussi sur l’admissibilité et le montant.",
+ "admissibiliteDetaillee": "Vous devez généralement avoir au moins 18 ans à la fin de l’année, avoir résidé au Canada toute l’année et avoir des frais admissibles à demander. Le revenu de travail admissible minimal est de 4 478 $ en 2026. Le revenu familial peut réduire le supplément jusqu’à zéro.",
+ "modeDeDemande": "Après avoir calculé la déduction pour produits et services de soutien aux personnes handicapées ou le montant pour frais médicaux, utilisez la feuille de travail fédérale pour la ligne 45200.",
+ "baseDeCalcul": "L’ARC prend le revenu net des déclarations des deux adultes et fait les rajustements prévus pour le supplément. Votre revenu de travail et les frais que vous pouvez demander entrent aussi dans le calcul.",
+ "fourchetteEnDollars": {
+  "minimum": 0,
+  "maximum": 1534
+ },
+ "lignesDeDeclaration": [
+  "45200"
+ ],
+ "dispositionApplicable": "Loi de l’impôt sur le revenu, art. 122.51",
+ "loiVerifieeLe": "2026-12-06",
+ "porteeDuStatut": "La disposition citée appuie la mesure publiée pour la période indiquée.",
+ "statut": "Mesure adoptée",
+ "references": [
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-45200-supplement-remboursable-frais-medicaux.html",
+   "usage": [
+    "Règles du programme"
+   ]
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/fra/lois/i-3.3/",
+   "usage": [
+    "Texte législatif",
+    "Documentation complémentaire",
+    "Statut législatif"
+   ]
+  },
+  {
+   "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+   "usage": [
+    "Montants et paramètres",
+    "Documentation complémentaire"
+   ]
+  }
+ ],
+ "mesuresConnexes": [
+  {
+   "id": "medical-expense-tax-credit",
+   "titre": "Crédit fédéral pour frais médicaux",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/medical-expense-tax-credit/"
+  },
+  {
+   "id": "disability-supports-for-work-or-school",
+   "titre": "Déduction pour produits et services de soutien aux personnes handicapées",
+   "page": "https://everycanadiantaxbreak.com/fr/fiches/disability-supports-for-work-or-school/"
+  }
+ ]
+}
